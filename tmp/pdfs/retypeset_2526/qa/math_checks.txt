@@ -1,0 +1,3 @@
+Differential gains, CMRR bounds, active filter transfers, subtractor and window values passed.
+Window (kΩ): {r_middle: 20/19, r_upper: 987/19}
+Rounded window (V): 14.33257918552036 15.8375

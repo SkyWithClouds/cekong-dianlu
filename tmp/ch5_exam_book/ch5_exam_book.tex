@@ -1,0 +1,595 @@
+\documentclass[UTF8,a4paper,zihao=5,fontset=windows]{ctexart}
+\usepackage[left=18mm,right=18mm,top=21mm,bottom=19mm,headheight=15pt,headsep=6mm,footskip=9mm]{geometry}
+\usepackage{amsmath,amssymb,unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\setmathrm[BoldFont={Latin Modern Math}]{Latin Modern Math}
+
+\usepackage[table]{xcolor}
+\definecolor{Ink}{HTML}{193447}
+\definecolor{Accent}{HTML}{176D73}
+\definecolor{Pale}{HTML}{F0F4F5}
+\definecolor{Muted}{HTML}{56656D}
+\definecolor{WarnBg}{HTML}{FDF6EC}
+\definecolor{WarnLine}{HTML}{C97A2B}
+\definecolor{RuleLine}{HTML}{C8D7DD}
+
+\usepackage{graphicx,tabularx,booktabs,array,fancyhdr,needspace,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage[american]{circuitikz}
+\usepackage[unicode,colorlinks=true,linkcolor=Accent,urlcolor=Accent,bookmarksdepth=2]{hyperref}
+\usepackage{bookmark}
+\pdfstringdefDisableCommands{\def\quad{ }\def\enspace{ }}
+\usepackage{lastpage}
+\usepackage{etoolbox}
+\BeforeBeginEnvironment{tabularx}{\par\noindent}
+\AfterEndEnvironment{tabularx}{\par}
+
+\hypersetup{
+  pdftitle={天津大学 806B 测控电路 第五章 信号分离电路 历年真题册（2018—2024）},
+  pdfauthor={806B 测控电路整理},
+  pdfsubject={基于 1/806B历年真题.pdf 第五章全真题汇编、标准精解与勘误}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\linespread{1.18}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.28}
+\setlist{nosep,leftmargin=1.7em,topsep=3pt}
+
+\ctexset{
+  section={format=\Large\bfseries\color{Ink},beforeskip=0pt,afterskip=8pt},
+  subsection={format=\large\bfseries\color{Ink},beforeskip=8pt,afterskip=4pt},
+  paragraph={runin=false,format=\normalsize\bfseries\color{Accent},beforeskip=6pt,afterskip=2pt}
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{Muted}806B 测控电路\enspace /\enspace 第五章 信号分离电路}
+\fancyhead[R]{\small\color{Muted}\currentsection}
+\fancyfoot[L]{\footnotesize\color{Muted}来源：1/806B历年真题.pdf（2018—2024）}
+\fancyfoot[R]{\small\thepage\,/\,\pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.6pt}
+
+\newcommand{\currentsection}{总览与索引}
+\newcommand{\parttitle}[2]{%
+  \clearpage
+  \renewcommand{\currentsection}{#1}%
+  \phantomsection
+  \section*{#1\quad #2}%
+  \addcontentsline{toc}{section}{#1\quad #2}%
+}
+
+\newcommand{\qcard}[4]{%
+  % #1: label suffix (year), #2: title, #3: source tag, #4: link text
+  \needspace{12\baselineskip}%
+  \phantomsection\label{q:#1}%
+  \addcontentsline{toc}{subsection}{#2}%
+  \noindent\begin{tcolorbox}[enhanced,colback=Pale,colframe=Accent,boxrule=0pt,leftrule=2.5pt,arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt]
+    \textbf{\color{Ink}#2}\hfill{\footnotesize\hyperref[a:#1]{#4 $\rightarrow$}}\\[2pt]
+    {\footnotesize\color{Muted}#3}
+  \end{tcolorbox}%
+  \vspace{2pt}%
+}
+
+\newcommand{\acard}[3]{%
+  % #1: label suffix (year), #2: title, #3: source tag
+  \needspace{14\baselineskip}%
+  \phantomsection\label{a:#1}%
+  \addcontentsline{toc}{subsection}{#2}%
+  \noindent\begin{tcolorbox}[enhanced,colback=Pale,colframe=Ink,boxrule=0pt,leftrule=2.5pt,arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt]
+    \textbf{\color{Ink}#2}\hfill{\footnotesize\hyperref[q:#1]{$\leftarrow$ 返回原题}}\\[2pt]
+    {\footnotesize\color{Muted}#3}
+  \end{tcolorbox}%
+  \vspace{2pt}%
+}
+
+\newcommand{\errata}[1]{%
+  \begin{tcolorbox}[enhanced,breakable,colback=WarnBg,colframe=WarnLine,boxrule=0.4pt,leftrule=2.5pt,arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt]
+    {\bfseries\color{WarnLine}原答案校核与勘误}\par\vspace{2pt}#1
+  \end{tcolorbox}%
+}
+
+\newcommand{\tipbox}[1]{%
+  \begin{tcolorbox}[enhanced,breakable,colback=Pale,colframe=Accent,boxrule=0pt,leftrule=2pt,arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt]
+    #1
+  \end{tcolorbox}%
+}
+
+\newcommand{\qfig}[3]{%
+  \par\vspace{3pt}\noindent\begin{minipage}{\linewidth}\centering
+    \includegraphics[width=#2\linewidth,height=0.29\textheight,keepaspectratio]{#1}\par
+    \vspace{2pt}{\footnotesize\color{Muted}#3}
+  \end{minipage}\par\vspace{4pt}%
+}
+
+\begin{document}
+
+% ==================== 封面与总览（第 1 页） ====================
+\thispagestyle{plain}
+\noindent\rule{\linewidth}{2.2pt}\par\vspace{6pt}
+{\footnotesize\color{Accent}\bfseries 天津大学 806B 测控电路 · 分章真题汇编}\par\vspace{2pt}
+{\LARGE\bfseries\color{Ink} 第五章\enspace 信号分离电路\enspace 历年真题册}\par\vspace{4pt}
+{\normalsize\color{Muted} 2018—2024 年全部 7 题原题汇编 · 规范精解 · 原答案逐题勘误 · 公式速查}\par\vspace{4pt}
+\noindent\rule{\linewidth}{0.7pt}\par\vspace{6pt}
+
+\tipbox{%
+  \textbf{\color{Ink}整理说明：}本真题册严格以 \texttt{1/806B历年真题.pdf}（第 1--28 页原题，第 29--68 页参考答案）为唯一真题来源，完整收录第五章（信号分离电路 / 模拟有源滤波电路）2018—2024 年共 7 道原题。原题插图直接无损提取自原 PDF，保持元件符号与原卷一致；精解部分按课程标准推导重写，并对原 PDF 参考答案中的漏项、笔误与矛盾作专门勘误。
+}
+
+\subsection*{历年真题总览与双页码导航}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}c c X c c@{}}
+\toprule
+\textbf{年份-题号} & \textbf{原 PDF 页码} & \textbf{电路结构与主要考点} & \textbf{原题页} & \textbf{精解页} \\
+\midrule
+2018-五 & 题 P3 / 答 P31 & 压控电压源（VCVS）二阶低通：求 $H(s)$、$\omega_0$、$Q$ & 第 \pageref{q:2018} 页 & 第 \pageref{a:2018} 页 \\
+2019-五 & 题 P7 / 答 P36 & 等值元件 VCVS 二阶低通：名称、$H(s)$、$f_0$ 与阻尼系数 $\alpha$ & 第 \pageref{q:2019} 页 & 第 \pageref{a:2019} 页 \\
+2020-四 & 题 P10 / 答 P41 & 通用导纳网络滤波器：结构判别、曲线判别与 $Y_1\sim Y_5$ 选型 & 第 \pageref{q:2020} 页 & 第 \pageref{a:2020} 页 \\
+2021-四 & 题 P14 / 答 P47 & 压控电压源（VCVS）二阶低通：名称、$H(s)$、$Q$ 与 $\omega_0(f_0)$ & 第 \pageref{q:2021} 页 & 第 \pageref{a:2021} 页 \\
+2022-三 & 题 P18 / 答 P52 & 带参数 VCVS 二阶低通：名称、阶数与定量求 $H(s)$、$Q$、$f_0$ & 第 \pageref{q:2022} 页 & 第 \pageref{a:2022} 页 \\
+2023-三 & 题 P22 / 答 P60 & 无限增益多路反馈（MFB）二阶低通：类型阶数、$H(s)$、参数 & 第 \pageref{q:2023} 页 & 第 \pageref{a:2023} 页 \\
+2024-三 & 题 P26 / 答 P65 & 二阶低通设计题（$Q=0.707, f_c=f_0=500\,\mathrm{Hz}$，全阻 $50\,\mathrm{k\Omega}$） & 第 \pageref{q:2024} 页 & 第 \pageref{a:2024} 页 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{-4pt}
+{\footnotesize\color{Muted}注：表中“原题页”“精解页”页码均可直接点击跳转；每道题头与精解头均设有双向跳转链接。}
+
+\subsection*{命题规律与刷题建议}
+\begin{itemize}
+  \item \textbf{年年必考且稳定占 1 道大题：}2018—2024 连续七年每套试卷均稳定考查 1 道有源二阶低通滤波器大题，是第五章绝对核心得分点。
+  \item \textbf{考查演进路径清晰：}2018—2021 聚焦 VCVS 拓扑识别与符号推导；2020 年加入通用导纳网络配置与幅频曲线识读；2022 年转为给出具体阻容数值的定量计算；2023 年切换至 MFB（无限增益多路反馈）拓扑；2024 年进一步升级为由目标参数（$Q,f_0$）与等阻约束反推电路和电容值的设计题。
+  \item \textbf{刷题用法：}建议先集中独立完成第一部分（原题汇编）全部 7 题，尤其动手推一遍节点方程并手算 2022、2024 数值；再对照第二部分核对推导细节与原 PDF 答案勘误，最后用第三部分速查卡固化核心公式。
+\end{itemize}
+
+% ==================== 第一部分：历年真题原题汇编 ====================
+\parttitle{第一部分}{历年真题原题汇编（2018—2024）}
+
+% --- 2018-5 ---
+\qcard{2018}{2018 年 · 第五题}{原文件位置：1/806B历年真题.pdf 第 3 页（参考答案第 31 页）}{跳转至本题精解}
+五、如图为压控电压源低通滤波器
+
+（1）求其传递函数
+
+（2）求出固有频率和品质因数
+\qfig{assets/xref37_vcvs_lpf.png}{0.46}{2018 年第五题原图（同 2019-五、2021-四、2022-三）}
+
+\vspace{4pt}
+% --- 2019-5 ---
+\qcard{2019}{2019 年 · 第五题}{原文件位置：1/806B历年真题.pdf 第 7 页（参考答案第 36 页）}{跳转至本题精解}
+五、$R_1 = R_2 = R$，$C_1 = C_2 = C$
+
+（1）电路名称
+
+（2）求传递函数
+
+（3）求固定频率 $f_0$ 和阻尼系数 $\alpha$ \quad{\footnotesize\color{Muted}（注：原卷文字为“固定频率”，按标准术语应为“固有频率”）}
+\qfig{assets/xref37_vcvs_lpf.png}{0.46}{2019 年第五题原图}
+
+\clearpage
+% --- 2020-4 ---
+\qcard{2020}{2020 年 · 第四题}{原文件位置：1/806B历年真题.pdf 第 10 页（参考答案第 41 页）}{跳转至本题精解}
+四、如图所示电路与幅频特性曲线：
+\begin{center}
+  \begin{minipage}[c]{0.50\linewidth}\centering
+    \includegraphics[width=\linewidth,height=0.24\textheight,keepaspectratio]{assets/xref91_y_network.png}\par
+    {\footnotesize\color{Muted}（a）通用导纳网络电路图}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.45\linewidth}\centering
+    \includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{assets/xref92_lpf_curve.png}\par
+    {\footnotesize\color{Muted}（b）幅频特性曲线}
+  \end{minipage}
+\end{center}
+（1）图示为压控电压源型滤波器还是多路反馈型滤波器
+
+（2）图示为低通滤波器还是高通滤波器
+
+（3）现给阻值为 $R$ 的电阻 3 个，阻值为 $R_0$ 的电阻一个，电容值为 $C$ 的电容两个，$Y_1\sim Y_5$ 应该选什么？
+
+\vspace{6pt}
+% --- 2021-4 ---
+\qcard{2021}{2021 年 · 第四题}{原文件位置：1/806B历年真题.pdf 第 14 页（参考答案第 47 页）}{跳转至本题精解}
+四、如图所示滤波电路：
+\qfig{assets/xref37_vcvs_lpf.png}{0.46}{2021 年第四题原图}
+（1）如图所示滤波器的名称是什么
+
+（2）电路的传递函数、品质因数和固有频率
+
+\clearpage
+% --- 2022-3 ---
+\qcard{2022}{2022 年 · 第三题}{原文件位置：1/806B历年真题.pdf 第 18 页（参考答案第 52 页）}{跳转至本题精解}
+三、如图所示的滤波电路，$R_1 = R_2 = 15.9\,\mathrm{k\Omega}$，$R = 10\,\mathrm{k\Omega}$，$R_0 = 5.9\,\mathrm{k\Omega}$，$C_1 = C_2 = 1\,\mathrm{\mu F}$
+\qfig{assets/xref37_vcvs_lpf.png}{0.46}{2022 年第三题原图}
+（1）该电路名称、阶数
+
+（2）传递函数、品质因数和固有频率
+
+\vspace{6pt}
+% --- 2023-3 ---
+\qcard{2023}{2023 年 · 第三题}{原文件位置：1/806B历年真题.pdf 第 22 页（参考答案第 60 页）}{跳转至本题精解}
+三、如图所示滤波电路：
+\qfig{assets/xref133_mfb_lpf.png}{0.46}{2023 年第三题原图}
+（1）滤波器类型，阶数
+
+（2）求传递函数
+
+（3）求固有频率、品质因数与通带增益
+
+\clearpage
+% --- 2024-3 ---
+\qcard{2024}{2024 年 · 第三题}{原文件位置：1/806B历年真题.pdf 第 26 页（参考答案第 65 页）}{跳转至本题精解}
+三、设计一个二阶低通滤波器，品质因数 $Q = 0.707$，固有频率 $f_c = f_0 = 500\,\mathrm{Hz}$
+
+（1）写出二阶低通滤波器一般形式的传递函数
+
+（2）画出电路图
+
+（3）电路中电阻都为 $50\,\mathrm{k\Omega}$，求电路中电容大小
+
+\vspace{8pt}
+\tipbox{%
+  \textbf{\color{Ink}做题自检提示：}做完 2024 年第三题后，建议用你画出的电路图和求出的电容值\textbf{反向代回}传递函数公式，验算是否同时满足 $f_0=500\,\mathrm{Hz}$、$Q=0.707$ 以及“所有电阻均为 $50\,\mathrm{k\Omega}$”三个条件。
+}
+
+\vspace{6pt}
+\begin{tcolorbox}[enhanced,colback=white,colframe=RuleLine,boxrule=0.6pt,arc=2pt,height=10.5cm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+  {\footnotesize\color{Muted}\bfseries 作答与电路绘制区（供打印练习使用）}
+\end{tcolorbox}
+
+% ==================== 第二部分：逐题标准精解与原答案勘误 ====================
+\parttitle{第二部分}{逐题标准精解与原答案勘误（2018—2024）}
+
+% --- 2018-5 Answer ---
+\acard{2018}{2018 年 · 第五题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 31 页}
+
+{\setlength{\parskip}{2.5pt}%
+\paragraph{考点与思路}
+压控电压源（VCVS）二阶低通滤波器的一般参数推导。利用理想运放“虚短、虚断”写出 $U_o=K_p U_p$，再对中间节点 $U_1$ 与同相端 $U_p$ 列两条 KCL 方程消元，最后化为首一标准二阶式 $s^2+\alpha\omega_0 s+\omega_0^2$ 比对系数。
+
+\paragraph{规范解答}
+设 $R_1, R_2$ 间节点电压为 $U_1$，同相、反相端电压为 $U_p, U_n$。由虚短虚断得 $U_p = U_n = \dfrac{R}{R + R_0}U_o$，即 $U_o = K_p U_p$，其中 $K_p = 1 + \dfrac{R_0}{R}$。
+
+\textbf{（1）求传递函数：}对节点 $U_1$ 与同相端 $U_p$ 列 KCL 方程：
+\[
+\frac{U_i - U_1}{R_1} = \frac{U_1 - U_p}{R_2} + sC_1(U_1 - U_o), \qquad \frac{U_1 - U_p}{R_2} = sC_2 U_p \ \Longrightarrow\ U_1 = (1 + sR_2C_2)U_p.
+\]
+将 $U_1$ 与 $U_p = U_o/K_p$ 代入第一式整理，得 $H(s) = \dfrac{K_p}{R_1R_2C_1C_2 s^2 + \bigl[R_1C_2 + R_2C_2 + (1-K_p)R_1C_1\bigr]s + 1}$。分子分母同除以 $R_1R_2C_1C_2$，化为首一标准二阶低通传递函数：
+\[
+\boxed{H(s) = \frac{\dfrac{K_p}{R_1R_2C_1C_2}}{s^2 + \left(\dfrac{1}{R_1C_1} + \dfrac{1}{R_2C_1} + \dfrac{1-K_p}{R_2C_2}\right)s + \dfrac{1}{R_1R_2C_1C_2}}, \qquad K_p = 1 + \frac{R_0}{R}.}
+\]
+
+\textbf{（2）求固有频率和品质因数：}对照标准式 $H(s) = \dfrac{K_p\omega_0^2}{s^2 + \frac{\omega_0}{Q}s + \omega_0^2} = \dfrac{K_p\omega_0^2}{s^2 + \alpha\omega_0 s + \omega_0^2}$，得：
+\[
+\boxed{\omega_0 = \frac{1}{\sqrt{R_1R_2C_1C_2}}, \qquad f_0 = \frac{\omega_0}{2\pi} = \frac{1}{2\pi\sqrt{R_1R_2C_1C_2}},}
+\]
+\[
+\boxed{Q = \frac{1}{\alpha} = \frac{1}{\sqrt{R_1R_2C_1C_2}\left(\dfrac{1}{R_1C_1} + \dfrac{1}{R_2C_1} + \dfrac{1-K_p}{R_2C_2}\right)} = \frac{\sqrt{R_1R_2C_1C_2}}{R_1C_2 + R_2C_2 + (1-K_p)R_1C_1}.}
+\]
+（注：稳定工作要求分母一次项系数为正，即 $R_1C_2+R_2C_2+(1-K_p)R_1C_1>0$。）
+
+\errata{%
+  原 PDF 第 31 页参考答案在列写同相端分压关系时写成 $U_P = U_N = \frac{R}{R+R_0}$，\textbf{漏乘输出电压 $U_o$}（正确应为 $U_P = U_N = \frac{R}{R+R_0}U_o$）。其后续给出的传递函数、$\omega_0$、$f_0$ 与 $Q$ 公式本身正确。
+}}
+
+\clearpage
+% --- 2019-5 Answer ---
+\acard{2019}{2019 年 · 第五题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 36 页}
+
+\paragraph{考点与思路}
+等值元件法（$R_1=R_2=R,\ C_1=C_2=C$）下的压控电压源二阶低通滤波器。在一般结论中代入等值条件可极大简化计算，同时注意本题第（3）问求的是\textbf{阻尼系数 $\alpha$}（即 $1/Q$），而非 $Q$ 本身。
+
+\paragraph{规范解答}
+\textbf{（1）电路名称：}压控电压源型二阶低通有源滤波器（或称 Sallen-Key 二阶低通滤波器）。
+
+\textbf{（2）求传递函数：}由理想运放得通带增益 $K_p = 1 + \dfrac{R_0}{R}$。记 $R_1, R_2$ 中间节点为 $U_1$，同相端电压为 $U_p = U_o/K_p$，由节点电流法列写方程：
+\[
+\begin{cases}
+\dfrac{U_i - U_1}{R_1} = \dfrac{U_1 - U_p}{R_2} + sC_1(U_1 - U_o), \\[6pt]
+\dfrac{U_1 - U_p}{R_2} = sC_2 U_p.
+\end{cases}
+\]
+代入 $R_1 = R_2 = R$、$C_1 = C_2 = C$，先得 $U_1 = (1 + sRC)U_p$，消去 $U_1$ 后得：
+\[
+H(s) = \frac{U_o(s)}{U_i(s)} = \frac{K_p}{R^2C^2s^2 + (3 - K_p)RCs + 1} = \boxed{\frac{\dfrac{K_p}{(RC)^2}}{s^2 + \dfrac{3 - K_p}{RC}s + \dfrac{1}{(RC)^2}}.}
+\]
+其中 $K_p = 1 + \dfrac{R_0}{R}$，也可记 $\omega_0 = \dfrac{1}{RC}$，写作 $H(s) = \dfrac{K_p\omega_0^2}{s^2 + (3-K_p)\omega_0 s + \omega_0^2}$。
+
+\textbf{（3）求固有频率 $f_0$ 和阻尼系数 $\alpha$：}对照标准二阶低通分母 $s^2 + \alpha\omega_0 s + \omega_0^2$：
+\[
+\omega_0 = \frac{1}{RC} \quad\Longrightarrow\quad \boxed{f_0 = \frac{\omega_0}{2\pi} = \frac{1}{2\pi RC}.}
+\]
+由 $\alpha\omega_0 = \dfrac{3 - K_p}{RC} = (3 - K_p)\omega_0$，可得阻尼系数：
+\[
+\boxed{\alpha = 3 - K_p = 2 - \frac{R_0}{R} \qquad (\text{且 } Q = \frac{1}{\alpha} = \frac{1}{3 - K_p}).}
+\]
+为保证电路稳定，需 $\alpha > 0$，即 $K_p < 3$（$R_0 < 2R$）。
+
+\errata{%
+  \begin{enumerate}
+    \item 原 PDF 第 36 页答案同样在 $U_P = U_N = \frac{R}{R+R_0}$ 处\textbf{漏乘 $U_o$}。
+    \item 原题已给定等值条件 $R_1=R_2=R,\ C_1=C_2=C$，但原答案仍只抄写含 $R_1,R_2,C_1,C_2$ 的通式，\textbf{未代入等值条件化简}。
+    \item 原答案末尾给出的是 $Q$ 而非本题第（3）问明确要求的阻尼系数 $\alpha$；应按课程标准定义答出 $\alpha = 3 - K_p = 2 - R_0/R$（注意课件中 $\alpha = 1/Q = 2\zeta$，切勿将 $\alpha$ 写成阻尼比 $\zeta = \frac{1}{2}(3-K_p)$）。
+  \end{enumerate}
+}
+
+\clearpage
+% --- 2020-4 Answer ---
+\acard{2020}{2020 年 · 第四题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 41 页}
+
+\paragraph{考点与思路}
+通用导纳型二阶滤波器的拓扑识别与低通元件选型。先依据运放接法区分压控电压源型（网络接同相端，运放作同相放大器）与多路反馈型（网络接反相端）；再由幅频曲线低频通、高频阻判别低通；最后按等值 VCVS 低通结构将 6 个给定元件对号入座。
+
+\paragraph{规范解答}
+\textbf{（1）滤波器结构类型：}压控电压源型（VCVS）滤波器。\\
+依据：由 $R$ 与 $R_0$ 构成同相比例放大电路（虚线框内为电压增益 $K_p = 1 + R_0/R$ 的压控电压源），无源网络 $Y_1\sim Y_5$ 接入运放同相输入端，而非反相虚地端。
+
+\textbf{（2）滤波器频率响应类型：}低通滤波器。\\
+依据：由题给幅频特性曲线可知，当 $\omega \to 0$ 时幅值增益保持通带常量 $K_p$，随角频率 $\omega$ 增大（超过 $\omega_c$ 后）幅频特性单调衰减并趋于 $0$，符合低通特性。
+
+\textbf{（3）$Y_1\sim Y_5$ 元件选型（题给 3 个 $R$、1 个 $R_0$、2 个 $C$）：}
+\begin{itemize}
+  \item 同相比例放大环节已使用 \textbf{1 个 $R$} 和 \textbf{1 个 $R_0$}，剩余可用元件为 \textbf{2 个 $R$} 和 \textbf{2 个 $C$}。
+  \item 为实现二阶低通滤波，直流通路应畅通（串联臂 $Y_1, Y_2$ 选电阻），高频旁路或反馈需由电容形成（接地或跨接输出臂 $Y_3, Y_5$ 选电容），中间节点不需额外对地漏电或阻容支路（$Y_4$ 开路）。因此：
+  \[
+  \boxed{Y_1 = \frac{1}{R}\ (\text{电阻 } R),\ \ Y_2 = \frac{1}{R}\ (\text{电阻 } R),\ \ Y_3 = sC\ (\text{电容 } C),\ \ Y_4 = 0\ (\text{开路}),\ \ Y_5 = sC\ (\text{电容 } C).}
+  \]
+  \item \textbf{回代检验：}代入导纳后电路即等值 VCVS 二阶低通，其传递函数为
+  \[
+  H(s) = \frac{K_p}{R^2C^2s^2 + (3 - K_p)RCs + 1}, \qquad K_p = 1 + \frac{R_0}{R}.
+  \]
+  当 $s \to 0$ 时 $H(0) = K_p$（直流通过）；当 $s \to \infty$ 时 $H(\infty) = 0$（高频抑制），与给定幅频曲线完全吻合。
+\end{itemize}
+
+\errata{%
+  原 PDF 第 41 页参考答案（第（1）压控电压源型、第（2）低通滤波器、第（3）$Y_1,Y_2$ 选 $R$、$Y_4$ 开路、$Y_3,Y_5$ 选 $C$）\textbf{结论完全正确}。补充说明：审题时应核对元件总计数（同相放大器用掉 1 个 $R$ 与 1 个 $R_0$，网络仅余 2 个 $R$ 和 2 个 $C$），并说明 $Y_4$ 开路对应导纳为 $0$，而非遗漏元件。
+}
+
+\vspace{6pt}
+% --- 2021-4 Answer ---
+\acard{2021}{2021 年 · 第四题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 47 页}
+
+\paragraph{考点与思路}
+本题与 2018 年第五题电路完全相同，仅多问了第（1）小问“电路名称”。推导方法完全一致：同相比例增益 $K_p=1+R_0/R$ + 节点电压法消去中间节点电压 $U_1$。
+
+\paragraph{规范解答}
+\textbf{（1）滤波器名称：}压控电压源型二阶低通滤波器（或二阶 Sallen-Key 低通有源滤波器）。
+
+\textbf{（2）传递函数、品质因数和固有频率：}\\
+记 $R_1, R_2$ 中间节点电压为 $U_1$，同相端电压 $U_p = U_o/K_p$，其中 $K_p = 1 + \dfrac{R_0}{R}$。列节点方程：
+\[
+\begin{cases}
+\dfrac{U_i - U_1}{R_1} = \dfrac{U_1 - U_p}{R_2} + sC_1(U_1 - U_o), \\[6pt]
+\dfrac{U_1 - U_p}{R_2} = sC_2 U_p.
+\end{cases}
+\]
+由第二式得 $U_1 = (1 + sR_2C_2)U_p$，代入第一式并化为首一标准式，得传递函数：
+\[
+\boxed{H(s) = \frac{\dfrac{K_p}{R_1R_2C_1C_2}}{s^2 + \left(\dfrac{1}{R_1C_1} + \dfrac{1}{R_2C_1} + \dfrac{1-K_p}{R_2C_2}\right)s + \dfrac{1}{R_1R_2C_1C_2}}.}
+\]
+对照 $H(s) = \dfrac{K_p\omega_0^2}{s^2 + \frac{\omega_0}{Q}s + \omega_0^2}$，可得固有角频率 $\omega_0$、固有频率 $f_0$ 与品质因数 $Q$：
+\[
+\boxed{\omega_0 = \frac{1}{\sqrt{R_1R_2C_1C_2}}, \qquad f_0 = \frac{1}{2\pi\sqrt{R_1R_2C_1C_2}}, \qquad Q = \frac{\sqrt{R_1R_2C_1C_2}}{R_1C_2 + R_2C_2 + (1-K_p)R_1C_1}.}
+\]
+
+\errata{%
+  原 PDF 第 47 页参考答案直接复用了 2018-5 的排版，同样存在 $U_P = U_N = \frac{R}{R+R_0}$ \textbf{漏乘输出电压 $U_o$} 的笔误，其余传函及参数表达式正确。
+}
+
+\clearpage
+% --- 2022-3 Answer ---
+\acard{2022}{2022 年 · 第三题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 52 页}
+
+\paragraph{考点与思路}
+带具体阻容参数的 VCVS 低通分析。先写出等值条件下的符号通式，再把题给全部数值代入，最后用 $H(0)=K_p$ 与时间常数数量级反查计算结果。
+
+\paragraph{规范解答}
+\textbf{（1）电路名称与阶数：}压控电压源型（VCVS）二阶低通有源滤波器，阶数为\textbf{二阶}（含两个独立储能电容 $C_1, C_2$）。
+
+\textbf{（2）传递函数、品质因数和固有频率：}\\
+由电路图及题设 $R_1 = R_2 = 15.9\,\mathrm{k\Omega}$，$C_1 = C_2 = 1\,\mathrm{\mu F}$，$R = 10\,\mathrm{k\Omega}$，$R_0 = 5.9\,\mathrm{k\Omega}$。先求同相比例增益：
+\[
+K_p = 1 + \frac{R_0}{R} = 1 + \frac{5.9}{10} = 1.59.
+\]
+利用等值 VCVS 二阶低通公式（推导同 2019-5）：
+\[
+H(s) = \frac{K_p}{R_1R_2C_1C_2s^2 + (3 - K_p)R_1C_1s + 1} = \frac{K_p\omega_0^2}{s^2 + (3 - K_p)\omega_0 s + \omega_0^2}.
+\]
+计算基本时间常数 $R_1C_1 = 15.9 \times 10^3\,\mathrm{\Omega} \times 1 \times 10^{-6}\,\mathrm{F} = 0.0159\,\mathrm{s}$：
+\begin{itemize}
+  \item \textbf{固有角频率与固有频率：}
+  \[
+  \omega_0 = \frac{1}{R_1C_1} = \frac{1}{0.0159} \approx \boxed{62.893\,\mathrm{rad/s}}, \qquad f_0 = \frac{\omega_0}{2\pi} \approx \boxed{10.01\,\mathrm{Hz}}\ (\text{精确 } 10.0097\,\mathrm{Hz}).
+  \]
+  \item \textbf{品质因数（与阻尼系数）：}
+  \[
+  \alpha = 3 - K_p = 3 - 1.59 = 1.41, \qquad Q = \frac{1}{\alpha} = \frac{1}{1.41} \approx \boxed{0.7092}\ (\text{接近二阶巴特沃斯 } 0.7071).
+  \]
+  \item \textbf{数值传递函数：}由 $\omega_0^2 = 3955.54\,\mathrm{rad^2/s^2}$，$\alpha\omega_0 = 88.679\,\mathrm{rad/s}$，$K_p\omega_0^2 = 6289.31$，得首一形式：
+  \[
+  \boxed{H(s) \approx \frac{6289.31}{s^2 + 88.679s + 3955.54}} \qquad \left(\text{或常数项归一形式：} H(s) = \frac{1.59}{2.5281\times 10^{-4}s^2 + 0.022419s + 1}\right).
+  \]
+\end{itemize}
+
+\textbf{数值验算：}$H(0) = 6289.31 / 3955.54 = 1.5900 = K_p$；$Q = \sqrt{3955.54} / 88.679 = 0.7092$，全部自洽。
+
+\errata{%
+  \begin{enumerate}
+    \item 原 PDF 第 52 页答案同样在节点式 $U_P = U_N = \frac{R}{R+R_0}$ 处\textbf{漏乘 $U_o$}。
+    \item \textbf{重大漏项：}题干已给出全部阻容参数数值，原答案却仅列了纯字母通式，\textbf{完全未代入题目数值求得定量结果}；考试作答必须如上计算出具体数值。另注：本题 $Q=0.7092 \approx 1/\sqrt{2}$，说明设计意图是近似二阶巴特沃斯，但 $f_0 \approx 10.01\,\mathrm{Hz}$ 为固有频率，不可直接等价为精确 $-3\,\mathrm{dB}$ 截止频率。
+  \end{enumerate}
+}
+
+\clearpage
+% --- 2023-3 Answer ---
+\acard{2023}{2023 年 · 第三题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 60 页}
+
+{\setlength{\parskip}{2.5pt}%
+\paragraph{考点与思路}
+无限增益多路反馈型（MFB）二阶低通滤波器。同相端经 $R$ 接地，理想运放输入电流为 $0$，故 $u_+ = u_- = 0$（虚地）。\textbf{解题关键：}先对虚地点 $u_-$ 列最短方程建立 $u_x$ 与 $u_o$ 的关系，再对中点 $u_x$ 列 KCL 方程消元，切勿误将中点 $u_x$ 也视为虚地！
+
+\paragraph{规范解答}
+\textbf{（1）滤波器类型与阶数：}无限增益多路反馈（MFB）型反相低通滤波器，阶数为\textbf{二阶}。（输入与反馈网络接入反相端，有 $R_3, C_2$ 两条反馈通路；直流时电容开路为反相放大，高频时输出衰减。）
+
+\textbf{（2）求传递函数：}设 $R_1, R_2, R_3, C_1$ 的公共连接点电压为 $u_x$，且 $u_+ = u_- = 0$。
+\begin{enumerate}
+  \item 对反相端（虚地点）列 KCL：$\dfrac{0 - u_x}{R_2} + sC_2(0 - u_o) = 0 \ \Longrightarrow\ u_x = -sR_2C_2 u_o$。
+  \item 对中间节点 $u_x$ 列 KCL 并整理：
+  \[
+  \frac{u_x - u_i}{R_1} + \frac{u_x}{R_2} + \frac{u_x - u_o}{R_3} + sC_1 u_x = 0 \ \Longrightarrow\ \left(\frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} + sC_1\right)u_x - \frac{1}{R_3}u_o = \frac{1}{R_1}u_i.
+  \]
+  \item 代入 $u_x = -sR_2C_2 u_o$ 消元，并将分子分母同除以 $R_2C_1C_2$，化为首一标准二阶形式：
+  \[
+  \boxed{H(s) = \frac{u_o(s)}{u_i(s)} = \frac{-\dfrac{1}{R_1R_2C_1C_2}}{s^2 + \dfrac{1}{C_1}\left(\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\right)s + \dfrac{1}{R_2R_3C_1C_2}}.}
+  \]
+\end{enumerate}
+
+\textbf{（3）求固有频率、品质因数与通带增益：}对照标准式 $H(s) = \dfrac{K_p\omega_0^2}{s^2 + \frac{\omega_0}{Q}s + \omega_0^2}$：
+\begin{itemize}
+  \item \textbf{固有角频率与固有频率：}$\boxed{\omega_0 = \dfrac{1}{\sqrt{R_2R_3C_1C_2}}}$，$\boxed{f_0 = \dfrac{\omega_0}{2\pi} = \dfrac{1}{2\pi\sqrt{R_2R_3C_1C_2}}}$。
+  \item \textbf{品质因数：}由 $\dfrac{\omega_0}{Q} = \dfrac{1}{C_1}\left(\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\right)$ 得 $\boxed{Q = \dfrac{\omega_0 C_1}{\frac{1}{R_1}+\frac{1}{R_2}+\frac{1}{R_3}} = \dfrac{\sqrt{C_1/C_2}}{\sqrt{R_2R_3}\left(\frac{1}{R_1}+\frac{1}{R_2}+\frac{1}{R_3}\right)}}$。
+  \item \textbf{通带增益：}令 $s=0$，得 $\boxed{K_p = H(0) = -\dfrac{R_3}{R_1}}$（反相放大，幅值 $R_3/R_1$；正端偏置电阻 $R$ 不进入理想传函）。
+\end{itemize}
+
+\errata{%
+  原 PDF 第 60 页参考答案存在两处书写缺陷：（1）第（3）问在一般元件符号下直接写 $f_0 = \frac{1}{2\pi C_f R_f}$，该式仅在等值条件下成立，通用表达式必须保留 $\sqrt{R_2R_3C_1C_2}$；（2）原答案末尾对 $Q$ 的展开写法较混乱，按 $Q = \frac{1}{\alpha} = \frac{\omega_0}{b}$ 一步写出更不易出错。
+}}
+
+\clearpage
+% --- 2024-3 Answer ---
+\acard{2024}{2024 年 · 第三题 精解与勘误}{原答案位置：1/806B历年真题.pdf 第 65 页}
+
+\paragraph{考点与思路}
+二阶低通滤波器设计题（给定 $Q=0.707\approx 1/\sqrt{2}$ 二阶巴特沃斯条件、$f_c=f_0=500\,\mathrm{Hz}$ 及“所有电阻均为 $50\,\mathrm{k\Omega}$”）。核心原则：\textbf{“电阻全部相等”不等于“电容也必须相等”}。可通过选定合适拓扑，让电容之积定 $f_0$、电容之比定 $Q$。以下给出最简洁的\textbf{单位增益 VCVS 方案（主推）}及两种等效合法方案，均附回代检验。
+
+\paragraph{规范解答}
+\textbf{（1）二阶低通滤波器一般形式传递函数：}
+\[
+H(s) = \frac{K_p\omega_0^2}{s^2 + \alpha\omega_0 s + \omega_0^2} = \frac{K_p\omega_0^2}{s^2 + \dfrac{\omega_0}{Q}s + \omega_0^2}.
+\]
+代入设计指标 $f_0 = 500\,\mathrm{Hz}$、$Q = 0.707$（即 $\omega_0 = 2\pi f_0 = 1000\pi \approx 3141.59\,\mathrm{rad/s}$，$\omega_0^2 \approx 9.8696\times 10^6\,\mathrm{rad^2/s^2}$，$\omega_0/Q \approx 4443.55\,\mathrm{rad/s}$），目标传递函数为：
+\[
+\boxed{H(s) = \frac{K_p \cdot 9.8696\times 10^6}{s^2 + 4443.55s + 9.8696\times 10^6}.}
+\]
+
+\textbf{（2）电路图与（3）电容参数计算（所有电阻 $R_f = 50\,\mathrm{k\Omega}$）：}\\
+首先计算特征几何平均电容 $C_f = \sqrt{C_1C_2}$：
+\[
+C_f = \frac{1}{2\pi f_0 R_f} = \frac{1}{2\pi \times 500 \times 50\times 10^3} \approx 6.3662\,\mathrm{nF}.
+\]
+
+\textbf{方案一（主推，最简洁）：单位增益压控电压源型（VCVS，$K_p = 1$）}\\
+将运放接成电压跟随器（无需反馈分压电阻，电路中仅有 $R_1=R_2=R_f=50\,\mathrm{k\Omega}$ 两只电阻，严格满足全阻 $50\,\mathrm{k\Omega}$ 约束）。电路图如下所示：
+\begin{center}
+\begin{circuitikz}[american voltages, scale=0.92, transform shape]
+  % Nodes
+  \coordinate (in) at (0,0);
+  \coordinate (A) at (2.4,0);
+  \coordinate (B) at (4.8,0);
+  \coordinate (gndL) at (0,-2.0);
+  \coordinate (gndB) at (4.8,-2.0);
+  \coordinate (gndO) at (8.8,-2.0);
+
+  % Resistors R1 and R2
+  \draw (in) to[R, l=$R_1\,(50\,\mathrm{k\Omega})$, o-*] (A)
+             to[R, l=$R_2\,(50\,\mathrm{k\Omega})$, *-*] (B);
+
+  % Op-amp (follower, + on top)
+  \draw (6.4,-0.35) node[op amp, noinv input up, anchor=+](oa){};
+  \draw (B) -- (oa.+);
+  \draw (oa.-) -- ++(0,-0.9) -| (8.2,-0.35);
+
+  % Output wire
+  \draw (oa.out) -- (8.8,-0.35) node[ocirc, label=right:$u_o$]{};
+
+  % C2 to ground
+  \draw (B) to[C, l_=$C_2$, *-*] (gndB) node[ground]{};
+
+  % C1 feedback from node A to output
+  \draw (A) -- ++(0,1.5) to[C, l=$C_1$] (8.2,1.5) -- (8.2,-0.35) node[circ]{};
+
+  % Input label & ground rail
+  \node[left=2pt] at (in) {$u_i$};
+  \draw (gndL) node[ocirc]{} -- (gndO) node[ocirc]{};
+  \draw (0,-0.3) node[below]{} ;
+\end{circuitikz}
+\end{center}
+\vspace{-4pt}
+取 $K_p=1,\ R_1=R_2=R_f$ 时，由 VCVS 一般式得 $\omega_0 = \dfrac{1}{R_f\sqrt{C_1C_2}}$，$Q = \dfrac{1}{2}\sqrt{\dfrac{C_1}{C_2}}$。于是：
+\[
+\frac{C_1}{C_2} = 4Q^2 \approx 1.9994 \quad\Longrightarrow\quad
+\begin{cases}
+C_1 = 2Q C_f = 2\times 0.707 \times 6.3662 \approx \boxed{9.00\,\mathrm{nF}}\ (\text{精确 } 9.0018\,\mathrm{nF}), \\[4pt]
+C_2 = \dfrac{C_f}{2Q} = \dfrac{6.3662}{2\times 0.707} \approx \boxed{4.50\,\mathrm{nF}}\ (\text{精确 } 4.5023\,\mathrm{nF}).
+\end{cases}
+\]
+\emph{回代校验：}取 $C_1=9.00\,\mathrm{nF},\ C_2=4.50\,\mathrm{nF}$，得 $f_0 = \frac{1}{2\pi\times 50\,\mathrm{k\Omega}\times\bigl(\sqrt{9.00\times 4.50}\,\mathrm{nF}\bigr)} = 500.18\,\mathrm{Hz}$，$Q = \frac{1}{2}\sqrt{9.00/4.50} = 0.7071$，$K_p=1$，完美符合要求。
+
+\textbf{方案二（同样主推）：全等电阻 MFB 型（$K_p = -1$）}\\
+复用 2023 年第三题 MFB 电路图，取 $R_1 = R_2 = R_3 = R = 50\,\mathrm{k\Omega}$。此时 $\omega_0 = \dfrac{1}{R_f\sqrt{C_1C_2}}$，$Q = \dfrac{1}{3}\sqrt{\dfrac{C_1}{C_2}}$，故：
+\[
+C_1 = 3Q C_f \approx \boxed{13.50\,\mathrm{nF}}\ (13.5027\,\mathrm{nF}), \qquad
+C_2 = \frac{C_f}{3Q} \approx \boxed{3.00\,\mathrm{nF}}\ (3.0015\,\mathrm{nF}).
+\]
+\emph{回代校验：}取 $13.50\,\mathrm{nF}$ 与 $3.00\,\mathrm{nF}$，得 $f_0 = 500.18\,\mathrm{Hz}$，$Q = \frac{1}{3}\sqrt{13.50/3.00} = 0.7071$，$K_p = -1$。
+
+\textbf{方案三（拓展）：四电阻 VCVS 型（$R_1=R_2=R=R_0=50\,\mathrm{k\Omega},\ K_p=2$）}\\
+若仍沿用含 $R, R_0$ 的四电阻 VCVS 图且全取 $50\,\mathrm{k\Omega}$，则 $K_p=2$。设 $C_1 = k C_f,\ C_2 = C_f/k$，由 $\frac{1}{Q} = \frac{2}{k} - k$ 即 $k^2 + \frac{1}{0.707}k - 2 = 0$ 解得 $k = 0.87397$，得 $C_1 \approx 5.56\,\mathrm{nF}$，$C_2 \approx 7.28\,\mathrm{nF}$（回代 $f_0 = 500.3\,\mathrm{Hz},\ Q = 0.7069$）。
+
+\errata{%
+  原 PDF 第 65 页参考答案存在\textbf{明显自相矛盾的错误}：
+  \begin{enumerate}
+    \item 原答案在（2）中直接贴出含 $R_1, R_2, R, R_0$ 的四电阻 VCVS 原图，却在（3）中套用等值公式直接算出 $C_1 = C_2 = \frac{1}{2\pi f R} = 6.37\,\mathrm{nF}$。
+    \item \textbf{为什么错误？}若该四电阻电路所有电阻均为 $50\,\mathrm{k\Omega}$ 且电容也相等，则 $K_p = 1 + R_0/R = 2$，此时 $Q = \frac{1}{3 - K_p} = 1 \neq 0.707$！此时 $-3\,\mathrm{dB}$ 截止频率 $f_c = 1.272 f_0 \approx 636\,\mathrm{Hz}$，既不满足 $Q=0.707$ 也不满足 $f_c=f_0=500\,\mathrm{Hz}$。
+    \item 若想令四电阻 VCVS 在等容 $C_1=C_2=6.37\,\mathrm{nF}$ 下满足 $Q=0.707$，则必须取 $K_p = 3 - 1/0.707 \approx 1.586$（即 $R_0 \approx 0.586R = 29.3\,\mathrm{k\Omega}$），这又违背了第（3）问“电路中电阻都为 $50\,\mathrm{k\Omega}$”的条件。因此考场务必采用上述\textbf{单位增益 VCVS} 或 \textbf{全等电阻 MFB} 的不等容方案。
+  \end{enumerate}
+}
+
+% ==================== 第三部分：第五章核心公式与考场避坑速查卡 ====================
+\parttitle{第三部分}{第五章核心公式与考场避坑速查卡}
+
+\subsection*{一、四类标准二阶滤波器传递函数速查}
+设二阶标准分母均为 $D(s) = s^2 + \dfrac{\omega_0}{Q}s + \omega_0^2 = s^2 + \alpha\omega_0 s + \omega_0^2$（$\alpha = \dfrac{1}{Q} = 2\zeta$，$\omega_0 = 2\pi f_0$）：
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}l c l X@{}}
+\toprule
+\textbf{类型} & \textbf{分子形式} & \textbf{通带增益 $K_p$ 验算} & \textbf{频率特性与常见误区} \\
+\midrule
+低通（LPF） & $K_p\omega_0^2$ & 令 $s=0$ 得 $K_p$ & 仅当 $Q=1/\sqrt{2}$（二阶巴特沃斯）时 $f_c = f_0$ \\
+高通（HPF） & $K_ps^2$ & 取 $s\to\infty$ 得 $K_p$ & 直流增益为 $0$，切勿用 $H(0)$ 充当通带增益 \\
+带通（BPF） & $K_p(\omega_0/Q)s$ & 令 $s=j\omega_0$ 得 $K_p$ & 带宽 $\Delta f = f_0/Q = f_H - f_L$，$f_0 = \sqrt{f_Lf_H}$ \\
+带阻（BSF） & $K_p(s^2+\omega_0^2)$ & $s=0$ 或 $s\to\infty$ 得 $K_p$ & $s=j\omega_0$ 处陷波为 $0$，阻带宽度 $\Delta f = f_0/Q$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection*{二、常考二阶低通拓扑核心公式对照}
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}l X X@{}}
+\toprule
+\textbf{参数} & \textbf{压控电压源型（VCVS，同相）} & \textbf{无限增益多路反馈型（MFB，反相）} \\
+\midrule
+通带增益 $K_p$ & $K_p = 1 + \dfrac{R_0}{R} > 0$（跟随器时 $K_p=1$） & $K_p = -\dfrac{R_3}{R_1} < 0$ \\
+一般 $\omega_0$ & $\dfrac{1}{\sqrt{R_1R_2C_1C_2}}$ & $\dfrac{1}{\sqrt{R_2R_3C_1C_2}}$ \\
+一般 $\alpha = \dfrac{1}{Q}$ & $\sqrt{R_1R_2C_1C_2}\left(\dfrac{1}{R_1C_1}+\dfrac{1}{R_2C_1}+\dfrac{1-K_p}{R_2C_2}\right)$ & $\sqrt{\dfrac{C_2}{C_1}}\sqrt{R_2R_3}\left(\dfrac{1}{R_1}+\dfrac{1}{R_2}+\dfrac{1}{R_3}\right)$ \\
+等值元件法 & $R_1=R_2=R,\ C_1=C_2=C$：\newline $\omega_0=\dfrac{1}{RC}$，$\alpha = 3 - K_p$，$Q = \dfrac{1}{3-K_p}$ & $R_1=R_2=R_3=R_f$（电容不必等值）：\newline $\omega_0 = \dfrac{1}{R_f\sqrt{C_1C_2}}$，$Q = \dfrac{1}{3}\sqrt{\dfrac{C_1}{C_2}}$ \\
+设计口诀 & 单位增益（$K_p=1$）全等阻设计：\newline $C_1 = 2Q C_f,\ C_2 = C_f/(2Q)$ & 全等阻设计（$K_p=-1$）：\newline $C_1 = 3Q C_f,\ C_2 = C_f/(3Q)$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection*{三、考场高频避坑 5 条}
+\begin{enumerate}
+  \item \textbf{同相分压式切勿漏乘 $U_o$：}写 VCVS 运放输入关系时，先写 $U_p = U_n = \frac{R}{R+R_0}U_o$，再移项得 $U_o = K_p U_p$；原真题答案曾多次漏印 $U_o$，切勿照抄。
+  \item \textbf{分母必须化为首一多项式后再比系数：}遇到 $a_2 s^2 + a_1 s + a_0$ 时，务必将\textbf{分子、分母同除以 $a_2$}，否则通带增益 $K_p$ 与阻尼项全部出错。
+  \item \textbf{辨析课件符号 $\alpha$、$Q$ 与 $f_0$、$f_c$：}本课程课件定义 $\alpha = \frac{1}{Q} = 2\zeta$（不同于自控教材的阻尼比 $\zeta$）；固有频率 $f_0$ 仅在巴特沃斯条件 $Q=1/\sqrt{2}\approx 0.707$ 下才等于 $-3\,\mathrm{dB}$ 截止频率 $f_c$。
+  \item \textbf{MFB 只有运放反相端是虚地，中点不是虚地：}推 MFB 时先在虚地端写 $u_x = -sR_2C_2 u_o$，再对中点列 KCL；正端偏置电阻 $R$ 在理想模型下不进入传函；且别漏了反相增益 $K_p = -R_3/R_1$ 的负号。
+  \item \textbf{设计题“等电阻 $\neq$ 等电容”，做完必回代：}若题目限定全部电阻相等（如 2024 年全为 $50\,\mathrm{k\Omega}$），强行令 $C_1=C_2$ 会锁死 $Q$ 值；应通过不等容比值调出 $Q$、乘积调出 $f_0$，算完后代回验证 $f_0, Q, K_p$ 三指标。
+\end{enumerate}
+
+\end{document}

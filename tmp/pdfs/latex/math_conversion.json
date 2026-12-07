@@ -1,0 +1,7002 @@
+[
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "H(s)=Uo(s)/Ui(s)",
+    "latex": "H\\left(s\\right)=\\allowbreak \\frac{U_{\\mathrm{o}}\\left(s\\right)}{U_{\\mathrm{i}}\\left(s\\right)}"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "20lg|K|",
+    "latex": "20\\lg \\left|K\\right|"
+  },
+  {
+    "source": "40 dB",
+    "latex": "40\\,\\mathrm{dB}"
+  },
+  {
+    "source": "60 dB",
+    "latex": "60\\,\\mathrm{dB}"
+  },
+  {
+    "source": "1/(RC)",
+    "latex": "\\frac{1}{RC}"
+  },
+  {
+    "source": "s⁻¹",
+    "latex": "s^{-1}"
+  },
+  {
+    "source": "Hz",
+    "latex": "\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "2π",
+    "latex": "2\\pi "
+  },
+  {
+    "source": "s→0",
+    "latex": "s\\to \\allowbreak 0"
+  },
+  {
+    "source": "s→∞",
+    "latex": "s\\to \\allowbreak \\infty "
+  },
+  {
+    "source": "1010₂=8+2=10",
+    "latex": "1010_{2}=\\allowbreak 8+2=\\allowbreak 10"
+  },
+  {
+    "source": "n",
+    "latex": "n"
+  },
+  {
+    "source": "2ⁿ-1",
+    "latex": "2^{n}-1"
+  },
+  {
+    "source": "u1=A sinθ",
+    "latex": "u_{1}=\\allowbreak A\\sin \\theta "
+  },
+  {
+    "source": "u2=A cosθ",
+    "latex": "u_{2}=\\allowbreak A\\cos \\theta "
+  },
+  {
+    "source": "θ=atan2(u1,u2)",
+    "latex": "\\theta =\\allowbreak \\operatorname{atan2}\\left(u_{1},u_{2}\\right)"
+  },
+  {
+    "source": "Ri",
+    "latex": "R_{\\mathrm{i}}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "K=-Rf/Ri",
+    "latex": "K=\\allowbreak -\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}"
+  },
+  {
+    "source": "≈Ri",
+    "latex": "\\approx R_{\\mathrm{i}}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "Rg",
+    "latex": "R_{\\mathrm{g}}"
+  },
+  {
+    "source": "K=1+Rf/Rg",
+    "latex": "K=\\allowbreak 1+\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{g}}}"
+  },
+  {
+    "source": "K=1",
+    "latex": "K=\\allowbreak 1"
+  },
+  {
+    "source": "H(s)=-Zf(s)/Zi(s)",
+    "latex": "H\\left(s\\right)=\\allowbreak -\\frac{Z_{\\mathrm{f}}\\left(s\\right)}{Z_{\\mathrm{i}}\\left(s\\right)}"
+  },
+  {
+    "source": "Ri=10 kΩ",
+    "latex": "R_{\\mathrm{i}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=90 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 90\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "0.2 V",
+    "latex": "0.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "-1.8 V",
+    "latex": "-1.8\\,\\mathrm{V}"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "2 V",
+    "latex": "2\\,\\mathrm{V}"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "β",
+    "latex": "\\beta "
+  },
+  {
+    "source": "A/(1+Aβ)",
+    "latex": "\\frac{A}{1+A\\beta }"
+  },
+  {
+    "source": "1/β",
+    "latex": "\\frac{1}{\\beta }"
+  },
+  {
+    "source": "Aβ≫1",
+    "latex": "A\\beta \\gg \\allowbreak 1"
+  },
+  {
+    "source": "NG=1+Rf/Ri",
+    "latex": "\\mathrm{NG}=\\allowbreak 1+\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}"
+  },
+  {
+    "source": "Rf/Ri",
+    "latex": "\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}"
+  },
+  {
+    "source": "VOS",
+    "latex": "V_{\\mathrm{OS}}"
+  },
+  {
+    "source": "≈",
+    "latex": "\\approx "
+  },
+  {
+    "source": "×VOS",
+    "latex": "\\times V_{\\mathrm{OS}}"
+  },
+  {
+    "source": "IB",
+    "latex": "I_{\\mathrm{B}}"
+  },
+  {
+    "source": "IOS",
+    "latex": "I_{\\mathrm{OS}}"
+  },
+  {
+    "source": "Ri∥Rf",
+    "latex": "R_{\\mathrm{i}}\\parallel R_{\\mathrm{f}}"
+  },
+  {
+    "source": "Rp=Ri∥Rf",
+    "latex": "R_{\\mathrm{p}}=\\allowbreak R_{\\mathrm{i}}\\parallel R_{\\mathrm{f}}"
+  },
+  {
+    "source": "Ri=10 kΩ",
+    "latex": "R_{\\mathrm{i}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=100 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "VOS=0.5 mV",
+    "latex": "V_{\\mathrm{OS}}=\\allowbreak 0.5\\,\\mathrm{mV}"
+  },
+  {
+    "source": "IOS=20 nA",
+    "latex": "I_{\\mathrm{OS}}=\\allowbreak 20\\,\\mathrm{nA}"
+  },
+  {
+    "source": "Rp=9.09 kΩ",
+    "latex": "R_{\\mathrm{p}}=\\allowbreak 9.09\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "NG=11",
+    "latex": "\\mathrm{NG}=\\allowbreak 11"
+  },
+  {
+    "source": "5.5 mV",
+    "latex": "5.5\\,\\mathrm{mV}"
+  },
+  {
+    "source": "2 mV",
+    "latex": "2\\,\\mathrm{mV}"
+  },
+  {
+    "source": "|Eo|≤7.5 mV",
+    "latex": "\\left|E_o\\right|\\le \\allowbreak 7.5\\,\\mathrm{mV}"
+  },
+  {
+    "source": "1 mV",
+    "latex": "1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "-10 mV",
+    "latex": "-10\\,\\mathrm{mV}"
+  },
+  {
+    "source": "Us",
+    "latex": "U_{\\mathrm{s}}"
+  },
+  {
+    "source": "Rs",
+    "latex": "R_{\\mathrm{s}}"
+  },
+  {
+    "source": "Rin",
+    "latex": "R_{\\mathrm{in}}"
+  },
+  {
+    "source": "Us·Rin/(Rs+Rin)",
+    "latex": "\\frac{U_{\\mathrm{s}}\\cdot R_{\\mathrm{in}}}{R_{\\mathrm{s}}+R_{\\mathrm{in}}}"
+  },
+  {
+    "source": "Rin≫Rs",
+    "latex": "R_{\\mathrm{in}}\\gg \\allowbreak R_{\\mathrm{s}}"
+  },
+  {
+    "source": "VOS",
+    "latex": "V_{\\mathrm{OS}}"
+  },
+  {
+    "source": "A(s)=A0/(1+s/ωb)",
+    "latex": "A\\left(s\\right)=\\allowbreak \\frac{A_{0}}{1+\\frac{s}{\\omega_{\\mathrm{b}}}}"
+  },
+  {
+    "source": "ft≈A0fb",
+    "latex": "f_{\\mathrm{t}}\\approx \\allowbreak A_{0}f_{\\mathrm{b}}"
+  },
+  {
+    "source": "fB=fb(1+A0β)",
+    "latex": "f_{\\mathrm{B}}=\\allowbreak f_{\\mathrm{b}}\\left(1+A_{0}\\beta \\right)"
+  },
+  {
+    "source": "A0β≫1",
+    "latex": "A_{0}\\beta \\gg \\allowbreak 1"
+  },
+  {
+    "source": "βft",
+    "latex": "\\beta f_{\\mathrm{t}}"
+  },
+  {
+    "source": "fB",
+    "latex": "f_{\\mathrm{B}}"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "ft=1 MHz",
+    "latex": "f_{\\mathrm{t}}=\\allowbreak 1\\,\\mathrm{MHz}"
+  },
+  {
+    "source": "SR=0.5 V/μs",
+    "latex": "\\mathrm{SR}=\\allowbreak 0.5\\,\\mathrm{V}\\,(\\symup{\\mu}\\mathrm{s})^{-1}"
+  },
+  {
+    "source": "5 V",
+    "latex": "5\\,\\mathrm{V}"
+  },
+  {
+    "source": "100 kHz",
+    "latex": "100\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "0.5×10⁶/(2π×5)=15.9 kHz",
+    "latex": "\\frac{0.5\\times 10^{6}}{2\\pi \\times 5}=\\allowbreak 15.9\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "15.9 kHz",
+    "latex": "15.9\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "1%",
+    "latex": "1\\%"
+  },
+  {
+    "source": "f≤0.1425fB≈14.25 kHz",
+    "latex": "f\\le \\allowbreak 0.1425f_{\\mathrm{B}}\\approx \\allowbreak 14.25\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "10%-90%",
+    "latex": "10\\%-90\\%"
+  },
+  {
+    "source": "tr=0.35/fB",
+    "latex": "t_{\\mathrm{r}}=\\allowbreak \\frac{0.35}{f_{\\mathrm{B}}}"
+  },
+  {
+    "source": "NG=2",
+    "latex": "\\mathrm{NG}=\\allowbreak 2"
+  },
+  {
+    "source": "ft/2",
+    "latex": "\\frac{f_{\\mathrm{t}}}{2}"
+  },
+  {
+    "source": "NG=1",
+    "latex": "\\mathrm{NG}=\\allowbreak 1"
+  },
+  {
+    "source": "ft",
+    "latex": "f_{\\mathrm{t}}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "R=10 kΩ",
+    "latex": "R=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=100 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=10 nF",
+    "latex": "C=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "Rf∥1/(sC)=Rf/(1+sRfC)",
+    "latex": "R_{\\mathrm{f}}\\parallel \\frac{1}{sC}=\\allowbreak \\frac{R_{\\mathrm{f}}}{1+sR_{\\mathrm{f}}C}"
+  },
+  {
+    "source": "1 ms",
+    "latex": "1\\,\\mathrm{ms}"
+  },
+  {
+    "source": "fc=1/(2πRfC)=159.2 Hz",
+    "latex": "f_{\\mathrm{c}}=\\allowbreak \\frac{1}{2\\pi R_{\\mathrm{f}}C}=\\allowbreak 159.2\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "s→0",
+    "latex": "s\\to \\allowbreak 0"
+  },
+  {
+    "source": "s→∞",
+    "latex": "s\\to \\allowbreak \\infty "
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "H≈-1/(sRC)",
+    "latex": "H\\approx \\allowbreak -\\frac{1}{sRC}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "H=-Rf/R-1/(sRC)",
+    "latex": "H=\\allowbreak -\\frac{R_{\\mathrm{f}}}{R}-\\frac{1}{sRC}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "Hz",
+    "latex": "\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "rad/s",
+    "latex": "\\,\\mathrm{rad\\,s^{-1}}"
+  },
+  {
+    "source": "ud=u2-u1",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak u_{2}-u_{1}"
+  },
+  {
+    "source": "uc=(u1+u2)/2",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak \\frac{u_{1}+u_{2}}{2}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "R3",
+    "latex": "R_{3}"
+  },
+  {
+    "source": "R4",
+    "latex": "R_{4}"
+  },
+  {
+    "source": "a=R2/R1",
+    "latex": "a=\\allowbreak \\frac{R_{2}}{R_{1}}"
+  },
+  {
+    "source": "b=(1+a)R4/(R3+R4)",
+    "latex": "b=\\allowbreak \\frac{\\left(1+a\\right)R_{4}}{R_{3}+R_{4}}"
+  },
+  {
+    "source": "R2/R1=R4/R3=k",
+    "latex": "\\frac{R_{2}}{R_{1}}=\\allowbreak \\frac{R_{4}}{R_{3}}=\\allowbreak k"
+  },
+  {
+    "source": "b=a=k",
+    "latex": "b=\\allowbreak a=\\allowbreak k"
+  },
+  {
+    "source": "uo=k(u2-u1)",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak k\\left(u_{2}-u_{1}\\right)"
+  },
+  {
+    "source": "1%",
+    "latex": "1\\%"
+  },
+  {
+    "source": "R1=R3=10 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{3}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=100 kΩ",
+    "latex": "R_{2}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R4=101 kΩ",
+    "latex": "R_{4}=\\allowbreak 101\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "a=10",
+    "latex": "a=\\allowbreak 10"
+  },
+  {
+    "source": "b=11×101/111=10.009009",
+    "latex": "b=\\allowbreak \\frac{11\\times 101}{111}=\\allowbreak 10.009009"
+  },
+  {
+    "source": "Kd=10.0045045",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 10.0045045"
+  },
+  {
+    "source": "Kc=0.009009",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 0.009009"
+  },
+  {
+    "source": "CMRR=1110.5≈60.91 dB",
+    "latex": "\\mathrm{CMRR}=\\allowbreak 1110.5\\approx \\allowbreak 60.91\\,\\mathrm{dB}"
+  },
+  {
+    "source": "uc=2 V",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak 2\\,\\mathrm{V}"
+  },
+  {
+    "source": "ud=1 mV",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak 1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "10.00 mV",
+    "latex": "10.00\\,\\mathrm{mV}"
+  },
+  {
+    "source": "18.02 mV",
+    "latex": "18.02\\,\\mathrm{mV}"
+  },
+  {
+    "source": "0.045%",
+    "latex": "0.045\\%"
+  },
+  {
+    "source": "u1=u2=uc",
+    "latex": "u_{1}=\\allowbreak u_{2}=\\allowbreak u_{\\mathrm{c}}"
+  },
+  {
+    "source": "Kc",
+    "latex": "K_{\\mathrm{c}}"
+  },
+  {
+    "source": "u1=-ud/2",
+    "latex": "u_{1}=\\allowbreak -\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "u2=ud/2",
+    "latex": "u_{2}=\\allowbreak \\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "Kd",
+    "latex": "K_{\\mathrm{d}}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "u1=uc+ud/2",
+    "latex": "u_{1}=\\allowbreak u_{\\mathrm{c}}+\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "u2=uc-ud/2",
+    "latex": "u_{2}=\\allowbreak u_{\\mathrm{c}}-\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "R1=(1-ε) kΩ",
+    "latex": "R_{1}=\\allowbreak \\left(1-\\epsilon \\right)\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=10(1+ε) kΩ",
+    "latex": "R_{2}=\\allowbreak 10\\left(1+\\epsilon \\right)\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R4=10(1-ε) kΩ",
+    "latex": "R_{4}=\\allowbreak 10\\left(1-\\epsilon \\right)\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R5=(1+ε) kΩ",
+    "latex": "R_{5}=\\allowbreak \\left(1+\\epsilon \\right)\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R6=100 kΩ",
+    "latex": "R_{6}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "uo1=-(R2/R1)u1",
+    "latex": "u_{o1}=\\allowbreak -\\left(\\frac{R_{2}}{R_{1}}\\right)u_{1}"
+  },
+  {
+    "source": "uo=-(R6/R4)uo1-(R6/R5)u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\left(\\frac{R_{6}}{R_{4}}\\right)u_{o1}-\\left(\\frac{R_{6}}{R_{5}}\\right)u_{2}"
+  },
+  {
+    "source": "a=R2R6/(R1R4)",
+    "latex": "a=\\allowbreak \\frac{R_{2}R_{6}}{R_{1}R_{4}}"
+  },
+  {
+    "source": "b=R6/R5",
+    "latex": "b=\\allowbreak \\frac{R_{6}}{R_{5}}"
+  },
+  {
+    "source": "ε=0",
+    "latex": "\\epsilon =\\allowbreak 0"
+  },
+  {
+    "source": "a=b=100",
+    "latex": "a=\\allowbreak b=\\allowbreak 100"
+  },
+  {
+    "source": "Kd=100",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 100"
+  },
+  {
+    "source": "Kc=0",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 0"
+  },
+  {
+    "source": "CMRR→∞",
+    "latex": "\\mathrm{CMRR}\\to \\allowbreak \\infty "
+  },
+  {
+    "source": "ε=0.01",
+    "latex": "\\epsilon =\\allowbreak 0.01"
+  },
+  {
+    "source": "a=100(1.01)/(0.99²)=103.050709",
+    "latex": "a=\\allowbreak \\frac{100\\left(1.01\\right)}{0.99^{2}}=\\allowbreak 103.050709"
+  },
+  {
+    "source": "b=100/1.01=99.009901",
+    "latex": "b=\\allowbreak \\frac{100}{1.01}=\\allowbreak 99.009901"
+  },
+  {
+    "source": "Kd=101.030305",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 101.030305"
+  },
+  {
+    "source": "Kc=4.040808",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 4.040808"
+  },
+  {
+    "source": "uc=1 V",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "4.041 V",
+    "latex": "4.041\\,\\mathrm{V}"
+  },
+  {
+    "source": "CMRR≈25.0025",
+    "latex": "\\mathrm{CMRR}\\approx \\allowbreak 25.0025"
+  },
+  {
+    "source": "27.96 dB",
+    "latex": "27.96\\,\\mathrm{dB}"
+  },
+  {
+    "source": "ud",
+    "latex": "u_{\\mathrm{d}}"
+  },
+  {
+    "source": "1%",
+    "latex": "1\\%"
+  },
+  {
+    "source": "CMRR=100",
+    "latex": "\\mathrm{CMRR}=\\allowbreak 100"
+  },
+  {
+    "source": "1=Vin-",
+    "latex": "1=\\allowbreak V_{\\mathrm{in}-}"
+  },
+  {
+    "source": "3=Vin+",
+    "latex": "3=\\allowbreak V_{\\mathrm{in}+}"
+  },
+  {
+    "source": "vm=Vin-",
+    "latex": "v_{\\mathrm{m}}=\\allowbreak V_{\\mathrm{in}-}"
+  },
+  {
+    "source": "vp=Vin+",
+    "latex": "v_{\\mathrm{p}}=\\allowbreak V_{\\mathrm{in}+}"
+  },
+  {
+    "source": "vx",
+    "latex": "v_{\\mathrm{x}}"
+  },
+  {
+    "source": "vx",
+    "latex": "v_{\\mathrm{x}}"
+  },
+  {
+    "source": "uo=A·vp-B·vm",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak A\\cdot v_{\\mathrm{p}}-B\\cdot v_{\\mathrm{m}}"
+  },
+  {
+    "source": "ud=vp-vm",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak v_{\\mathrm{p}}-v_{\\mathrm{m}}"
+  },
+  {
+    "source": "uc=(vp+vm)/2",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak \\frac{v_{\\mathrm{p}}+v_{\\mathrm{m}}}{2}"
+  },
+  {
+    "source": "Kd=(A+B)/2",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak \\frac{A+B}{2}"
+  },
+  {
+    "source": "Kc=A-B=1-R2R4/(R1R3)",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak A-B=\\allowbreak 1-\\frac{R_{2}R_{4}}{R_{1}R_{3}}"
+  },
+  {
+    "source": "R1=R4=RA",
+    "latex": "R_{1}=\\allowbreak R_{4}=\\allowbreak R_{\\mathrm{A}}"
+  },
+  {
+    "source": "R2=R3=RB",
+    "latex": "R_{2}=\\allowbreak R_{3}=\\allowbreak R_{\\mathrm{B}}"
+  },
+  {
+    "source": "Kd=1+RA/RB+2RA/RG",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 1+\\frac{R_{\\mathrm{A}}}{R_{\\mathrm{B}}}+\\frac{2R_{\\mathrm{A}}}{R_{\\mathrm{G}}}"
+  },
+  {
+    "source": "Kc=0",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 0"
+  },
+  {
+    "source": "R1=99 kΩ",
+    "latex": "R_{1}=\\allowbreak 99\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=R3=R4=100 kΩ",
+    "latex": "R_{2}=\\allowbreak R_{3}=\\allowbreak R_{4}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "RG=20 kΩ",
+    "latex": "R_{\\mathrm{G}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "A=12",
+    "latex": "A=\\allowbreak 12"
+  },
+  {
+    "source": "B=1189/99",
+    "latex": "B=\\allowbreak \\frac{1189}{99}"
+  },
+  {
+    "source": "Kd=2377/198≈12.00505",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak \\frac{2377}{198}\\approx \\allowbreak 12.00505"
+  },
+  {
+    "source": "Kc=-1/99",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak -\\frac{1}{99}"
+  },
+  {
+    "source": "CMRR=1188.5≈61.50 dB",
+    "latex": "\\mathrm{CMRR}=\\allowbreak 1188.5\\approx \\allowbreak 61.50\\,\\mathrm{dB}"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "RG",
+    "latex": "R_{\\mathrm{G}}"
+  },
+  {
+    "source": "k",
+    "latex": "k"
+  },
+  {
+    "source": "RG",
+    "latex": "R_{\\mathrm{G}}"
+  },
+  {
+    "source": "R=49.5 kΩ",
+    "latex": "R=\\allowbreak 49.5\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "RG=1 kΩ",
+    "latex": "R_{\\mathrm{G}}=\\allowbreak 1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "k=2",
+    "latex": "k=\\allowbreak 2"
+  },
+  {
+    "source": "G1=100",
+    "latex": "G_{1}=\\allowbreak 100"
+  },
+  {
+    "source": "Kd=200",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 200"
+  },
+  {
+    "source": "u1=uc-ud/2",
+    "latex": "u_{1}=\\allowbreak u_{\\mathrm{c}}-\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "u2=uc+ud/2",
+    "latex": "u_{2}=\\allowbreak u_{\\mathrm{c}}+\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "uc∓G1ud/2",
+    "latex": "u_{\\mathrm{c}}\\mp \\frac{G_{1}u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "uc=5 V",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "ud=20 mV",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak 20\\,\\mathrm{mV}"
+  },
+  {
+    "source": "4 V",
+    "latex": "4\\,\\mathrm{V}"
+  },
+  {
+    "source": "6 V",
+    "latex": "6\\,\\mathrm{V}"
+  },
+  {
+    "source": "4 V",
+    "latex": "4\\,\\mathrm{V}"
+  },
+  {
+    "source": "5 V",
+    "latex": "5\\,\\mathrm{V}"
+  },
+  {
+    "source": "g1",
+    "latex": "g_{1}"
+  },
+  {
+    "source": "G2",
+    "latex": "G_{2}"
+  },
+  {
+    "source": "g2",
+    "latex": "g_{2}"
+  },
+  {
+    "source": "RG",
+    "latex": "R_{\\mathrm{G}}"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R3",
+    "latex": "R_{3}"
+  },
+  {
+    "source": "R4",
+    "latex": "R_{4}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "R1=100 kΩ",
+    "latex": "R_{1}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C1=0.1 μF",
+    "latex": "C_{1}=\\allowbreak 0.1\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "R3/R4=9",
+    "latex": "\\frac{R_{3}}{R_{4}}=\\allowbreak 9"
+  },
+  {
+    "source": "15.9 Hz",
+    "latex": "15.9\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "Rb",
+    "latex": "R_{\\mathrm{b}}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "k·ui",
+    "latex": "k\\cdot u_{\\mathrm{i}}"
+  },
+  {
+    "source": "(1-k)ui/Rb",
+    "latex": "\\frac{\\left(1-k\\right)u_{\\mathrm{i}}}{R_{\\mathrm{b}}}"
+  },
+  {
+    "source": "Rb/(1-k)",
+    "latex": "\\frac{R_{\\mathrm{b}}}{1-k}"
+  },
+  {
+    "source": "k",
+    "latex": "k"
+  },
+  {
+    "source": "i=ui/R1-ui/R2",
+    "latex": "i=\\allowbreak \\frac{u_{\\mathrm{i}}}{R_{1}}-\\frac{u_{\\mathrm{i}}}{R_{2}}"
+  },
+  {
+    "source": "Rin=R1R2/(R2-R1)",
+    "latex": "R_{\\mathrm{in}}=\\allowbreak \\frac{R_{1}R_{2}}{R_{2}-R_{1}}"
+  },
+  {
+    "source": "R1=100 kΩ",
+    "latex": "R_{1}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=101 kΩ",
+    "latex": "R_{2}=\\allowbreak 101\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rin=10.1 MΩ",
+    "latex": "R_{\\mathrm{in}}=\\allowbreak 10.1\\,\\mathrm{M\\Omega }"
+  },
+  {
+    "source": "R1=R2",
+    "latex": "R_{1}=\\allowbreak R_{2}"
+  },
+  {
+    "source": "k>1",
+    "latex": "k>\\allowbreak 1"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "N3",
+    "latex": "N_{3}"
+  },
+  {
+    "source": "N4",
+    "latex": "N_{4}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "K1=1+R2/R1",
+    "latex": "K_{1}=\\allowbreak 1+\\frac{R_{2}}{R_{1}}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "K2",
+    "latex": "K_{2}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "-Uos1",
+    "latex": "-U_{\\mathrm{os1}}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "-Uos2",
+    "latex": "-U_{\\mathrm{os2}}"
+  },
+  {
+    "source": "N3",
+    "latex": "N_{3}"
+  },
+  {
+    "source": "Sa1",
+    "latex": "S_{\\mathrm{a1}}"
+  },
+  {
+    "source": "Sa2",
+    "latex": "S_{\\mathrm{a2}}"
+  },
+  {
+    "source": "Sb1",
+    "latex": "S_{\\mathrm{b1}}"
+  },
+  {
+    "source": "Sb2",
+    "latex": "S_{\\mathrm{b2}}"
+  },
+  {
+    "source": "Uo1=K1(UC1-Uos1)",
+    "latex": "U_{\\mathrm{o1}}=\\allowbreak K_{1}\\left(U_{\\mathrm{C1}}-U_{\\mathrm{os1}}\\right)"
+  },
+  {
+    "source": "UC1=-K2(Uo1+Uos2)",
+    "latex": "U_{\\mathrm{C1}}=\\allowbreak -K_{2}\\left(U_{\\mathrm{o1}}+U_{\\mathrm{os2}}\\right)"
+  },
+  {
+    "source": "K1K2≫1",
+    "latex": "K_{1}K_{2}\\gg \\allowbreak 1"
+  },
+  {
+    "source": "UC1≈Uos1-Uos2/K1",
+    "latex": "U_{\\mathrm{C1}}\\approx \\allowbreak U_{\\mathrm{os1}}-\\frac{U_{\\mathrm{os2}}}{K_{1}}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "UC1≈Uos1",
+    "latex": "U_{\\mathrm{C1}}\\approx \\allowbreak U_{\\mathrm{os1}}"
+  },
+  {
+    "source": "N3",
+    "latex": "N_{3}"
+  },
+  {
+    "source": "Sb1",
+    "latex": "S_{\\mathrm{b1}}"
+  },
+  {
+    "source": "Sb2",
+    "latex": "S_{\\mathrm{b2}}"
+  },
+  {
+    "source": "Sa1",
+    "latex": "S_{\\mathrm{a1}}"
+  },
+  {
+    "source": "Sa2",
+    "latex": "S_{\\mathrm{a2}}"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "-K1(Uos1+K2Uos2)/(1+K1K2)",
+    "latex": "-\\frac{K_{1}\\left(U_{\\mathrm{os1}}+K_{2}U_{\\mathrm{os2}}\\right)}{1+K_{1}K_{2}}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "Uo≈-(R2/R1)Ui",
+    "latex": "U_{\\mathrm{o}}\\approx \\allowbreak -\\left(\\frac{R_{2}}{R_{1}}\\right)U_{\\mathrm{i}}"
+  },
+  {
+    "source": "UC1",
+    "latex": "U_{\\mathrm{C1}}"
+  },
+  {
+    "source": "U",
+    "latex": "U"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "R(1+δ)",
+    "latex": "R\\left(1+\\delta \\right)"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2=R(1+δ)",
+    "latex": "R_{2}=\\allowbreak R\\left(1+\\delta \\right)"
+  },
+  {
+    "source": "R3=R",
+    "latex": "R_{3}=\\allowbreak R"
+  },
+  {
+    "source": "ub=uR3/(R1+R3)",
+    "latex": "u_{\\mathrm{b}}=\\allowbreak \\frac{uR_{3}}{R_{1}+R_{3}}"
+  },
+  {
+    "source": "ua=ub",
+    "latex": "u_{\\mathrm{a}}=\\allowbreak u_{\\mathrm{b}}"
+  },
+  {
+    "source": "u=10 V",
+    "latex": "u=\\allowbreak 10\\,\\mathrm{V}"
+  },
+  {
+    "source": "R1=R=120 Ω",
+    "latex": "R_{1}=\\allowbreak R=\\allowbreak 120\\,\\mathrm{\\Omega }"
+  },
+  {
+    "source": "ΔR=0.24 Ω",
+    "latex": "\\Delta R=\\allowbreak 0.24\\,\\mathrm{\\Omega }"
+  },
+  {
+    "source": "δ=0.002",
+    "latex": "\\delta =\\allowbreak 0.002"
+  },
+  {
+    "source": "uo=-10 mV",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -10\\,\\mathrm{mV}"
+  },
+  {
+    "source": "δ",
+    "latex": "\\delta "
+  },
+  {
+    "source": "δ",
+    "latex": "\\delta "
+  },
+  {
+    "source": "2+δ",
+    "latex": "2+\\delta "
+  },
+  {
+    "source": "1/f",
+    "latex": "\\frac{1}{f}"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "uo≈-iinRf",
+    "latex": "u_{\\mathrm{o}}\\approx \\allowbreak -i_{\\mathrm{in}}R_{\\mathrm{f}}"
+  },
+  {
+    "source": "Cf",
+    "latex": "C_{\\mathrm{f}}"
+  },
+  {
+    "source": "uo≈-Q/Cf",
+    "latex": "u_{\\mathrm{o}}\\approx \\allowbreak -\\frac{Q}{C_{\\mathrm{f}}}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "1/(2πRfCf)",
+    "latex": "\\frac{1}{2\\pi R_{\\mathrm{f}}C_{\\mathrm{f}}}"
+  },
+  {
+    "source": "Q=20 pC",
+    "latex": "Q=\\allowbreak 20\\,\\mathrm{pC}"
+  },
+  {
+    "source": "Cf=100 pF",
+    "latex": "C_{\\mathrm{f}}=\\allowbreak 100\\,\\mathrm{pF}"
+  },
+  {
+    "source": "-0.20 V",
+    "latex": "-0.20\\,\\mathrm{V}"
+  },
+  {
+    "source": "fL≈10 Hz",
+    "latex": "f_{\\mathrm{L}}\\approx \\allowbreak 10\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "Rf≈1/(2π×10×100 pF)=159 MΩ",
+    "latex": "R_{\\mathrm{f}}\\approx \\allowbreak \\frac{1}{2\\pi \\times 10\\times 100\\,\\mathrm{pF}}=\\allowbreak 159\\,\\mathrm{M\\Omega }"
+  },
+  {
+    "source": "us=Ac[1+m cosΩt]cosωct",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak A_c\\left[1+m\\cos \\Omega t\\right]\\cos \\omega_{\\mathrm{c}}t"
+  },
+  {
+    "source": "m≤1",
+    "latex": "m\\le \\allowbreak 1"
+  },
+  {
+    "source": "us=k·x(t)cosωct",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak k\\cdot x\\left(t\\right)\\cos \\omega_{\\mathrm{c}}t"
+  },
+  {
+    "source": "x",
+    "latex": "x"
+  },
+  {
+    "source": "us=x(t)·q(t)",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak x\\left(t\\right)\\cdot q\\left(t\\right)"
+  },
+  {
+    "source": "q=±1",
+    "latex": "q=\\allowbreak \\pm 1"
+  },
+  {
+    "source": "us=2[1+0.3cos(2π×100t)]cos(2π×10000t) V",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak 2\\left[1+0.3\\cos \\left(2\\pi \\times 100t\\right)\\right]\\cos \\left(2\\pi \\times 10000t\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "cosαcosβ=[cos(α+β)+cos(α-β)]/2",
+    "latex": "\\cos \\alpha \\cos \\beta =\\allowbreak \\frac{\\cos \\left(\\alpha +\\beta \\right)+\\cos \\left(\\alpha -\\beta \\right)}{2}"
+  },
+  {
+    "source": "10 kHz",
+    "latex": "10\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "2 V",
+    "latex": "2\\,\\mathrm{V}"
+  },
+  {
+    "source": "9.9 kHz",
+    "latex": "9.9\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "10.1 kHz",
+    "latex": "10.1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "0.3 V",
+    "latex": "0.3\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.6 V",
+    "latex": "2.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "1.4 V",
+    "latex": "1.4\\,\\mathrm{V}"
+  },
+  {
+    "source": "(2.6-1.4)/(2.6+1.4)=0.3",
+    "latex": "\\frac{2.6-1.4}{2.6+1.4}=\\allowbreak 0.3"
+  },
+  {
+    "source": "2cos(2π×100t)cos(2π×10000t)",
+    "latex": "2\\cos \\left(2\\pi \\times 100t\\right)\\cos \\left(2\\pi \\times 10000t\\right)"
+  },
+  {
+    "source": "10 kHz",
+    "latex": "10\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "|cos(2π×100t)|",
+    "latex": "\\left|\\cos \\left(2\\pi \\times 100t\\right)\\right|"
+  },
+  {
+    "source": "1/2",
+    "latex": "\\frac{1}{2}"
+  },
+  {
+    "source": "fc=100 kHz",
+    "latex": "f_{\\mathrm{c}}=\\allowbreak 100\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "fm=1 kHz",
+    "latex": "f_{\\mathrm{m}}=\\allowbreak 1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "m=0.5",
+    "latex": "m=\\allowbreak 0.5"
+  },
+  {
+    "source": "RL=10 kΩ",
+    "latex": "R_{\\mathrm{L}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "1/ωc=1.59 μs",
+    "latex": "\\frac{1}{\\omega_{\\mathrm{c}}}=\\allowbreak 1.59\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "1/Ω=159 μs",
+    "latex": "\\frac{1}{\\Omega }=\\allowbreak 159\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "276 μs",
+    "latex": "276\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "τ=20 μs",
+    "latex": "\\tau =\\allowbreak 20\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "C=2 nF",
+    "latex": "C=\\allowbreak 2\\,\\mathrm{nF}"
+  },
+  {
+    "source": "R1=R2=R3=R4/2",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak R_{3}=\\allowbreak \\frac{R_{4}}{2}"
+  },
+  {
+    "source": "us>0",
+    "latex": "u_{\\mathrm{s}}>\\allowbreak 0"
+  },
+  {
+    "source": "VD1",
+    "latex": "V_{\\mathrm{D1}}"
+  },
+  {
+    "source": "VD2",
+    "latex": "V_{\\mathrm{D2}}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "VD1",
+    "latex": "V_{\\mathrm{D1}}"
+  },
+  {
+    "source": "us",
+    "latex": "u_{\\mathrm{s}}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "us",
+    "latex": "u_{\\mathrm{s}}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "us",
+    "latex": "u_{\\mathrm{s}}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "R3",
+    "latex": "R_{3}"
+  },
+  {
+    "source": "uo=us",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak u_{\\mathrm{s}}"
+  },
+  {
+    "source": "us<0",
+    "latex": "u_{\\mathrm{s}}<\\allowbreak 0"
+  },
+  {
+    "source": "VD2",
+    "latex": "V_{\\mathrm{D2}}"
+  },
+  {
+    "source": "VD1",
+    "latex": "V_{\\mathrm{D1}}"
+  },
+  {
+    "source": "N1",
+    "latex": "N_{1}"
+  },
+  {
+    "source": "uA=(1+R2/R1)us=2us",
+    "latex": "u_{\\mathrm{A}}=\\allowbreak \\left(1+\\frac{R_{2}}{R_{1}}\\right)u_{\\mathrm{s}}=\\allowbreak 2u_{\\mathrm{s}}"
+  },
+  {
+    "source": "N2",
+    "latex": "N_{2}"
+  },
+  {
+    "source": "uo=|us|",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak \\left|u_{\\mathrm{s}}\\right|"
+  },
+  {
+    "source": "uo=-|us|",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\left|u_{\\mathrm{s}}\\right|"
+  },
+  {
+    "source": "Um sinωt",
+    "latex": "U_{\\mathrm{m}}\\sin \\omega t"
+  },
+  {
+    "source": "Um|sinωt|",
+    "latex": "U_{\\mathrm{m}}\\left|\\sin \\omega t\\right|"
+  },
+  {
+    "source": "2Um/π",
+    "latex": "\\frac{2U_{\\mathrm{m}}}{\\pi }"
+  },
+  {
+    "source": "V1",
+    "latex": "V1"
+  },
+  {
+    "source": "V2",
+    "latex": "V2"
+  },
+  {
+    "source": "R4",
+    "latex": "R_{4}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "R1=R2",
+    "latex": "R_{1}=\\allowbreak R_{2}"
+  },
+  {
+    "source": "R3′=2R3",
+    "latex": "R_{3}'=\\allowbreak 2R_{3}"
+  },
+  {
+    "source": "R4=R3′",
+    "latex": "R_{4}=\\allowbreak R_{3}'"
+  },
+  {
+    "source": "uo=-(R4/R3′)us-(R4/R3)uA=-us-2uA",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\left(\\frac{R_{4}}{R_{3}'}\\right)u_{\\mathrm{s}}-\\left(\\frac{R_{4}}{R_{3}}\\right)u_{\\mathrm{A}}=\\allowbreak -u_{\\mathrm{s}}-2u_{\\mathrm{A}}"
+  },
+  {
+    "source": "Uc",
+    "latex": "U_{\\mathrm{c}}"
+  },
+  {
+    "source": "V2",
+    "latex": "V2"
+  },
+  {
+    "source": "V1",
+    "latex": "V1"
+  },
+  {
+    "source": "uA=-us",
+    "latex": "u_{\\mathrm{A}}=\\allowbreak -u_{\\mathrm{s}}"
+  },
+  {
+    "source": "uo=-us+2us=us",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -u_{\\mathrm{s}}+2u_{\\mathrm{s}}=\\allowbreak u_{\\mathrm{s}}"
+  },
+  {
+    "source": "Uc",
+    "latex": "U_{\\mathrm{c}}"
+  },
+  {
+    "source": "V1",
+    "latex": "V1"
+  },
+  {
+    "source": "V2",
+    "latex": "V2"
+  },
+  {
+    "source": "uA=0",
+    "latex": "u_{\\mathrm{A}}=\\allowbreak 0"
+  },
+  {
+    "source": "uo=-us",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -u_{\\mathrm{s}}"
+  },
+  {
+    "source": "uo=q(t)us",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak q\\left(t\\right)u_{\\mathrm{s}}"
+  },
+  {
+    "source": "q",
+    "latex": "q"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "Zf=R4/(1+sR4C)",
+    "latex": "Z_{\\mathrm{f}}=\\allowbreak \\frac{R_{4}}{1+sR_{4}C}"
+  },
+  {
+    "source": "us=X(t)cosωct",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak X\\left(t\\right)\\cos \\omega_{\\mathrm{c}}t"
+  },
+  {
+    "source": "q=sgn(cosωct)",
+    "latex": "q=\\allowbreak \\operatorname{sgn}\\left(\\cos \\omega_{\\mathrm{c}}t\\right)"
+  },
+  {
+    "source": "X(t)",
+    "latex": "X\\left(t\\right)"
+  },
+  {
+    "source": "uo≈(2/π)X(t)",
+    "latex": "u_{\\mathrm{o}}\\approx \\allowbreak \\left(\\frac{2}{\\pi }\\right)X\\left(t\\right)"
+  },
+  {
+    "source": "X",
+    "latex": "X"
+  },
+  {
+    "source": "Ucos(ωct+φ)",
+    "latex": "U_{\\mathrm{c}}os\\left(\\omega_{\\mathrm{c}}t+\\varphi \\right)"
+  },
+  {
+    "source": "Vcosωct",
+    "latex": "V\\cos \\omega_{\\mathrm{c}}t"
+  },
+  {
+    "source": "k",
+    "latex": "k"
+  },
+  {
+    "source": "kUV cosφ/2",
+    "latex": "\\frac{kUV\\cos \\varphi }{2}"
+  },
+  {
+    "source": "±1",
+    "latex": "\\pm 1"
+  },
+  {
+    "source": "q=sgn(cosωct)",
+    "latex": "q=\\allowbreak \\operatorname{sgn}\\left(\\cos \\omega_{\\mathrm{c}}t\\right)"
+  },
+  {
+    "source": "2U cosφ/π",
+    "latex": "\\frac{2U\\cos \\varphi }{\\pi }"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "φ=0°",
+    "latex": "\\varphi =\\allowbreak 0^{\\circ}"
+  },
+  {
+    "source": "0.6366 V",
+    "latex": "0.6366\\,\\mathrm{V}"
+  },
+  {
+    "source": "φ=60°",
+    "latex": "\\varphi =\\allowbreak 60^{\\circ}"
+  },
+  {
+    "source": "0.3183 V",
+    "latex": "0.3183\\,\\mathrm{V}"
+  },
+  {
+    "source": "φ=90°",
+    "latex": "\\varphi =\\allowbreak 90^{\\circ}"
+  },
+  {
+    "source": "φ=180°",
+    "latex": "\\varphi =\\allowbreak 180^{\\circ}"
+  },
+  {
+    "source": "-0.6366 V",
+    "latex": "-0.6366\\,\\mathrm{V}"
+  },
+  {
+    "source": "ωi=ωc+kf x(t)",
+    "latex": "\\omega_{\\mathrm{i}}=\\allowbreak \\omega_{\\mathrm{c}}+k_fx\\left(t\\right)"
+  },
+  {
+    "source": "x",
+    "latex": "x"
+  },
+  {
+    "source": "(ωc+kfx)t",
+    "latex": "\\left(\\omega_{\\mathrm{c}}+k_fx\\right)t"
+  },
+  {
+    "source": "ωct+kp x(t)",
+    "latex": "\\omega_{\\mathrm{c}}t+k_px\\left(t\\right)"
+  },
+  {
+    "source": "Tw",
+    "latex": "T_{\\mathrm{w}}"
+  },
+  {
+    "source": "UmTw/T",
+    "latex": "\\frac{U_{\\mathrm{m}}T_{\\mathrm{w}}}{T}"
+  },
+  {
+    "source": "50%",
+    "latex": "50\\%"
+  },
+  {
+    "source": "0≤φ≤π",
+    "latex": "0\\le \\allowbreak \\varphi \\le \\allowbreak \\pi "
+  },
+  {
+    "source": "UH·φ/π",
+    "latex": "\\frac{U_{\\mathrm{H}}\\cdot \\varphi }{\\pi }"
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "→",
+    "latex": "\\to "
+  },
+  {
+    "source": "D(s)=s²+(ω0/Q)s+ω0²=s²+αω0s+ω0²",
+    "latex": "D\\left(s\\right)=\\allowbreak s^{2}+\\left(\\frac{\\omega_{0}}{Q}\\right)s+\\omega_{0}^{2}=\\allowbreak s^{2}+\\alpha \\omega_{0}s+\\omega_{0}^{2}"
+  },
+  {
+    "source": "α=1/Q",
+    "latex": "\\alpha =\\allowbreak \\frac{1}{Q}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "f0=ω0/(2π)",
+    "latex": "f_{0}=\\allowbreak \\frac{\\omega_{0}}{2\\pi }"
+  },
+  {
+    "source": "Kp·ω0²/D(s)",
+    "latex": "\\frac{K_{\\mathrm{p}}\\cdot \\omega_{0}^{2}}{D\\left(s\\right)}"
+  },
+  {
+    "source": "Kp",
+    "latex": "K_{\\mathrm{p}}"
+  },
+  {
+    "source": "Kp·s²/D(s)",
+    "latex": "\\frac{K_{\\mathrm{p}}\\cdot s^{2}}{D\\left(s\\right)}"
+  },
+  {
+    "source": "Kp",
+    "latex": "K_{\\mathrm{p}}"
+  },
+  {
+    "source": "Kp·(ω0/Q)s/D(s)",
+    "latex": "\\frac{K_{\\mathrm{p}}\\cdot \\left(\\frac{\\omega_{0}}{Q}\\right)s}{D\\left(s\\right)}"
+  },
+  {
+    "source": "Kp",
+    "latex": "K_{\\mathrm{p}}"
+  },
+  {
+    "source": "Kp·(s²+ω0²)/D(s)",
+    "latex": "\\frac{K_{\\mathrm{p}}\\cdot \\left(s^{2}+\\omega_{0}^{2}\\right)}{D\\left(s\\right)}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "Kp",
+    "latex": "K_{\\mathrm{p}}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "|Kp|Q",
+    "latex": "\\left|K_{\\mathrm{p}}\\right|Q"
+  },
+  {
+    "source": "Q=1/√2",
+    "latex": "Q=\\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "-40 dB",
+    "latex": "-40\\,\\mathrm{dB}"
+  },
+  {
+    "source": "+40 dB",
+    "latex": "+40\\,\\mathrm{dB}"
+  },
+  {
+    "source": "I",
+    "latex": "I"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "K",
+    "latex": "K"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "ux",
+    "latex": "u_{\\mathrm{x}}"
+  },
+  {
+    "source": "up",
+    "latex": "u_{\\mathrm{p}}"
+  },
+  {
+    "source": "uo=K·up",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak K\\cdot u_{\\mathrm{p}}"
+  },
+  {
+    "source": "K=1+R0/R",
+    "latex": "K=\\allowbreak 1+\\frac{R_{0}}{R}"
+  },
+  {
+    "source": "ux=(1+sR2C2)up",
+    "latex": "u_{\\mathrm{x}}=\\allowbreak \\left(1+sR_{2}C_{2}\\right)u_{\\mathrm{p}}"
+  },
+  {
+    "source": "up",
+    "latex": "u_{\\mathrm{p}}"
+  },
+  {
+    "source": "ω0=1/√(R1R2C1C2)",
+    "latex": "\\omega_{0}=\\allowbreak \\frac{1}{\\sqrt{R_{1}R_{2}C_{1}C_{2}}}"
+  },
+  {
+    "source": "αω0=(1/R1+1/R2)/C1+(1-K)/(R2C2)",
+    "latex": "\\alpha \\omega_{0}=\\allowbreak \\frac{\\frac{1}{R_{1}}+\\frac{1}{R_{2}}}{C_{1}}+\\frac{1-K}{R_{2}C_{2}}"
+  },
+  {
+    "source": "R1=R2=Rf",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak R_{\\mathrm{f}}"
+  },
+  {
+    "source": "C1=C2=Cf",
+    "latex": "C_{1}=\\allowbreak C_{2}=\\allowbreak C_{\\mathrm{f}}"
+  },
+  {
+    "source": "ω0=1/(RfCf)",
+    "latex": "\\omega_{0}=\\allowbreak \\frac{1}{R_{\\mathrm{f}}C_{\\mathrm{f}}}"
+  },
+  {
+    "source": "α=3-K",
+    "latex": "\\alpha =\\allowbreak 3-K"
+  },
+  {
+    "source": "Q=1/(3-K)",
+    "latex": "Q=\\allowbreak \\frac{1}{3-K}"
+  },
+  {
+    "source": "K=3-√2≈1.5858",
+    "latex": "K=\\allowbreak 3-\\sqrt{2}\\approx \\allowbreak 1.5858"
+  },
+  {
+    "source": "f0=1 kHz",
+    "latex": "f_{0}=\\allowbreak 1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Cf=10 nF",
+    "latex": "C_{\\mathrm{f}}=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "Rf=15.915 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 15.915\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R=10 kΩ",
+    "latex": "R=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R0=(K-1)R=5.858 kΩ",
+    "latex": "R_{0}=\\allowbreak \\left(K-1\\right)R=\\allowbreak 5.858\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "K",
+    "latex": "K"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "K≥3",
+    "latex": "K\\ge \\allowbreak 3"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "K",
+    "latex": "K"
+  },
+  {
+    "source": "R1=R2=Rf",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak R_{\\mathrm{f}}"
+  },
+  {
+    "source": "C1=C2=Cf",
+    "latex": "C_{1}=\\allowbreak C_{2}=\\allowbreak C_{\\mathrm{f}}"
+  },
+  {
+    "source": "Q=1/(3-K)",
+    "latex": "Q=\\allowbreak \\frac{1}{3-K}"
+  },
+  {
+    "source": "f0=1/(2πRfCf)",
+    "latex": "f_{0}=\\allowbreak \\frac{1}{2\\pi R_{\\mathrm{f}}C_{\\mathrm{f}}}"
+  },
+  {
+    "source": "R1=R2=15.9 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak 15.9\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C1=C2=1 μF",
+    "latex": "C_{1}=\\allowbreak C_{2}=\\allowbreak 1\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "R=10 kΩ",
+    "latex": "R=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R0=5.9 kΩ",
+    "latex": "R_{0}=\\allowbreak 5.9\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "K=1.59",
+    "latex": "K=\\allowbreak 1.59"
+  },
+  {
+    "source": "α=3-K=1.41",
+    "latex": "\\alpha =\\allowbreak 3-K=\\allowbreak 1.41"
+  },
+  {
+    "source": "Q=0.7092",
+    "latex": "Q=\\allowbreak 0.7092"
+  },
+  {
+    "source": "ω0=62.893 rad/s",
+    "latex": "\\omega_{0}=\\allowbreak 62.893\\,\\mathrm{rad\\,s^{-1}}"
+  },
+  {
+    "source": "f0=10.010 Hz",
+    "latex": "f_{0}=\\allowbreak 10.010\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "10 Hz",
+    "latex": "10\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "1 kHz",
+    "latex": "1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "0.01 μF",
+    "latex": "0.01\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "1 kHz",
+    "latex": "1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "μF",
+    "latex": "\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "nF",
+    "latex": "\\,\\mathrm{nF}"
+  },
+  {
+    "source": "K=1",
+    "latex": "K=\\allowbreak 1"
+  },
+  {
+    "source": "Q=0.5",
+    "latex": "Q=\\allowbreak 0.5"
+  },
+  {
+    "source": "K=1",
+    "latex": "K=\\allowbreak 1"
+  },
+  {
+    "source": "R1=R2",
+    "latex": "R_{1}=\\allowbreak R_{2}"
+  },
+  {
+    "source": "Q=√(C1/C2)/2",
+    "latex": "Q=\\allowbreak \\frac{\\sqrt{\\frac{C_{1}}{C_{2}}}}{2}"
+  },
+  {
+    "source": "C1=2C2",
+    "latex": "C_{1}=\\allowbreak 2C_{2}"
+  },
+  {
+    "source": "Q=1/√2",
+    "latex": "Q=\\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "R3",
+    "latex": "R_{3}"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "ux",
+    "latex": "u_{\\mathrm{x}}"
+  },
+  {
+    "source": "ux/R2=-sC2uo",
+    "latex": "\\frac{u_{\\mathrm{x}}}{R_{2}}=\\allowbreak -sC_{2}u_{\\mathrm{o}}"
+  },
+  {
+    "source": "(ux-ui)/R1+ux/R2+(ux-uo)/R3+sC1ux=0",
+    "latex": "\\frac{u_{\\mathrm{x}}-u_{\\mathrm{i}}}{R_{1}}+\\frac{u_{\\mathrm{x}}}{R_{2}}+\\frac{u_{\\mathrm{x}}-u_{\\mathrm{o}}}{R_{3}}+sC_{1}u_{\\mathrm{x}}=\\allowbreak 0"
+  },
+  {
+    "source": "50 kΩ",
+    "latex": "50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Q=0.707≈1/√2",
+    "latex": "Q=\\allowbreak 0.707\\approx \\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "f0=500 Hz",
+    "latex": "f_{0}=\\allowbreak 500\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "50 kΩ",
+    "latex": "50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R1=R2=R3=R=50 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak R_{3}=\\allowbreak R=\\allowbreak 50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "50 kΩ",
+    "latex": "50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Cf=√(C1C2)=1/(2πf0R)=6.366 nF",
+    "latex": "C_{\\mathrm{f}}=\\allowbreak \\sqrt{C_{1}C_{2}}=\\allowbreak \\frac{1}{2\\pi f_{0}R}=\\allowbreak 6.366\\,\\mathrm{nF}"
+  },
+  {
+    "source": "Q=√(C1/C2)/3",
+    "latex": "Q=\\allowbreak \\frac{\\sqrt{\\frac{C_{1}}{C_{2}}}}{3}"
+  },
+  {
+    "source": "C1/C2≈4.5",
+    "latex": "\\frac{C_{1}}{C_{2}}\\approx \\allowbreak 4.5"
+  },
+  {
+    "source": "Q≈0.707",
+    "latex": "Q\\approx \\allowbreak 0.707"
+  },
+  {
+    "source": "f0=500 Hz",
+    "latex": "f_{0}=\\allowbreak 500\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "-ω0²/(s²+√2ω0s+ω0²)",
+    "latex": "-\\frac{\\omega_{0}^{2}}{s^{2}+\\sqrt{2}\\omega_{0}s+\\omega_{0}^{2}}"
+  },
+  {
+    "source": "ω0≈3141.59 rad/s",
+    "latex": "\\omega_{0}\\approx \\allowbreak 3141.59\\,\\mathrm{rad\\,s^{-1}}"
+  },
+  {
+    "source": "Q=1/3",
+    "latex": "Q=\\allowbreak \\frac{1}{3}"
+  },
+  {
+    "source": "K",
+    "latex": "K"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "Y1",
+    "latex": "Y_{1}"
+  },
+  {
+    "source": "Y2",
+    "latex": "Y_{2}"
+  },
+  {
+    "source": "Y3",
+    "latex": "Y_{3}"
+  },
+  {
+    "source": "Y5",
+    "latex": "Y_{5}"
+  },
+  {
+    "source": "Y4",
+    "latex": "Y_{4}"
+  },
+  {
+    "source": "Y1=1/R1",
+    "latex": "Y_{1}=\\allowbreak \\frac{1}{R_{1}}"
+  },
+  {
+    "source": "Y2=1/R2",
+    "latex": "Y_{2}=\\allowbreak \\frac{1}{R_{2}}"
+  },
+  {
+    "source": "Y3=1/R3",
+    "latex": "Y_{3}=\\allowbreak \\frac{1}{R_{3}}"
+  },
+  {
+    "source": "Y4=sC2",
+    "latex": "Y_{4}=\\allowbreak sC_{2}"
+  },
+  {
+    "source": "Y5=sC1",
+    "latex": "Y_{5}=\\allowbreak sC_{1}"
+  },
+  {
+    "source": "Y1=sC1",
+    "latex": "Y_{1}=\\allowbreak sC_{1}"
+  },
+  {
+    "source": "Y2=sC2",
+    "latex": "Y_{2}=\\allowbreak sC_{2}"
+  },
+  {
+    "source": "Y3=sC3",
+    "latex": "Y_{3}=\\allowbreak sC_{3}"
+  },
+  {
+    "source": "Y4=1/R2",
+    "latex": "Y_{4}=\\allowbreak \\frac{1}{R_{2}}"
+  },
+  {
+    "source": "Y5=1/R1",
+    "latex": "Y_{5}=\\allowbreak \\frac{1}{R_{1}}"
+  },
+  {
+    "source": "Kp=-C1/C3",
+    "latex": "K_{\\mathrm{p}}=\\allowbreak -\\frac{C_{1}}{C_{3}}"
+  },
+  {
+    "source": "ω0²=1/(R1R2C2C3)",
+    "latex": "\\omega_{0}^{2}=\\allowbreak \\frac{1}{R_{1}R_{2}C_{2}C_{3}}"
+  },
+  {
+    "source": "(C1+C2+C3)/(R2C2C3)",
+    "latex": "\\frac{C_{1}+C_{2}+C_{3}}{R_{2}C_{2}C_{3}}"
+  },
+  {
+    "source": "fp=1 kHz",
+    "latex": "f_{\\mathrm{p}}=\\allowbreak 1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "1 dB",
+    "latex": "1\\,\\mathrm{dB}"
+  },
+  {
+    "source": "fs=3 kHz",
+    "latex": "f_{\\mathrm{s}}=\\allowbreak 3\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "30 dB",
+    "latex": "30\\,\\mathrm{dB}"
+  },
+  {
+    "source": "1/[1+(f/fc)²ⁿ]",
+    "latex": "\\frac{1}{1+\\left(\\frac{f}{f_{\\mathrm{c}}}\\right)^{2n}}"
+  },
+  {
+    "source": "fc≥1.184 kHz",
+    "latex": "f_{\\mathrm{c}}\\ge \\allowbreak 1.184\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "fc≤1.265 kHz",
+    "latex": "f_{\\mathrm{c}}\\le \\allowbreak 1.265\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "fc=1.2 kHz",
+    "latex": "f_{\\mathrm{c}}=\\allowbreak 1.2\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Rj",
+    "latex": "R_j"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "vp",
+    "latex": "v_{\\mathrm{p}}"
+  },
+  {
+    "source": "uo=6u3-0.5u2-4u1",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 6u_{3}-0.5u_{2}-4u_{1}"
+  },
+  {
+    "source": "Rf=40 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 40\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "80 kΩ",
+    "latex": "80\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rg=80 kΩ",
+    "latex": "R_{\\mathrm{g}}=\\allowbreak 80\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u3",
+    "latex": "u_{3}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "-(40/10)u1=-4u1",
+    "latex": "-\\left(\\frac{40}{10}\\right)u_{1}=\\allowbreak -4u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "80 kΩ",
+    "latex": "80\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "-(40/80)u2=-0.5u2",
+    "latex": "-\\left(\\frac{40}{80}\\right)u_{2}=\\allowbreak -0.5u_{2}"
+  },
+  {
+    "source": "80 kΩ",
+    "latex": "80\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u3",
+    "latex": "u_{3}"
+  },
+  {
+    "source": "[1+4+0.5+0.5]u3=6u3",
+    "latex": "\\left[1+4+0.5+0.5\\right]u_{3}=\\allowbreak 6u_{3}"
+  },
+  {
+    "source": "Rg",
+    "latex": "R_{\\mathrm{g}}"
+  },
+  {
+    "source": "1+Rf/R1+Rf/R2",
+    "latex": "1+\\frac{R_{\\mathrm{f}}}{R_{1}}+\\frac{R_{\\mathrm{f}}}{R_{2}}"
+  },
+  {
+    "source": "4u3-0.5u2-3u1",
+    "latex": "4u_{3}-0.5u_{2}-3u_{1}"
+  },
+  {
+    "source": "(8/9)u3",
+    "latex": "\\left(\\frac{8}{9}\\right)u_{3}"
+  },
+  {
+    "source": "4.5×8/9=4",
+    "latex": "\\frac{4.5\\times 8}{9}=\\allowbreak 4"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "H=-1/(sR1C)",
+    "latex": "H=\\allowbreak -\\frac{1}{sR_{1}C}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "H=-R2/R1-1/(sR1C)",
+    "latex": "H=\\allowbreak -\\frac{R_{2}}{R_{1}}-\\frac{1}{sR_{1}C}"
+  },
+  {
+    "source": "R1=R2=5 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak 5\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=1 μF",
+    "latex": "C=\\allowbreak 1\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "±2 V",
+    "latex": "\\pm 2\\,\\mathrm{V}"
+  },
+  {
+    "source": "10 ms",
+    "latex": "10\\,\\mathrm{ms}"
+  },
+  {
+    "source": "+2 V",
+    "latex": "+2\\,\\mathrm{V}"
+  },
+  {
+    "source": "R1C=5 ms",
+    "latex": "R_{1}C=\\allowbreak 5\\,\\mathrm{ms}"
+  },
+  {
+    "source": "2/0.005=400 V/s",
+    "latex": "\\frac{2}{0.005}=\\allowbreak 400\\,\\mathrm{V\\,s^{-1}}"
+  },
+  {
+    "source": "vI",
+    "latex": "v_{\\mathrm{I}}"
+  },
+  {
+    "source": "uo",
+    "latex": "u_{\\mathrm{o}}"
+  },
+  {
+    "source": "0 V",
+    "latex": "0\\,\\mathrm{V}"
+  },
+  {
+    "source": "-2 V",
+    "latex": "-2\\,\\mathrm{V}"
+  },
+  {
+    "source": "0<t<5 ms",
+    "latex": "0<\\allowbreak t<\\allowbreak 5\\,\\mathrm{ms}"
+  },
+  {
+    "source": "-400t V",
+    "latex": "-400t\\,\\mathrm{V}"
+  },
+  {
+    "source": "t",
+    "latex": "t"
+  },
+  {
+    "source": "-2-400t V",
+    "latex": "-2-400t\\,\\mathrm{V}"
+  },
+  {
+    "source": "-2 V",
+    "latex": "-2\\,\\mathrm{V}"
+  },
+  {
+    "source": "4 V",
+    "latex": "4\\,\\mathrm{V}"
+  },
+  {
+    "source": "5<t<10 ms",
+    "latex": "5<\\allowbreak t<\\allowbreak 10\\,\\mathrm{ms}"
+  },
+  {
+    "source": "-2+400(t-0.005)",
+    "latex": "-2+400\\left(t-0.005\\right)"
+  },
+  {
+    "source": "400(t-0.005) V",
+    "latex": "400\\left(t-0.005\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "0 V",
+    "latex": "0\\,\\mathrm{V}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "H(s)=-RfCs",
+    "latex": "H\\left(s\\right)=\\allowbreak -R_{\\mathrm{f}}Cs"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "|sR1C|≪1",
+    "latex": "\\left|sR_{1}C\\right|\\ll \\allowbreak 1"
+  },
+  {
+    "source": "-Rf/R1",
+    "latex": "-\\frac{R_{\\mathrm{f}}}{R_{1}}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "Cf",
+    "latex": "C_{\\mathrm{f}}"
+  },
+  {
+    "source": "Rf=100 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=10 nF",
+    "latex": "C=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "R1=10 kΩ",
+    "latex": "R_{1}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "ui=0.5sin(2π×100t) V",
+    "latex": "u_{\\mathrm{i}}=\\allowbreak 0.5\\sin \\left(2\\pi \\times 100t\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "Cf",
+    "latex": "C_{\\mathrm{f}}"
+  },
+  {
+    "source": "RfC·2πf·0.5=0.3142 V",
+    "latex": "R_{\\mathrm{f}}C\\cdot 2\\pi f\\cdot 0.5=\\allowbreak 0.3142\\,\\mathrm{V}"
+  },
+  {
+    "source": "R1C=0.1 ms",
+    "latex": "R_{1}C=\\allowbreak 0.1\\,\\mathrm{ms}"
+  },
+  {
+    "source": "ωR1C=0.06283",
+    "latex": "\\omega R_{1}C=\\allowbreak 0.06283"
+  },
+  {
+    "source": "0.3142/√(1+0.06283²)=0.3135 V",
+    "latex": "\\frac{0.3142}{\\sqrt{1+0.06283^{2}}}=\\allowbreak 0.3135\\,\\mathrm{V}"
+  },
+  {
+    "source": "-90°-arctan(0.06283)≈-93.60°",
+    "latex": "-90^{\\circ}-\\arctan \\left(0.06283\\right)\\approx \\allowbreak -93.60^{\\circ}"
+  },
+  {
+    "source": "1/(2πR1C)=1591.5 Hz",
+    "latex": "\\frac{1}{2\\pi R_{1}C}=\\allowbreak 1591.5\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "Kp+Ki/s+Kd s",
+    "latex": "K_{\\mathrm{p}}+\\frac{K_{\\mathrm{i}}}{s}+K_{\\mathrm{d}}s"
+  },
+  {
+    "source": "CH",
+    "latex": "C_{\\mathrm{H}}"
+  },
+  {
+    "source": "CH",
+    "latex": "C_{\\mathrm{H}}"
+  },
+  {
+    "source": "Ron",
+    "latex": "R_{\\mathrm{on}}"
+  },
+  {
+    "source": "CH",
+    "latex": "C_{\\mathrm{H}}"
+  },
+  {
+    "source": "ε",
+    "latex": "\\epsilon "
+  },
+  {
+    "source": "tacq≥RC·ln(1/ε)",
+    "latex": "t_{\\mathrm{acq}}\\ge \\allowbreak RC\\cdot \\ln \\left(\\frac{1}{\\epsilon }\\right)"
+  },
+  {
+    "source": "CH",
+    "latex": "C_{\\mathrm{H}}"
+  },
+  {
+    "source": "abs(ΔV)≈Ileak·TH/CH",
+    "latex": "\\left|\\Delta V\\right|\\approx \\allowbreak \\frac{I_{\\mathrm{leak}}\\cdot T_{\\mathrm{H}}}{C_{\\mathrm{H}}}"
+  },
+  {
+    "source": "CH",
+    "latex": "C_{\\mathrm{H}}"
+  },
+  {
+    "source": "abs(ΔV)≈Qinj/CH",
+    "latex": "\\left|\\Delta V\\right|\\approx \\allowbreak \\frac{Q_{\\mathrm{inj}}}{C_{\\mathrm{H}}}"
+  },
+  {
+    "source": "Δt",
+    "latex": "\\Delta t"
+  },
+  {
+    "source": "abs(ΔV)≈",
+    "latex": "\\left|\\Delta V\\right|\\approx \\allowbreak "
+  },
+  {
+    "source": "·abs(Δt)",
+    "latex": "\\cdot \\left|\\Delta t\\right|"
+  },
+  {
+    "source": "10 nA",
+    "latex": "10\\,\\mathrm{nA}"
+  },
+  {
+    "source": "CH=10 nF",
+    "latex": "C_{\\mathrm{H}}=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "100 μs",
+    "latex": "100\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "0.1 mV",
+    "latex": "0.1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "1 pC",
+    "latex": "1\\,\\mathrm{pC}"
+  },
+  {
+    "source": "0.1 mV",
+    "latex": "0.1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "1 kΩ",
+    "latex": "1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "RC=10 μs",
+    "latex": "RC=\\allowbreak 10\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "0.1%",
+    "latex": "0.1\\%"
+  },
+  {
+    "source": "10×ln1000≈69.1 μs",
+    "latex": "10\\times \\ln 1000\\approx \\allowbreak 69.1\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "CH",
+    "latex": "C_{\\mathrm{H}}"
+  },
+  {
+    "source": "Ron",
+    "latex": "R_{\\mathrm{on}}"
+  },
+  {
+    "source": "Ron",
+    "latex": "R_{\\mathrm{on}}"
+  },
+  {
+    "source": "fs>2fmax",
+    "latex": "f_{\\mathrm{s}}>\\allowbreak 2f_{\\mathrm{max}}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "UR",
+    "latex": "U_{\\mathrm{R}}"
+  },
+  {
+    "source": "up=(UR·R1+uo·R2)/(R1+R2)",
+    "latex": "u_{\\mathrm{p}}=\\allowbreak \\frac{U_{\\mathrm{R}}\\cdot R_{1}+u_{\\mathrm{o}}\\cdot R_{2}}{R_{1}+R_{2}}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "UR=3 V",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 3\\,\\mathrm{V}"
+  },
+  {
+    "source": "UOH=+12 V",
+    "latex": "U_{\\mathrm{OH}}=\\allowbreak +12\\,\\mathrm{V}"
+  },
+  {
+    "source": "UOL=-12 V",
+    "latex": "U_{\\mathrm{OL}}=\\allowbreak -12\\,\\mathrm{V}"
+  },
+  {
+    "source": "R1=20 kΩ",
+    "latex": "R_{1}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=10 kΩ",
+    "latex": "R_{2}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "6 V",
+    "latex": "6\\,\\mathrm{V}"
+  },
+  {
+    "source": "-2 V",
+    "latex": "-2\\,\\mathrm{V}"
+  },
+  {
+    "source": "8 V",
+    "latex": "8\\,\\mathrm{V}"
+  },
+  {
+    "source": "6 V",
+    "latex": "6\\,\\mathrm{V}"
+  },
+  {
+    "source": "-2 V",
+    "latex": "-2\\,\\mathrm{V}"
+  },
+  {
+    "source": "UR=0",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 0"
+  },
+  {
+    "source": "R1=49 kΩ",
+    "latex": "R_{1}=\\allowbreak 49\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=1 kΩ",
+    "latex": "R_{2}=\\allowbreak 1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "±0.24 V",
+    "latex": "\\pm 0.24\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.48 V",
+    "latex": "0.48\\,\\mathrm{V}"
+  },
+  {
+    "source": "ui<-2 V",
+    "latex": "u_{\\mathrm{i}}<\\allowbreak -2\\,\\mathrm{V}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "6 V",
+    "latex": "6\\,\\mathrm{V}"
+  },
+  {
+    "source": "6 V",
+    "latex": "6\\,\\mathrm{V}"
+  },
+  {
+    "source": "-2 V",
+    "latex": "-2\\,\\mathrm{V}"
+  },
+  {
+    "source": "-ut<ui<ut",
+    "latex": "-u_{\\mathrm{t}}<\\allowbreak u_{\\mathrm{i}}<\\allowbreak u_{\\mathrm{t}}"
+  },
+  {
+    "source": "L=(ui>-ut)",
+    "latex": "L=\\allowbreak \\left(u_{\\mathrm{i}}>\\allowbreak -u_{\\mathrm{t}}\\right)"
+  },
+  {
+    "source": "H=(ui<ut)",
+    "latex": "H=\\allowbreak \\left(u_{\\mathrm{i}}<\\allowbreak u_{\\mathrm{t}}\\right)"
+  },
+  {
+    "source": "L∧H",
+    "latex": "L\\land H"
+  },
+  {
+    "source": "±ut",
+    "latex": "\\pm u_{\\mathrm{t}}"
+  },
+  {
+    "source": "+15 V",
+    "latex": "+15\\,\\mathrm{V}"
+  },
+  {
+    "source": "1.5 V",
+    "latex": "1.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "10 mA",
+    "latex": "10\\,\\mathrm{mA}"
+  },
+  {
+    "source": "0.2 V",
+    "latex": "0.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "R=(15-1.5-0.2)/0.01=1.33 kΩ",
+    "latex": "R=\\allowbreak \\frac{15-1.5-0.2}{0.01}=\\allowbreak 1.33\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "1 mA",
+    "latex": "1\\,\\mathrm{mA}"
+  },
+  {
+    "source": "VBE",
+    "latex": "V_{\\mathrm{BE}}"
+  },
+  {
+    "source": "±2ui",
+    "latex": "\\pm 2u_{\\mathrm{i}}"
+  },
+  {
+    "source": "Rf=20 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "Ri=10 kΩ",
+    "latex": "R_{\\mathrm{i}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rg=20 kΩ",
+    "latex": "R_{\\mathrm{g}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rp",
+    "latex": "R_{\\mathrm{p}}"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "S",
+    "latex": "S"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "S",
+    "latex": "S"
+  },
+  {
+    "source": "vp=ui",
+    "latex": "v_{\\mathrm{p}}=\\allowbreak u_{\\mathrm{i}}"
+  },
+  {
+    "source": "uo=+2ui",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak +2u_{\\mathrm{i}}"
+  },
+  {
+    "source": "S",
+    "latex": "S"
+  },
+  {
+    "source": "vp=0",
+    "latex": "v_{\\mathrm{p}}=\\allowbreak 0"
+  },
+  {
+    "source": "uo=-2ui",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -2u_{\\mathrm{i}}"
+  },
+  {
+    "source": "V1",
+    "latex": "V1"
+  },
+  {
+    "source": "V2",
+    "latex": "V2"
+  },
+  {
+    "source": "g",
+    "latex": "g"
+  },
+  {
+    "source": "uo=-g·UR·D/2ⁿ",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\frac{g\\cdot U_{\\mathrm{R}}\\cdot D}{2^{n}}"
+  },
+  {
+    "source": "D",
+    "latex": "D"
+  },
+  {
+    "source": "g",
+    "latex": "g"
+  },
+  {
+    "source": "UR=10 V",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 10\\,\\mathrm{V}"
+  },
+  {
+    "source": "110011₂=51",
+    "latex": "110011_{2}=\\allowbreak 51"
+  },
+  {
+    "source": "g=1",
+    "latex": "g=\\allowbreak 1"
+  },
+  {
+    "source": "uo=-10×51/64=-7.96875 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\frac{10\\times 51}{64}=\\allowbreak -7.96875\\,\\mathrm{V}"
+  },
+  {
+    "source": "1 LSB=0.15625 V",
+    "latex": "1LSB=\\allowbreak 0.15625\\,\\mathrm{V}"
+  },
+  {
+    "source": "-9.84375 V",
+    "latex": "-9.84375\\,\\mathrm{V}"
+  },
+  {
+    "source": "g=2",
+    "latex": "g=\\allowbreak 2"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "2R",
+    "latex": "2R"
+  },
+  {
+    "source": "4R",
+    "latex": "4R"
+  },
+  {
+    "source": "8R",
+    "latex": "8R"
+  },
+  {
+    "source": "UR=5 V",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "R=5 kΩ",
+    "latex": "R=\\allowbreak 5\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=10 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "-12.5 V",
+    "latex": "-12.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "MSB→LSB",
+    "latex": "MSB\\to \\allowbreak LSB"
+  },
+  {
+    "source": "100%",
+    "latex": "100\\%"
+  },
+  {
+    "source": "n",
+    "latex": "n"
+  },
+  {
+    "source": "2ⁿ",
+    "latex": "2^{n}"
+  },
+  {
+    "source": "Vspan",
+    "latex": "V_{\\mathrm{span}}"
+  },
+  {
+    "source": "q=Vspan/2ⁿ",
+    "latex": "q=\\allowbreak \\frac{V_{\\mathrm{span}}}{2^{n}}"
+  },
+  {
+    "source": "±q/2",
+    "latex": "\\pm \\frac{q}{2}"
+  },
+  {
+    "source": "q=0.05 V",
+    "latex": "q=\\allowbreak 0.05\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.3 V",
+    "latex": "2.3\\,\\mathrm{V}"
+  },
+  {
+    "source": "1.60 V",
+    "latex": "1.60\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.40 V",
+    "latex": "2.40\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.00 V",
+    "latex": "2.00\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.20 V",
+    "latex": "2.20\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.30 V",
+    "latex": "2.30\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.35 V",
+    "latex": "2.35\\,\\mathrm{V}"
+  },
+  {
+    "source": "D=46",
+    "latex": "D=\\allowbreak 46"
+  },
+  {
+    "source": "2.30 V",
+    "latex": "2.30\\,\\mathrm{V}"
+  },
+  {
+    "source": "64×0.05=3.20 V",
+    "latex": "64\\times 0.05=\\allowbreak 3.20\\,\\mathrm{V}"
+  },
+  {
+    "source": "63×0.05=3.15 V",
+    "latex": "63\\times 0.05=\\allowbreak 3.15\\,\\mathrm{V}"
+  },
+  {
+    "source": "n",
+    "latex": "n"
+  },
+  {
+    "source": "n",
+    "latex": "n"
+  },
+  {
+    "source": "2ⁿ-1",
+    "latex": "2^{n}-1"
+  },
+  {
+    "source": "Ui",
+    "latex": "U_{\\mathrm{i}}"
+  },
+  {
+    "source": "T1=N0/fclk",
+    "latex": "T_{1}=\\allowbreak \\frac{N_{0}}{f_{\\mathrm{clk}}}"
+  },
+  {
+    "source": "-UR",
+    "latex": "-U_{\\mathrm{R}}"
+  },
+  {
+    "source": "T2=N/fclk",
+    "latex": "T_{2}=\\allowbreak \\frac{N}{f_{\\mathrm{clk}}}"
+  },
+  {
+    "source": "fclk=20 kHz",
+    "latex": "f_{\\mathrm{clk}}=\\allowbreak 20\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "UR=10 V",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 10\\,\\mathrm{V}"
+  },
+  {
+    "source": "N0=3000",
+    "latex": "N_{0}=\\allowbreak 3000"
+  },
+  {
+    "source": "0≤Ui≤10 V",
+    "latex": "0\\le \\allowbreak U_{\\mathrm{i}}\\le \\allowbreak 10\\,\\mathrm{V}"
+  },
+  {
+    "source": "T1=3000/20000=0.15 s",
+    "latex": "T_{1}=\\allowbreak \\frac{3000}{20000}=\\allowbreak 0.15\\,\\mathrm{s}"
+  },
+  {
+    "source": "T2=T1=0.15 s",
+    "latex": "T_{2}=\\allowbreak T_{1}=\\allowbreak 0.15\\,\\mathrm{s}"
+  },
+  {
+    "source": "=T1+T2=0.30 s",
+    "latex": "=T_{1}+T_{2}=\\allowbreak 0.30\\,\\mathrm{s}"
+  },
+  {
+    "source": "N=750",
+    "latex": "N=\\allowbreak 750"
+  },
+  {
+    "source": "Ui=10×750/3000=2.5 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak \\frac{10\\times 750}{3000}=\\allowbreak 2.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "Ui=4.2 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak 4.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "N=3000×4.2/10=1260",
+    "latex": "N=\\allowbreak \\frac{3000\\times 4.2}{10}=\\allowbreak 1260"
+  },
+  {
+    "source": "T2=63 ms",
+    "latex": "T_{2}=\\allowbreak 63\\,\\mathrm{ms}"
+  },
+  {
+    "source": "213 ms",
+    "latex": "213\\,\\mathrm{ms}"
+  },
+  {
+    "source": "0.15 s",
+    "latex": "0.15\\,\\mathrm{s}"
+  },
+  {
+    "source": "50 Hz",
+    "latex": "50\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "50 Hz",
+    "latex": "50\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "50 Hz",
+    "latex": "50\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "60 Hz",
+    "latex": "60\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "T1",
+    "latex": "T_{1}"
+  },
+  {
+    "source": "0.1 s",
+    "latex": "0.1\\,\\mathrm{s}"
+  },
+  {
+    "source": "N0=3000",
+    "latex": "N_{0}=\\allowbreak 3000"
+  },
+  {
+    "source": "Ui",
+    "latex": "U_{\\mathrm{i}}"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "-Ui/(RC)",
+    "latex": "-\\frac{U_{\\mathrm{i}}}{RC}"
+  },
+  {
+    "source": "U2",
+    "latex": "U_{2}"
+  },
+  {
+    "source": "U1",
+    "latex": "U_{1}"
+  },
+  {
+    "source": "U1>U2",
+    "latex": "U_{1}>\\allowbreak U_{2}"
+  },
+  {
+    "source": "ΔU=U1-U2",
+    "latex": "\\Delta U=\\allowbreak U_{1}-U_{2}"
+  },
+  {
+    "source": "R=100 kΩ",
+    "latex": "R=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=10 nF",
+    "latex": "C=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "ΔU=4 V",
+    "latex": "\\Delta U=\\allowbreak 4\\,\\mathrm{V}"
+  },
+  {
+    "source": "Ui=2 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak 2\\,\\mathrm{V}"
+  },
+  {
+    "source": "Tr=10 μs",
+    "latex": "T_{\\mathrm{r}}=\\allowbreak 10\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "T1=2 ms",
+    "latex": "T_{1}=\\allowbreak 2\\,\\mathrm{ms}"
+  },
+  {
+    "source": "500 Hz",
+    "latex": "500\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "2.010 ms",
+    "latex": "2.010\\,\\mathrm{ms}"
+  },
+  {
+    "source": "497.51 Hz",
+    "latex": "497.51\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "0.498%",
+    "latex": "0.498\\%"
+  },
+  {
+    "source": "Ui",
+    "latex": "U_{\\mathrm{i}}"
+  },
+  {
+    "source": "10 V",
+    "latex": "10\\,\\mathrm{V}"
+  },
+  {
+    "source": "T1=0.4 ms",
+    "latex": "T_{1}=\\allowbreak 0.4\\,\\mathrm{ms}"
+  },
+  {
+    "source": "2500 Hz",
+    "latex": "2500\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "2439.02 Hz",
+    "latex": "2439.02\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "2.439%",
+    "latex": "2.439\\%"
+  },
+  {
+    "source": "ΔU",
+    "latex": "\\Delta U"
+  },
+  {
+    "source": "i=Ui/R",
+    "latex": "i=\\allowbreak \\frac{U_{\\mathrm{i}}}{R}"
+  },
+  {
+    "source": "T",
+    "latex": "T"
+  },
+  {
+    "source": "Is",
+    "latex": "I_{\\mathrm{s}}"
+  },
+  {
+    "source": "t0",
+    "latex": "t_{0}"
+  },
+  {
+    "source": "Q=Is t0",
+    "latex": "Q=\\allowbreak I_{\\mathrm{s}}t_{0}"
+  },
+  {
+    "source": "=-i/C",
+    "latex": "=-\\frac{i}{C}"
+  },
+  {
+    "source": "=(Is-i)/C",
+    "latex": "=\\frac{I_{\\mathrm{s}}-i}{C}"
+  },
+  {
+    "source": "Is>i",
+    "latex": "I_{\\mathrm{s}}>\\allowbreak i"
+  },
+  {
+    "source": "f t0=i/Is<1",
+    "latex": "ft_{0}=\\allowbreak \\frac{i}{I_{\\mathrm{s}}}<\\allowbreak 1"
+  },
+  {
+    "source": "R=10 kΩ",
+    "latex": "R=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Ui=2 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak 2\\,\\mathrm{V}"
+  },
+  {
+    "source": "Is=1 mA",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak 1\\,\\mathrm{mA}"
+  },
+  {
+    "source": "t0=20 μs",
+    "latex": "t_{0}=\\allowbreak 20\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "C=10 nF",
+    "latex": "C=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "0.2 mA",
+    "latex": "0.2\\,\\mathrm{mA}"
+  },
+  {
+    "source": "20 nC",
+    "latex": "20\\,\\mathrm{nC}"
+  },
+  {
+    "source": "f=10 kHz",
+    "latex": "f=\\allowbreak 10\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "T=100 μs",
+    "latex": "T=\\allowbreak 100\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "20%",
+    "latex": "20\\%"
+  },
+  {
+    "source": "0.8 mA",
+    "latex": "0.8\\,\\mathrm{mA}"
+  },
+  {
+    "source": "(0.8 mA×20 μs)/10 nF=1.6 V",
+    "latex": "\\frac{0.8\\,\\mathrm{mA}\\times 20\\,\\mathrm{\\mu s}}{10\\,\\mathrm{nF}}=\\allowbreak 1.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "80 μs",
+    "latex": "80\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "(0.2 mA×80 μs)/10 nF=1.6 V",
+    "latex": "\\frac{0.2\\,\\mathrm{mA}\\times 80\\,\\mathrm{\\mu s}}{10\\,\\mathrm{nF}}=\\allowbreak 1.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "i(T-t0)=Is t0",
+    "latex": "i\\left(T-t_{0}\\right)=\\allowbreak I_{\\mathrm{s}}t_{0}"
+  },
+  {
+    "source": "i(T-t0)=(Is-i)t0",
+    "latex": "i\\left(T-t_{0}\\right)=\\allowbreak \\left(I_{\\mathrm{s}}-i\\right)t_{0}"
+  },
+  {
+    "source": "ui>u6",
+    "latex": "u_{\\mathrm{i}}>\\allowbreak u_{6}"
+  },
+  {
+    "source": "CL",
+    "latex": "C_{\\mathrm{L}}"
+  },
+  {
+    "source": "Ct",
+    "latex": "C_{\\mathrm{t}}"
+  },
+  {
+    "source": "Rt",
+    "latex": "R_{\\mathrm{t}}"
+  },
+  {
+    "source": "uCt",
+    "latex": "u_{\\mathrm{Ct}}"
+  },
+  {
+    "source": "2/3",
+    "latex": "\\frac{2}{3}"
+  },
+  {
+    "source": "CL",
+    "latex": "C_{\\mathrm{L}}"
+  },
+  {
+    "source": "RL",
+    "latex": "R_{\\mathrm{L}}"
+  },
+  {
+    "source": "u6",
+    "latex": "u_{6}"
+  },
+  {
+    "source": "Is t0",
+    "latex": "I_{\\mathrm{s}}t_{0}"
+  },
+  {
+    "source": "RL",
+    "latex": "R_{\\mathrm{L}}"
+  },
+  {
+    "source": "(Ui/RL)T",
+    "latex": "\\left(\\frac{U_{\\mathrm{i}}}{R_{\\mathrm{L}}}\\right)T"
+  },
+  {
+    "source": "u6",
+    "latex": "u_{6}"
+  },
+  {
+    "source": "Ui",
+    "latex": "U_{\\mathrm{i}}"
+  },
+  {
+    "source": "UoT/RL",
+    "latex": "\\frac{U_{\\mathrm{o}}T}{R_{\\mathrm{L}}}"
+  },
+  {
+    "source": "Is=0.5 mA",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak 0.5\\,\\mathrm{mA}"
+  },
+  {
+    "source": "t0=20 μs",
+    "latex": "t_{0}=\\allowbreak 20\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "RL=100 kΩ",
+    "latex": "R_{\\mathrm{L}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "f=1 kHz",
+    "latex": "f=\\allowbreak 1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Uo=100 kΩ×0.5 mA×20 μs×1 kHz=1 V",
+    "latex": "U_{\\mathrm{o}}=\\allowbreak 100\\,\\mathrm{k\\Omega }\\times 0.5\\,\\mathrm{mA}\\times 20\\,\\mathrm{\\mu s}\\times 1\\,\\mathrm{kHz}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "Um=5 V",
+    "latex": "U_{\\mathrm{m}}=\\allowbreak 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "Tw=50 μs",
+    "latex": "T_{\\mathrm{w}}=\\allowbreak 50\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "f=1 kHz",
+    "latex": "f=\\allowbreak 1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Uo=UmTw f=0.25 V",
+    "latex": "U_{\\mathrm{o}}=\\allowbreak U_{\\mathrm{m}}T_{\\mathrm{w}}f=\\allowbreak 0.25\\,\\mathrm{V}"
+  },
+  {
+    "source": "fTw<1",
+    "latex": "fT_{\\mathrm{w}}<\\allowbreak 1"
+  },
+  {
+    "source": "90°",
+    "latex": "90^{\\circ}"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "00→10→11→01→00",
+    "latex": "00\\to \\allowbreak 10\\to \\allowbreak 11\\to \\allowbreak 01\\to \\allowbreak 00"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B=0",
+    "latex": "B=\\allowbreak 0"
+  },
+  {
+    "source": "B=1",
+    "latex": "B=\\allowbreak 1"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B=1",
+    "latex": "B=\\allowbreak 1"
+  },
+  {
+    "source": "B=0",
+    "latex": "B=\\allowbreak 0"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "A=1",
+    "latex": "A=\\allowbreak 1"
+  },
+  {
+    "source": "A=0",
+    "latex": "A=\\allowbreak 0"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "A=0",
+    "latex": "A=\\allowbreak 0"
+  },
+  {
+    "source": "A=1",
+    "latex": "A=\\allowbreak 1"
+  },
+  {
+    "source": "eA↑",
+    "latex": "e_{\\mathrm{A}}\\uparrow "
+  },
+  {
+    "source": "eA↑·¬B+eA↓·B+eB↑·A+eB↓·¬A",
+    "latex": "e_{\\mathrm{A}}\\uparrow \\cdot \\neg B+e_{\\mathrm{A}}\\downarrow \\cdot B+e_{\\mathrm{B}}\\uparrow \\cdot A+e_{\\mathrm{B}}\\downarrow \\cdot \\neg A"
+  },
+  {
+    "source": "W=20 μm",
+    "latex": "W=\\allowbreak 20\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "5 μm",
+    "latex": "5\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "+85 μm",
+    "latex": "+85\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "(17-6)×5=55 μm",
+    "latex": "\\left(17-6\\right)\\times 5=\\allowbreak 55\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "a sinθ+b cosθ=M sin(θ+φ)",
+    "latex": "a\\sin \\theta +b\\cos \\theta =\\allowbreak M\\sin \\left(\\theta +\\varphi \\right)"
+  },
+  {
+    "source": "M=√(a²+b²)",
+    "latex": "M=\\allowbreak \\sqrt{a^{2}+b^{2}}"
+  },
+  {
+    "source": "φ",
+    "latex": "\\varphi "
+  },
+  {
+    "source": "sinθ",
+    "latex": "\\sin \\theta "
+  },
+  {
+    "source": "cosθ",
+    "latex": "\\cos \\theta "
+  },
+  {
+    "source": "45°",
+    "latex": "45^{\\circ}"
+  },
+  {
+    "source": "135°",
+    "latex": "135^{\\circ}"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "0°",
+    "latex": "0^{\\circ}"
+  },
+  {
+    "source": "45°",
+    "latex": "45^{\\circ}"
+  },
+  {
+    "source": "90°",
+    "latex": "90^{\\circ}"
+  },
+  {
+    "source": "135°",
+    "latex": "135^{\\circ}"
+  },
+  {
+    "source": "A=1⊕3",
+    "latex": "A=\\allowbreak 1\\oplus 3"
+  },
+  {
+    "source": "B=2⊕4",
+    "latex": "B=\\allowbreak 2\\oplus 4"
+  },
+  {
+    "source": "θ",
+    "latex": "\\theta "
+  },
+  {
+    "source": "0°-45°",
+    "latex": "0^{\\circ}-45^{\\circ}"
+  },
+  {
+    "source": "45°-90°",
+    "latex": "45^{\\circ}-90^{\\circ}"
+  },
+  {
+    "source": "90°-135°",
+    "latex": "90^{\\circ}-135^{\\circ}"
+  },
+  {
+    "source": "135°-180°",
+    "latex": "135^{\\circ}-180^{\\circ}"
+  },
+  {
+    "source": "180°-225°",
+    "latex": "180^{\\circ}-225^{\\circ}"
+  },
+  {
+    "source": "225°-270°",
+    "latex": "225^{\\circ}-270^{\\circ}"
+  },
+  {
+    "source": "270°-315°",
+    "latex": "270^{\\circ}-315^{\\circ}"
+  },
+  {
+    "source": "315°-360°",
+    "latex": "315^{\\circ}-360^{\\circ}"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "2×4=8",
+    "latex": "2\\times 4=\\allowbreak 8"
+  },
+  {
+    "source": "5×4=20",
+    "latex": "5\\times 4=\\allowbreak 20"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "u1=A sinθ",
+    "latex": "u_{1}=\\allowbreak A\\sin \\theta "
+  },
+  {
+    "source": "u2=A cosθ",
+    "latex": "u_{2}=\\allowbreak A\\cos \\theta "
+  },
+  {
+    "source": "N",
+    "latex": "N"
+  },
+  {
+    "source": "M",
+    "latex": "M"
+  },
+  {
+    "source": "θ=atan2(u1,u2)",
+    "latex": "\\theta =\\allowbreak \\operatorname{atan2}\\left(u_{1},u_{2}\\right)"
+  },
+  {
+    "source": "k",
+    "latex": "k"
+  },
+  {
+    "source": "0°-45°",
+    "latex": "0^{\\circ}-45^{\\circ}"
+  },
+  {
+    "source": "45°-90°",
+    "latex": "45^{\\circ}-90^{\\circ}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "abs(u1)<abs(u2)",
+    "latex": "\\left|u_{1}\\right|<\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "abs(u1)>abs(u2)",
+    "latex": "\\left|u_{1}\\right|>\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "90°-135°",
+    "latex": "90^{\\circ}-135^{\\circ}"
+  },
+  {
+    "source": "135°-180°",
+    "latex": "135^{\\circ}-180^{\\circ}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "abs(u1)>abs(u2)",
+    "latex": "\\left|u_{1}\\right|>\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "abs(u1)<abs(u2)",
+    "latex": "\\left|u_{1}\\right|<\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "180°-225°",
+    "latex": "180^{\\circ}-225^{\\circ}"
+  },
+  {
+    "source": "225°-270°",
+    "latex": "225^{\\circ}-270^{\\circ}"
+  },
+  {
+    "source": "abs(u1)<abs(u2)",
+    "latex": "\\left|u_{1}\\right|<\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "abs(u1)>abs(u2)",
+    "latex": "\\left|u_{1}\\right|>\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "270°-315°",
+    "latex": "270^{\\circ}-315^{\\circ}"
+  },
+  {
+    "source": "315°-360°",
+    "latex": "315^{\\circ}-360^{\\circ}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "abs(u1)>abs(u2)",
+    "latex": "\\left|u_{1}\\right|>\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "abs(u1)<abs(u2)",
+    "latex": "\\left|u_{1}\\right|<\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "W=20 μm",
+    "latex": "W=\\allowbreak 20\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "u1=-2.65 V",
+    "latex": "u_{1}=\\allowbreak -2.65\\,\\mathrm{V}"
+  },
+  {
+    "source": "u2=-1.33 V",
+    "latex": "u_{2}=\\allowbreak -1.33\\,\\mathrm{V}"
+  },
+  {
+    "source": "M=400",
+    "latex": "M=\\allowbreak 400"
+  },
+  {
+    "source": "N=8",
+    "latex": "N=\\allowbreak 8"
+  },
+  {
+    "source": "|u1|>|u2|",
+    "latex": "\\left|u_{1}\\right|>\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "r=|u2/u1|≈0.501887",
+    "latex": "r=\\allowbreak \\left|\\frac{u_{2}}{u_{1}}\\right|\\approx \\allowbreak 0.501887"
+  },
+  {
+    "source": "ψ=arctan r≈26.65147°",
+    "latex": "\\psi =\\allowbreak \\arctan r\\approx \\allowbreak 26.65147^{\\circ}"
+  },
+  {
+    "source": "θ=270°-ψ=243.34853°",
+    "latex": "\\theta =\\allowbreak 270^{\\circ}-\\psi =\\allowbreak 243.34853^{\\circ}"
+  },
+  {
+    "source": "θW/360°=13.51936 μm",
+    "latex": "\\frac{\\theta W}{360^{\\circ}}=\\allowbreak 13.51936\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "Mθ/360°=270.3873",
+    "latex": "\\frac{M\\theta }{360^{\\circ}}=\\allowbreak 270.3873"
+  },
+  {
+    "source": "k=270",
+    "latex": "k=\\allowbreak 270"
+  },
+  {
+    "source": "xq=20×(8+270/400)=173.50 μm",
+    "latex": "x_{\\mathrm{q}}=\\allowbreak 20\\times \\left(8+\\frac{270}{400}\\right)=\\allowbreak 173.50\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "173.51936 μm",
+    "latex": "173.51936\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "k",
+    "latex": "k"
+  },
+  {
+    "source": "X",
+    "latex": "X"
+  },
+  {
+    "source": "cosθ",
+    "latex": "\\cos \\theta "
+  },
+  {
+    "source": "Y",
+    "latex": "Y"
+  },
+  {
+    "source": "sinθ",
+    "latex": "\\sin \\theta "
+  },
+  {
+    "source": "X=160",
+    "latex": "X=\\allowbreak 160"
+  },
+  {
+    "source": "Y=0",
+    "latex": "Y=\\allowbreak 0"
+  },
+  {
+    "source": "x=32",
+    "latex": "x=\\allowbreak 32"
+  },
+  {
+    "source": "y=-128",
+    "latex": "y=\\allowbreak -128"
+  },
+  {
+    "source": "θ=atan2(-128,32)=284.03624°",
+    "latex": "\\theta =\\allowbreak \\operatorname{atan2}\\left(-128,32\\right)=\\allowbreak 284.03624^{\\circ}"
+  },
+  {
+    "source": "256θ/360=201.9813",
+    "latex": "\\frac{256\\theta }{360}=\\allowbreak 201.9813"
+  },
+  {
+    "source": "X",
+    "latex": "X"
+  },
+  {
+    "source": "Y",
+    "latex": "Y"
+  },
+  {
+    "source": "xF=Fxo",
+    "latex": "x_{\\mathrm{F}}=\\allowbreak Fx_{\\mathrm{o}}"
+  },
+  {
+    "source": "xi≈xF",
+    "latex": "x_{\\mathrm{i}}\\approx \\allowbreak x_{\\mathrm{F}}"
+  },
+  {
+    "source": "xo≈xi/F",
+    "latex": "x_{\\mathrm{o}}\\approx \\allowbreak \\frac{x_{\\mathrm{i}}}{F}"
+  },
+  {
+    "source": "M",
+    "latex": "M"
+  },
+  {
+    "source": "N",
+    "latex": "N"
+  },
+  {
+    "source": "20 kΩ",
+    "latex": "20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "0.3 V",
+    "latex": "0.3\\,\\mathrm{V}"
+  },
+  {
+    "source": "Ri=5 kΩ",
+    "latex": "R_{\\mathrm{i}}=\\allowbreak 5\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=95 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 95\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "ft=2 MHz",
+    "latex": "f_{\\mathrm{t}}=\\allowbreak 2\\,\\mathrm{MHz}"
+  },
+  {
+    "source": "SR=0.4 V/μs",
+    "latex": "\\mathrm{SR}=\\allowbreak 0.4\\,\\mathrm{V}\\,(\\symup{\\mu}\\mathrm{s})^{-1}"
+  },
+  {
+    "source": "4 V",
+    "latex": "4\\,\\mathrm{V}"
+  },
+  {
+    "source": "Ri=1 kΩ",
+    "latex": "R_{\\mathrm{i}}=\\allowbreak 1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=99 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 99\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "VOS=50 μV",
+    "latex": "V_{\\mathrm{OS}}=\\allowbreak 50\\,\\mathrm{\\mu V}"
+  },
+  {
+    "source": "IOS=2 nA",
+    "latex": "I_{\\mathrm{OS}}=\\allowbreak 2\\,\\mathrm{nA}"
+  },
+  {
+    "source": "Rp",
+    "latex": "R_{\\mathrm{p}}"
+  },
+  {
+    "source": "100 mV",
+    "latex": "100\\,\\mathrm{mV}"
+  },
+  {
+    "source": "90 kΩ",
+    "latex": "90\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "100 mV",
+    "latex": "100\\,\\mathrm{mV}"
+  },
+  {
+    "source": "NG=100",
+    "latex": "\\mathrm{NG}=\\allowbreak 100"
+  },
+  {
+    "source": "A=10000",
+    "latex": "A=\\allowbreak 10000"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "50 kHz",
+    "latex": "50\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "10%-90%",
+    "latex": "10\\%-90\\%"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "100 kHz",
+    "latex": "100\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "NG=20",
+    "latex": "\\mathrm{NG}=\\allowbreak 20"
+  },
+  {
+    "source": "VOS",
+    "latex": "V_{\\mathrm{OS}}"
+  },
+  {
+    "source": "uo=-8u1+8.02u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -8u_{1}+8.02u_{2}"
+  },
+  {
+    "source": "ud=u2-u1",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak u_{2}-u_{1}"
+  },
+  {
+    "source": "uc=(u1+u2)/2",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak \\frac{u_{1}+u_{2}}{2}"
+  },
+  {
+    "source": "Kd",
+    "latex": "K_{\\mathrm{d}}"
+  },
+  {
+    "source": "Kc",
+    "latex": "K_{\\mathrm{c}}"
+  },
+  {
+    "source": "dB",
+    "latex": "\\,\\mathrm{dB}"
+  },
+  {
+    "source": "R1=2 kΩ",
+    "latex": "R_{1}=\\allowbreak 2\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=20 kΩ",
+    "latex": "R_{2}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R4=10 kΩ",
+    "latex": "R_{4}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R5=1 kΩ",
+    "latex": "R_{5}=\\allowbreak 1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R6=50 kΩ",
+    "latex": "R_{6}=\\allowbreak 50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "ud=u1-u2",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak u_{1}-u_{2}"
+  },
+  {
+    "source": "R1=R4=50 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{4}=\\allowbreak 50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=R3=100 kΩ",
+    "latex": "R_{2}=\\allowbreak R_{3}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "RG=10 kΩ",
+    "latex": "R_{\\mathrm{G}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Kd",
+    "latex": "K_{\\mathrm{d}}"
+  },
+  {
+    "source": "2 mV",
+    "latex": "2\\,\\mathrm{mV}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "R=49.5 kΩ",
+    "latex": "R=\\allowbreak 49.5\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "RG",
+    "latex": "R_{\\mathrm{G}}"
+  },
+  {
+    "source": "2 mV",
+    "latex": "2\\,\\mathrm{mV}"
+  },
+  {
+    "source": "100 kΩ",
+    "latex": "100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "k·ui",
+    "latex": "k\\cdot u_{\\mathrm{i}}"
+  },
+  {
+    "source": "k=0.99",
+    "latex": "k=\\allowbreak 0.99"
+  },
+  {
+    "source": "k=0.90",
+    "latex": "k=\\allowbreak 0.90"
+  },
+  {
+    "source": "0.047 μF",
+    "latex": "0.047\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "200 kΩ",
+    "latex": "200\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "80 mV",
+    "latex": "80\\,\\mathrm{mV}"
+  },
+  {
+    "source": "K1=10",
+    "latex": "K_{1}=\\allowbreak 10"
+  },
+  {
+    "source": "K2=1000",
+    "latex": "K_{2}=\\allowbreak 1000"
+  },
+  {
+    "source": "Uos1=1 mV",
+    "latex": "U_{\\mathrm{os1}}=\\allowbreak 1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "Uos2=20 μV",
+    "latex": "U_{\\mathrm{os2}}=\\allowbreak 20\\,\\mathrm{\\mu V}"
+  },
+  {
+    "source": "UC1",
+    "latex": "U_{\\mathrm{C1}}"
+  },
+  {
+    "source": "u=8 V",
+    "latex": "u=\\allowbreak 8\\,\\mathrm{V}"
+  },
+  {
+    "source": "R1=R3=R=200 Ω",
+    "latex": "R_{1}=\\allowbreak R_{3}=\\allowbreak R=\\allowbreak 200\\,\\mathrm{\\Omega }"
+  },
+  {
+    "source": "R2=R(1+δ)",
+    "latex": "R_{2}=\\allowbreak R\\left(1+\\delta \\right)"
+  },
+  {
+    "source": "δ=0.005",
+    "latex": "\\delta =\\allowbreak 0.005"
+  },
+  {
+    "source": "δ",
+    "latex": "\\delta "
+  },
+  {
+    "source": "ud",
+    "latex": "u_{\\mathrm{d}}"
+  },
+  {
+    "source": "us=4[1+0.25cos(2π×200t)]cos(2π×20000t) V",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak 4\\left[1+0.25\\cos \\left(2\\pi \\times 200t\\right)\\right]\\cos \\left(2\\pi \\times 20000t\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "us=3cos(2π×20t)cos(2π×2000t) V",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak 3\\cos \\left(2\\pi \\times 20t\\right)\\cos \\left(2\\pi \\times 2000t\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "fc=200 kHz",
+    "latex": "f_{\\mathrm{c}}=\\allowbreak 200\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "fm=2 kHz",
+    "latex": "f_{\\mathrm{m}}=\\allowbreak 2\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "m=0.5",
+    "latex": "m=\\allowbreak 0.5"
+  },
+  {
+    "source": "RL=20 kΩ",
+    "latex": "R_{\\mathrm{L}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "10 μs",
+    "latex": "10\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "2sinωt V",
+    "latex": "2\\sin \\omega t\\,\\mathrm{V}"
+  },
+  {
+    "source": "q=sgn(cosωt)",
+    "latex": "q=\\allowbreak \\operatorname{sgn}\\left(\\cos \\omega t\\right)"
+  },
+  {
+    "source": "us=3cos(ωt+60°) mV",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak 3\\cos \\left(\\omega t+60^{\\circ}\\right)\\,\\mathrm{mV}"
+  },
+  {
+    "source": "180°",
+    "latex": "180^{\\circ}"
+  },
+  {
+    "source": "k=0.1 V⁻¹",
+    "latex": "k=\\allowbreak 0.1\\,\\mathrm{V}^{-1}"
+  },
+  {
+    "source": "0.2cosωt V",
+    "latex": "0.2\\cos \\omega t\\,\\mathrm{V}"
+  },
+  {
+    "source": "4cosωt V",
+    "latex": "4\\cos \\omega t\\,\\mathrm{V}"
+  },
+  {
+    "source": "R4=50 kΩ",
+    "latex": "R_{4}=\\allowbreak 50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=100 nF",
+    "latex": "C=\\allowbreak 100\\,\\mathrm{nF}"
+  },
+  {
+    "source": "5 kHz",
+    "latex": "5\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "5 Hz",
+    "latex": "5\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "5 V",
+    "latex": "5\\,\\mathrm{V}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "1 ms",
+    "latex": "1\\,\\mathrm{ms}"
+  },
+  {
+    "source": "0.2 ms",
+    "latex": "0.2\\,\\mathrm{ms}"
+  },
+  {
+    "source": "UmTw/T",
+    "latex": "\\frac{U_{\\mathrm{m}}T_{\\mathrm{w}}}{T}"
+  },
+  {
+    "source": "+us",
+    "latex": "+u_{\\mathrm{s}}"
+  },
+  {
+    "source": "-us",
+    "latex": "-u_{\\mathrm{s}}"
+  },
+  {
+    "source": "H(s)=10000/(s²+100s+10000)",
+    "latex": "H\\left(s\\right)=\\allowbreak \\frac{10000}{s^{2}+100s+10000}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "f=f0",
+    "latex": "f=\\allowbreak f_{0}"
+  },
+  {
+    "source": "K=2",
+    "latex": "K=\\allowbreak 2"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "K",
+    "latex": "K"
+  },
+  {
+    "source": "R1=R2=10 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C1=C2=10 nF",
+    "latex": "C_{1}=\\allowbreak C_{2}=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "K=1",
+    "latex": "K=\\allowbreak 1"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "R1=R2=R3=20 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak R_{3}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "f0=1 kHz",
+    "latex": "f_{0}=\\allowbreak 1\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Q=1/√2",
+    "latex": "Q=\\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "H(s)=-2s²/(s²+200s+10000)",
+    "latex": "H\\left(s\\right)=\\allowbreak -\\frac{2s^{2}}{s^{2}+200s+10000}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "s→0",
+    "latex": "s\\to \\allowbreak 0"
+  },
+  {
+    "source": "s→∞",
+    "latex": "s\\to \\allowbreak \\infty "
+  },
+  {
+    "source": "f0=fc",
+    "latex": "f_{0}=\\allowbreak f_{\\mathrm{c}}"
+  },
+  {
+    "source": "f=2fc",
+    "latex": "f=\\allowbreak 2f_{\\mathrm{c}}"
+  },
+  {
+    "source": "dB",
+    "latex": "\\,\\mathrm{dB}"
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "dB",
+    "latex": "\\,\\mathrm{dB}"
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "Rf=40 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 40\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "20 kΩ",
+    "latex": "20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u1=0.2 V",
+    "latex": "u_{1}=\\allowbreak 0.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "u2=-0.1 V",
+    "latex": "u_{2}=\\allowbreak -0.1\\,\\mathrm{V}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "u1+u2",
+    "latex": "u_{1}+u_{2}"
+  },
+  {
+    "source": "R=10 kΩ",
+    "latex": "R=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=1 μF",
+    "latex": "C=\\allowbreak 1\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "t=0",
+    "latex": "t=\\allowbreak 0"
+  },
+  {
+    "source": "0.5 V",
+    "latex": "0.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "t=8 ms",
+    "latex": "t=\\allowbreak 8\\,\\mathrm{ms}"
+  },
+  {
+    "source": "R1=R2=10 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=1 μF",
+    "latex": "C=\\allowbreak 1\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "±1 V",
+    "latex": "\\pm 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "20 ms",
+    "latex": "20\\,\\mathrm{ms}"
+  },
+  {
+    "source": "10 ms-",
+    "latex": "10\\,\\mathrm{ms}-"
+  },
+  {
+    "source": "10 ms+",
+    "latex": "10\\,\\mathrm{ms}+"
+  },
+  {
+    "source": "20 ms-",
+    "latex": "20\\,\\mathrm{ms}-"
+  },
+  {
+    "source": "20 ms+",
+    "latex": "20\\,\\mathrm{ms}+"
+  },
+  {
+    "source": "Rf=100 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=10 nF",
+    "latex": "C=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "5 ms",
+    "latex": "5\\,\\mathrm{ms}"
+  },
+  {
+    "source": "0 V",
+    "latex": "0\\,\\mathrm{V}"
+  },
+  {
+    "source": "2 V",
+    "latex": "2\\,\\mathrm{V}"
+  },
+  {
+    "source": "C=20 nF",
+    "latex": "C=\\allowbreak 20\\,\\mathrm{nF}"
+  },
+  {
+    "source": "R1=5 kΩ",
+    "latex": "R_{1}=\\allowbreak 5\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=50 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Ri",
+    "latex": "R_{\\mathrm{i}}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "uo=3u3-2u1-0.5u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 3u_{3}-2u_{1}-0.5u_{2}"
+  },
+  {
+    "source": "30 kΩ",
+    "latex": "30\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "UR=1 V",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "±10 V",
+    "latex": "\\pm 10\\,\\mathrm{V}"
+  },
+  {
+    "source": "±0.5 V",
+    "latex": "\\pm 0.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "0 V",
+    "latex": "0\\,\\mathrm{V}"
+  },
+  {
+    "source": "-0.6 V",
+    "latex": "-0.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "20 nF",
+    "latex": "20\\,\\mathrm{nF}"
+  },
+  {
+    "source": "50 nA",
+    "latex": "50\\,\\mathrm{nA}"
+  },
+  {
+    "source": "200 μs",
+    "latex": "200\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "0-4.096 V",
+    "latex": "0-4.096\\,\\mathrm{V}"
+  },
+  {
+    "source": "g=1",
+    "latex": "g=\\allowbreak 1"
+  },
+  {
+    "source": "UR=5 V",
+    "latex": "U_{\\mathrm{R}}=\\allowbreak 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "10101100₂",
+    "latex": "10101100_{2}"
+  },
+  {
+    "source": "q=0.25 V",
+    "latex": "q=\\allowbreak 0.25\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.6 V",
+    "latex": "2.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "N0=2000",
+    "latex": "N_{0}=\\allowbreak 2000"
+  },
+  {
+    "source": "fclk=100 kHz",
+    "latex": "f_{\\mathrm{clk}}=\\allowbreak 100\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "5 V",
+    "latex": "5\\,\\mathrm{V}"
+  },
+  {
+    "source": "1.25 V",
+    "latex": "1.25\\,\\mathrm{V}"
+  },
+  {
+    "source": "0-5 V",
+    "latex": "0-5\\,\\mathrm{V}"
+  },
+  {
+    "source": "1 mV",
+    "latex": "1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "2ⁿ-1",
+    "latex": "2^{n}-1"
+  },
+  {
+    "source": "5 kHz",
+    "latex": "5\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "8 kHz",
+    "latex": "8\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "5 kHz",
+    "latex": "5\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "R=50 kΩ",
+    "latex": "R=\\allowbreak 50\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=20 nF",
+    "latex": "C=\\allowbreak 20\\,\\mathrm{nF}"
+  },
+  {
+    "source": "5 V",
+    "latex": "5\\,\\mathrm{V}"
+  },
+  {
+    "source": "Ui=1 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "50 μs",
+    "latex": "50\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "Ui=4 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak 4\\,\\mathrm{V}"
+  },
+  {
+    "source": "R=20 kΩ",
+    "latex": "R=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Is=2 mA",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak 2\\,\\mathrm{mA}"
+  },
+  {
+    "source": "t0=25 μs",
+    "latex": "t_{0}=\\allowbreak 25\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "C=20 nF",
+    "latex": "C=\\allowbreak 20\\,\\mathrm{nF}"
+  },
+  {
+    "source": "0.2 mA",
+    "latex": "0.2\\,\\mathrm{mA}"
+  },
+  {
+    "source": "Is=1 mA",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak 1\\,\\mathrm{mA}"
+  },
+  {
+    "source": "t0=20 μs",
+    "latex": "t_{0}=\\allowbreak 20\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "3 V",
+    "latex": "3\\,\\mathrm{V}"
+  },
+  {
+    "source": "0 V",
+    "latex": "0\\,\\mathrm{V}"
+  },
+  {
+    "source": "100 μs",
+    "latex": "100\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "2 kHz",
+    "latex": "2\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Rs=19 kΩ",
+    "latex": "R_{\\mathrm{s}}=\\allowbreak 19\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rt=10 kΩ",
+    "latex": "R_{\\mathrm{t}}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Ct=10 nF",
+    "latex": "C_{\\mathrm{t}}=\\allowbreak 10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "RL=100 kΩ",
+    "latex": "R_{\\mathrm{L}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Is",
+    "latex": "I_{\\mathrm{s}}"
+  },
+  {
+    "source": "t0=RtCt ln3",
+    "latex": "t_{0}=\\allowbreak R_{\\mathrm{t}}C_{\\mathrm{t}}\\ln 3"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "10 μm",
+    "latex": "10\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B=1",
+    "latex": "B=\\allowbreak 1"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "A=1",
+    "latex": "A=\\allowbreak 1"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B=1",
+    "latex": "B=\\allowbreak 1"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "A=1",
+    "latex": "A=\\allowbreak 1"
+  },
+  {
+    "source": "20 μm",
+    "latex": "20\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "u1=A sinθ=1 V",
+    "latex": "u_{1}=\\allowbreak A\\sin \\theta =\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "u2=A cosθ=-√3 V",
+    "latex": "u_{2}=\\allowbreak A\\cos \\theta =\\allowbreak -\\sqrt{3}\\,\\mathrm{V}"
+  },
+  {
+    "source": "θ",
+    "latex": "\\theta "
+  },
+  {
+    "source": "M=360",
+    "latex": "M=\\allowbreak 360"
+  },
+  {
+    "source": "N=3",
+    "latex": "N=\\allowbreak 3"
+  },
+  {
+    "source": "W=20 μm",
+    "latex": "W=\\allowbreak 20\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "u1=-1 V",
+    "latex": "u_{1}=\\allowbreak -1\\,\\mathrm{V}"
+  },
+  {
+    "source": "u2=1 V",
+    "latex": "u_{2}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "M=400",
+    "latex": "M=\\allowbreak 400"
+  },
+  {
+    "source": "arctan(u1/u2)",
+    "latex": "\\arctan \\left(\\frac{u_{1}}{u_{2}}\\right)"
+  },
+  {
+    "source": "X=192",
+    "latex": "X=\\allowbreak 192"
+  },
+  {
+    "source": "Y=192",
+    "latex": "Y=\\allowbreak 192"
+  },
+  {
+    "source": "M=256",
+    "latex": "M=\\allowbreak 256"
+  },
+  {
+    "source": "W=40 μm",
+    "latex": "W=\\allowbreak 40\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "M=800",
+    "latex": "M=\\allowbreak 800"
+  },
+  {
+    "source": "M",
+    "latex": "M"
+  },
+  {
+    "source": "M",
+    "latex": "M"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "sin",
+    "latex": "\\sin "
+  },
+  {
+    "source": "cos",
+    "latex": "\\cos "
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "R3",
+    "latex": "R_{3}"
+  },
+  {
+    "source": "R4",
+    "latex": "R_{4}"
+  },
+  {
+    "source": "R1=R3=10 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{3}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=100 kΩ",
+    "latex": "R_{2}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R4=99 kΩ",
+    "latex": "R_{4}=\\allowbreak 99\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "ud=u2-u1",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak u_{2}-u_{1}"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "Kd",
+    "latex": "K_{\\mathrm{d}}"
+  },
+  {
+    "source": "Kc",
+    "latex": "K_{\\mathrm{c}}"
+  },
+  {
+    "source": "uc=1 V",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "ud=2 mV",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak 2\\,\\mathrm{mV}"
+  },
+  {
+    "source": "R1=R2=R3=20 kΩ",
+    "latex": "R_{1}=\\allowbreak R_{2}=\\allowbreak R_{3}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "f0=500 Hz",
+    "latex": "f_{0}=\\allowbreak 500\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "C1",
+    "latex": "C_{1}"
+  },
+  {
+    "source": "C2",
+    "latex": "C_{2}"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "q=+1",
+    "latex": "q=\\allowbreak +1"
+  },
+  {
+    "source": "us",
+    "latex": "u_{\\mathrm{s}}"
+  },
+  {
+    "source": "q=-1",
+    "latex": "q=\\allowbreak -1"
+  },
+  {
+    "source": "-us",
+    "latex": "-u_{\\mathrm{s}}"
+  },
+  {
+    "source": "q=sgn(cosωct)",
+    "latex": "q=\\allowbreak \\operatorname{sgn}\\left(\\cos \\omega_{\\mathrm{c}}t\\right)"
+  },
+  {
+    "source": "us=0.1cos(ωct+60°) V",
+    "latex": "u_{\\mathrm{s}}=\\allowbreak 0.1\\cos \\left(\\omega_{\\mathrm{c}}t+60^{\\circ}\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "R1=10 kΩ",
+    "latex": "R_{1}=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "R2=20 kΩ",
+    "latex": "R_{2}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "C=0.5 μF",
+    "latex": "C=\\allowbreak 0.5\\,\\mathrm{\\mu F}"
+  },
+  {
+    "source": "0-2 ms",
+    "latex": "0-2\\,\\mathrm{ms}"
+  },
+  {
+    "source": "+1.5 V",
+    "latex": "+1.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "2-4 ms",
+    "latex": "2-4\\,\\mathrm{ms}"
+  },
+  {
+    "source": "-1.5 V",
+    "latex": "-1.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "q=0.1 V",
+    "latex": "q=\\allowbreak 0.1\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.35 V",
+    "latex": "2.35\\,\\mathrm{V}"
+  },
+  {
+    "source": "±5 V",
+    "latex": "\\pm 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "9 kΩ",
+    "latex": "9\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "1 kΩ",
+    "latex": "1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "-1 V",
+    "latex": "-1\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.2 V",
+    "latex": "0.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "Ui=3 V",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak 3\\,\\mathrm{V}"
+  },
+  {
+    "source": "R=10 kΩ",
+    "latex": "R=\\allowbreak 10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Is=1.5 mA",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak 1.5\\,\\mathrm{mA}"
+  },
+  {
+    "source": "t0=10 μs",
+    "latex": "t_{0}=\\allowbreak 10\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "10 nF",
+    "latex": "10\\,\\mathrm{nF}"
+  },
+  {
+    "source": "u1=A sinθ=-√3 V",
+    "latex": "u_{1}=\\allowbreak A\\sin \\theta =\\allowbreak -\\sqrt{3}\\,\\mathrm{V}"
+  },
+  {
+    "source": "u2=A cosθ=-1 V",
+    "latex": "u_{2}=\\allowbreak A\\cos \\theta =\\allowbreak -1\\,\\mathrm{V}"
+  },
+  {
+    "source": "W=18 μm",
+    "latex": "W=\\allowbreak 18\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "M=360",
+    "latex": "M=\\allowbreak 360"
+  },
+  {
+    "source": "N=4",
+    "latex": "N=\\allowbreak 4"
+  },
+  {
+    "source": "θ",
+    "latex": "\\theta "
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "uo=2u3-u1-0.5u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 2u_{3}-u_{1}-0.5u_{2}"
+  },
+  {
+    "source": "Ri=20 kΩ",
+    "latex": "R_{\\mathrm{i}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "Rf=5Ri=100 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 5R_{\\mathrm{i}}=\\allowbreak 100\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "uo=-5×0.3=-1.5 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -5\\times 0.3=\\allowbreak -1.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "-95/5=-19",
+    "latex": "-\\frac{95}{5}=\\allowbreak -19"
+  },
+  {
+    "source": "NG=1+95/5=20",
+    "latex": "\\mathrm{NG}=\\allowbreak 1+\\frac{95}{5}=\\allowbreak 20"
+  },
+  {
+    "source": "fB≈2 MHz/20=100 kHz",
+    "latex": "f_{\\mathrm{B}}\\approx \\allowbreak \\frac{2\\,\\mathrm{MHz}}{20}=\\allowbreak 100\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "fSR=0.4×10⁶/(2π×4)=15.915 kHz",
+    "latex": "f_{\\mathrm{SR}}=\\allowbreak \\frac{0.4\\times 10^{6}}{2\\pi \\times 4}=\\allowbreak 15.915\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Rp=1 kΩ∥99 kΩ=990 Ω",
+    "latex": "R_{\\mathrm{p}}=\\allowbreak 1\\,\\mathrm{k\\Omega }\\parallel 99\\,\\mathrm{k\\Omega }=\\allowbreak 990\\,\\mathrm{\\Omega }"
+  },
+  {
+    "source": "NG=100",
+    "latex": "\\mathrm{NG}=\\allowbreak 100"
+  },
+  {
+    "source": "VOS",
+    "latex": "V_{\\mathrm{OS}}"
+  },
+  {
+    "source": "100×50 μV=5 mV",
+    "latex": "100\\times 50\\,\\mathrm{\\mu V}=\\allowbreak 5\\,\\mathrm{mV}"
+  },
+  {
+    "source": "IOS",
+    "latex": "I_{\\mathrm{OS}}"
+  },
+  {
+    "source": "99 kΩ×2 nA=0.198 mV",
+    "latex": "99\\,\\mathrm{k\\Omega }\\times 2\\,\\mathrm{nA}=\\allowbreak 0.198\\,\\mathrm{mV}"
+  },
+  {
+    "source": "5.198 mV",
+    "latex": "5.198\\,\\mathrm{mV}"
+  },
+  {
+    "source": "IOS",
+    "latex": "I_{\\mathrm{OS}}"
+  },
+  {
+    "source": "=100 mV×10/(90+10)=10 mV",
+    "latex": "=\\frac{100\\,\\mathrm{mV}\\times 10}{90+10}=\\allowbreak 10\\,\\mathrm{mV}"
+  },
+  {
+    "source": "=-10×10 mV=-100 mV",
+    "latex": "=-10\\times 10\\,\\mathrm{mV}=\\allowbreak -100\\,\\mathrm{mV}"
+  },
+  {
+    "source": "100 mV",
+    "latex": "100\\,\\mathrm{mV}"
+  },
+  {
+    "source": "K=100/(1+100/10000)=99.009901",
+    "latex": "K=\\allowbreak \\frac{100}{1+\\frac{100}{10000}}=\\allowbreak 99.009901"
+  },
+  {
+    "source": "(99.009901-100)/100=-0.990099%",
+    "latex": "\\frac{99.009901-100}{100}=\\allowbreak -0.990099\\%"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "tr≈0.35/50000=7 μs",
+    "latex": "t_{\\mathrm{r}}\\approx \\allowbreak \\frac{0.35}{50000}=\\allowbreak 7\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "ΔV",
+    "latex": "\\Delta V"
+  },
+  {
+    "source": "ΔV/SR",
+    "latex": "\\frac{\\Delta V}{\\mathrm{SR}}"
+  },
+  {
+    "source": "1/[1+(f/fB)²]",
+    "latex": "\\frac{1}{1+\\left(\\frac{f}{f_{\\mathrm{B}}}\\right)^{2}}"
+  },
+  {
+    "source": "1/√2",
+    "latex": "\\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "f=fB√(√2-1)=64.359 kHz",
+    "latex": "f=\\allowbreak f_{\\mathrm{B}}\\sqrt{\\sqrt{2}-1}=\\allowbreak 64.359\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "100 kHz",
+    "latex": "100\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "μs",
+    "latex": "\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "nF",
+    "latex": "\\,\\mathrm{nF}"
+  },
+  {
+    "source": "kΩ",
+    "latex": "\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u1=uc-ud/2",
+    "latex": "u_{1}=\\allowbreak u_{\\mathrm{c}}-\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "u2=uc+ud/2",
+    "latex": "u_{2}=\\allowbreak u_{\\mathrm{c}}+\\frac{u_{\\mathrm{d}}}{2}"
+  },
+  {
+    "source": "uo=0.02uc+8.01ud",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 0.02u_{\\mathrm{c}}+8.01u_{\\mathrm{d}}"
+  },
+  {
+    "source": "Kd=8.01",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 8.01"
+  },
+  {
+    "source": "Kc=0.02",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 0.02"
+  },
+  {
+    "source": "CMRR=400.5",
+    "latex": "\\mathrm{CMRR}=\\allowbreak 400.5"
+  },
+  {
+    "source": "52.052 dB",
+    "latex": "52.052\\,\\mathrm{dB}"
+  },
+  {
+    "source": "uo1=-10u1",
+    "latex": "u_{o1}=\\allowbreak -10u_{1}"
+  },
+  {
+    "source": "uo=-5uo1-50u2=50u1-50u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -5u_{o1}-50u_{2}=\\allowbreak 50u_{1}-50u_{2}"
+  },
+  {
+    "source": "Kd=50",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 50"
+  },
+  {
+    "source": "Kc=0",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 0"
+  },
+  {
+    "source": "u1=u2",
+    "latex": "u_{1}=\\allowbreak u_{2}"
+  },
+  {
+    "source": "Kd=1+50/100+2×50/10=11.5",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak 1+\\frac{50}{100}+\\frac{2\\times 50}{10}=\\allowbreak 11.5"
+  },
+  {
+    "source": "Kc=0",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak 0"
+  },
+  {
+    "source": "=11.5×2 mV=23 mV",
+    "latex": "=11.5\\times 2\\,\\mathrm{mV}=\\allowbreak 23\\,\\mathrm{mV}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "G1=1000/10=100",
+    "latex": "G_{1}=\\allowbreak \\frac{1000}{10}=\\allowbreak 100"
+  },
+  {
+    "source": "RG=2R/(G1-1)=99 kΩ/99=1 kΩ",
+    "latex": "R_{\\mathrm{G}}=\\allowbreak \\frac{2R}{G_{1}-1}=\\allowbreak \\frac{99\\,\\mathrm{k\\Omega }}{99}=\\allowbreak 1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "100×2 mV=0.2 V",
+    "latex": "100\\times 2\\,\\mathrm{mV}=\\allowbreak 0.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "2 V",
+    "latex": "2\\,\\mathrm{V}"
+  },
+  {
+    "source": "Rb/(1-k)",
+    "latex": "\\frac{R_{\\mathrm{b}}}{1-k}"
+  },
+  {
+    "source": "k=0.99",
+    "latex": "k=\\allowbreak 0.99"
+  },
+  {
+    "source": "10 MΩ",
+    "latex": "10\\,\\mathrm{M\\Omega }"
+  },
+  {
+    "source": "k=0.90",
+    "latex": "k=\\allowbreak 0.90"
+  },
+  {
+    "source": "1 MΩ",
+    "latex": "1\\,\\mathrm{M\\Omega }"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "k",
+    "latex": "k"
+  },
+  {
+    "source": "R1C1=200×10³×0.047×10⁻⁶=0.0094 s",
+    "latex": "R_{1}C_{1}=\\allowbreak 200\\times 10^{3}\\times 0.047\\times 10^{-6}=\\allowbreak 0.0094\\,\\mathrm{s}"
+  },
+  {
+    "source": "fL=1/(2π×0.0094)=16.931 Hz",
+    "latex": "f_{\\mathrm{L}}=\\allowbreak \\frac{1}{2\\pi \\times 0.0094}=\\allowbreak 16.931\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "200 kΩ",
+    "latex": "200\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "4×80 mV=320 mV",
+    "latex": "4\\times 80\\,\\mathrm{mV}=\\allowbreak 320\\,\\mathrm{mV}"
+  },
+  {
+    "source": "UC1=(10×1000×0.001-1000×20×10⁻⁶)/(1+10000)=0.9979002 mV",
+    "latex": "U_{\\mathrm{C1}}=\\allowbreak \\frac{10\\times 1000\\times 0.001-1000\\times 20\\times 10^{-6}}{1+10000}=\\allowbreak 0.9979002\\,\\mathrm{mV}"
+  },
+  {
+    "source": "=K1(UC1-Uos1)=-20.9979 μV",
+    "latex": "=K_{1}\\left(U_{\\mathrm{C1}}-U_{\\mathrm{os1}}\\right)=\\allowbreak -20.9979\\,\\mathrm{\\mu V}"
+  },
+  {
+    "source": "UC1=Uos1",
+    "latex": "U_{\\mathrm{C1}}=\\allowbreak U_{\\mathrm{os1}}"
+  },
+  {
+    "source": "uo=-uRδ/(R1+R)=-8×200×0.005/400=-0.020 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\frac{uR\\delta }{R_{1}+R}=\\allowbreak -\\frac{8\\times 200\\times 0.005}{400}=\\allowbreak -0.020\\,\\mathrm{V}"
+  },
+  {
+    "source": "δ",
+    "latex": "\\delta "
+  },
+  {
+    "source": "δ",
+    "latex": "\\delta "
+  },
+  {
+    "source": "201 Ω",
+    "latex": "201\\,\\mathrm{\\Omega }"
+  },
+  {
+    "source": "Kc",
+    "latex": "K_{\\mathrm{c}}"
+  },
+  {
+    "source": "20 kHz",
+    "latex": "20\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "4 V",
+    "latex": "4\\,\\mathrm{V}"
+  },
+  {
+    "source": "19.8 kHz",
+    "latex": "19.8\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "20.2 kHz",
+    "latex": "20.2\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Acm/2=0.5 V",
+    "latex": "\\frac{A_cm}{2}=\\allowbreak 0.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "4(1+0.25)=5 V",
+    "latex": "4\\left(1+0.25\\right)=\\allowbreak 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "4(1-0.25)=3 V",
+    "latex": "4\\left(1-0.25\\right)=\\allowbreak 3\\,\\mathrm{V}"
+  },
+  {
+    "source": "1.5cos(2π×2020t)+1.5cos(2π×1980t) V",
+    "latex": "1.5\\cos \\left(2\\pi \\times 2020t\\right)+1.5\\cos \\left(2\\pi \\times 1980t\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "2000 Hz",
+    "latex": "2000\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "3|cos(2π×20t)|",
+    "latex": "3\\left|\\cos \\left(2\\pi \\times 20t\\right)\\right|"
+  },
+  {
+    "source": "C=τ/RL=10 μs/20 kΩ=0.5 nF",
+    "latex": "C=\\allowbreak \\frac{\\tau }{R_{\\mathrm{L}}}=\\allowbreak \\frac{10\\,\\mathrm{\\mu s}}{20\\,\\mathrm{k\\Omega }}=\\allowbreak 0.5\\,\\mathrm{nF}"
+  },
+  {
+    "source": "1/ωc≈0.7958 μs",
+    "latex": "\\frac{1}{\\omega_{\\mathrm{c}}}\\approx \\allowbreak 0.7958\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "1/Ω≈79.58 μs",
+    "latex": "\\frac{1}{\\Omega }\\approx \\allowbreak 79.58\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "10 μs",
+    "latex": "10\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "√0.75/(0.5×2π×2000)=137.83 μs",
+    "latex": "\\frac{\\sqrt{0.75}}{0.5\\times 2\\pi \\times 2000}=\\allowbreak 137.83\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "uo=2|sinωt| V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 2\\left|\\sin \\omega t\\right|\\,\\mathrm{V}"
+  },
+  {
+    "source": "4/π≈1.27324 V",
+    "latex": "\\frac{4}{\\pi }\\approx \\allowbreak 1.27324\\,\\mathrm{V}"
+  },
+  {
+    "source": "f",
+    "latex": "f"
+  },
+  {
+    "source": "2f",
+    "latex": "2f"
+  },
+  {
+    "source": "√2 V",
+    "latex": "\\sqrt{2}\\,\\mathrm{V}"
+  },
+  {
+    "source": "2U cosφ/π",
+    "latex": "\\frac{2U\\cos \\varphi }{\\pi }"
+  },
+  {
+    "source": "φ=60°",
+    "latex": "\\varphi =\\allowbreak 60^{\\circ}"
+  },
+  {
+    "source": "≈0.95493 mV",
+    "latex": "\\approx 0.95493\\,\\mathrm{mV}"
+  },
+  {
+    "source": "φ=180°",
+    "latex": "\\varphi =\\allowbreak 180^{\\circ}"
+  },
+  {
+    "source": "≈-1.90986 mV",
+    "latex": "\\approx -1.90986\\,\\mathrm{mV}"
+  },
+  {
+    "source": "k×0.2×4 cos²ωt=0.04(1+cos2ωt) V",
+    "latex": "k\\times 0.2\\times 4\\cos ^{2}\\omega t=\\allowbreak 0.04\\left(1+\\cos 2\\omega t\\right)\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.04 V",
+    "latex": "0.04\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.04 V",
+    "latex": "0.04\\,\\mathrm{V}"
+  },
+  {
+    "source": "40 mV",
+    "latex": "40\\,\\mathrm{mV}"
+  },
+  {
+    "source": "2/π",
+    "latex": "\\frac{2}{\\pi }"
+  },
+  {
+    "source": "R4C=0.005 s",
+    "latex": "R_{4}C=\\allowbreak 0.005\\,\\mathrm{s}"
+  },
+  {
+    "source": "fc=1/(2π×0.005)=31.831 Hz",
+    "latex": "f_{\\mathrm{c}}=\\allowbreak \\frac{1}{2\\pi \\times 0.005}=\\allowbreak 31.831\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "5 Hz",
+    "latex": "5\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "5 kHz",
+    "latex": "5\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "5 Hz",
+    "latex": "5\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "1.21%",
+    "latex": "1.21\\%"
+  },
+  {
+    "source": "D=0.2",
+    "latex": "D=\\allowbreak 0.2"
+  },
+  {
+    "source": "=5D+1(1-D)=1.8 V",
+    "latex": "=5D+1\\left(1-D\\right)=\\allowbreak 1.8\\,\\mathrm{V}"
+  },
+  {
+    "source": "UL+(UH-UL)D",
+    "latex": "U_{\\mathrm{L}}+\\left(U_{\\mathrm{H}}-U_{\\mathrm{L}}\\right)D"
+  },
+  {
+    "source": "5D",
+    "latex": "5D"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "1/2",
+    "latex": "\\frac{1}{2}"
+  },
+  {
+    "source": "2/π",
+    "latex": "\\frac{2}{\\pi }"
+  },
+  {
+    "source": "D",
+    "latex": "D"
+  },
+  {
+    "source": "ω0=√10000=100 rad/s",
+    "latex": "\\omega_{0}=\\allowbreak \\sqrt{10000}=\\allowbreak 100\\,\\mathrm{rad\\,s^{-1}}"
+  },
+  {
+    "source": "f0=15.9155 Hz",
+    "latex": "f_{0}=\\allowbreak 15.9155\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "ω0/Q=100",
+    "latex": "\\frac{\\omega_{0}}{Q}=\\allowbreak 100"
+  },
+  {
+    "source": "Q=1",
+    "latex": "Q=\\allowbreak 1"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "=KpQ=1",
+    "latex": "=K_{\\mathrm{p}}Q=\\allowbreak 1"
+  },
+  {
+    "source": "-3 dB",
+    "latex": "-3\\,\\mathrm{dB}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "Q=1/(3-2)=1",
+    "latex": "Q=\\allowbreak \\frac{1}{3-2}=\\allowbreak 1"
+  },
+  {
+    "source": "K=3",
+    "latex": "K=\\allowbreak 3"
+  },
+  {
+    "source": "RC=100 μs",
+    "latex": "RC=\\allowbreak 100\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "f0=1591.55 Hz",
+    "latex": "f_{0}=\\allowbreak 1591.55\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "Q=1/(3-1)=0.5",
+    "latex": "Q=\\allowbreak \\frac{1}{3-1}=\\allowbreak 0.5"
+  },
+  {
+    "source": "Q=1/√2",
+    "latex": "Q=\\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "Cf=1/(2πf0R)=7.957747 nF",
+    "latex": "C_{\\mathrm{f}}=\\allowbreak \\frac{1}{2\\pi f_{0}R}=\\allowbreak 7.957747\\,\\mathrm{nF}"
+  },
+  {
+    "source": "C1=3Q Cf=16.88093 nF",
+    "latex": "C_{1}=\\allowbreak 3QC_{\\mathrm{f}}=\\allowbreak 16.88093\\,\\mathrm{nF}"
+  },
+  {
+    "source": "C2=Cf/(3Q)=3.751318 nF",
+    "latex": "C_{2}=\\allowbreak \\frac{C_{\\mathrm{f}}}{3Q}=\\allowbreak 3.751318\\,\\mathrm{nF}"
+  },
+  {
+    "source": "C1/C2=4.5",
+    "latex": "\\frac{C_{1}}{C_{2}}=\\allowbreak 4.5"
+  },
+  {
+    "source": "Q=√4.5/3=0.7071",
+    "latex": "Q=\\allowbreak \\frac{\\sqrt{4.5}}{3}=\\allowbreak 0.7071"
+  },
+  {
+    "source": "Kp=-2",
+    "latex": "K_{\\mathrm{p}}=\\allowbreak -2"
+  },
+  {
+    "source": "ω0=100 rad/s",
+    "latex": "\\omega_{0}=\\allowbreak 100\\,\\mathrm{rad\\,s^{-1}}"
+  },
+  {
+    "source": "Q=100/200=0.5",
+    "latex": "Q=\\allowbreak \\frac{100}{200}=\\allowbreak 0.5"
+  },
+  {
+    "source": "f0=15.9155 Hz",
+    "latex": "f_{0}=\\allowbreak 15.9155\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "|H|=1/√[1+(f/fc)⁴]",
+    "latex": "\\left|H\\right|=\\allowbreak \\frac{1}{\\sqrt{1+\\left(\\frac{f}{f_{\\mathrm{c}}}\\right)^{4}}}"
+  },
+  {
+    "source": "f=2fc",
+    "latex": "f=\\allowbreak 2f_{\\mathrm{c}}"
+  },
+  {
+    "source": "|H|=1/√17≈0.242536",
+    "latex": "\\left|H\\right|=\\allowbreak \\frac{1}{\\sqrt{17}}\\approx \\allowbreak 0.242536"
+  },
+  {
+    "source": "dB=-10lg17=-12.3045 dB",
+    "latex": "\\,\\mathrm{dB}=\\allowbreak -10\\lg 17=\\allowbreak -12.3045\\,\\mathrm{dB}"
+  },
+  {
+    "source": "12.3045 dB",
+    "latex": "12.3045\\,\\mathrm{dB}"
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "1/√2",
+    "latex": "\\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "1/2",
+    "latex": "\\frac{1}{2}"
+  },
+  {
+    "source": "6.0206 dB",
+    "latex": "6.0206\\,\\mathrm{dB}"
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "fc",
+    "latex": "f_{\\mathrm{c}}"
+  },
+  {
+    "source": "3.0103 dB",
+    "latex": "3.0103\\,\\mathrm{dB}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "I",
+    "latex": "I"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "s²",
+    "latex": "s^{2}"
+  },
+  {
+    "source": "s",
+    "latex": "s"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "Hz",
+    "latex": "\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "uo=-(40/10)×0.2-(40/20)×(-0.1)=-0.8+0.2=-0.6 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\left(\\frac{40}{10}\\right)\\times 0.2-\\left(\\frac{40}{20}\\right)\\times \\left(-0.1\\right)=\\allowbreak -0.8+0.2=\\allowbreak -0.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "vp=(u1+u2+0)/3",
+    "latex": "v_{\\mathrm{p}}=\\allowbreak \\frac{u_{1}+u_{2}+0}{3}"
+  },
+  {
+    "source": "uo=u1+u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak u_{1}+u_{2}"
+  },
+  {
+    "source": "RC=0.01 s",
+    "latex": "RC=\\allowbreak 0.01\\,\\mathrm{s}"
+  },
+  {
+    "source": "uo(t)=1-(0.5/0.01)t",
+    "latex": "u_{\\mathrm{o}}\\left(t\\right)=\\allowbreak 1-\\left(\\frac{0.5}{0.01}\\right)t"
+  },
+  {
+    "source": "t=0.008 s",
+    "latex": "t=\\allowbreak 0.008\\,\\mathrm{s}"
+  },
+  {
+    "source": "uo=1-0.4=0.6 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 1-0.4=\\allowbreak 0.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "-ui",
+    "latex": "-u_{\\mathrm{i}}"
+  },
+  {
+    "source": "-100 V/s",
+    "latex": "-100\\,\\mathrm{V\\,s^{-1}}"
+  },
+  {
+    "source": "+100 V/s",
+    "latex": "+100\\,\\mathrm{V\\,s^{-1}}"
+  },
+  {
+    "source": "-1 V",
+    "latex": "-1\\,\\mathrm{V}"
+  },
+  {
+    "source": "0<t<0.01 s",
+    "latex": "0<\\allowbreak t<\\allowbreak 0.01\\,\\mathrm{s}"
+  },
+  {
+    "source": "uo=-1-100t",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -1-100t"
+  },
+  {
+    "source": "0.01<t<0.02 s",
+    "latex": "0.01<\\allowbreak t<\\allowbreak 0.02\\,\\mathrm{s}"
+  },
+  {
+    "source": "uo=100(t-0.01)",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 100\\left(t-0.01\\right)"
+  },
+  {
+    "source": "+2 V",
+    "latex": "+2\\,\\mathrm{V}"
+  },
+  {
+    "source": "-2 V",
+    "latex": "-2\\,\\mathrm{V}"
+  },
+  {
+    "source": "2/0.005=400 V/s",
+    "latex": "\\frac{2}{0.005}=\\allowbreak 400\\,\\mathrm{V\\,s^{-1}}"
+  },
+  {
+    "source": "RfC=0.001 s",
+    "latex": "R_{\\mathrm{f}}C=\\allowbreak 0.001\\,\\mathrm{s}"
+  },
+  {
+    "source": "uo=-0.001×400=-0.4 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -0.001\\times 400=\\allowbreak -0.4\\,\\mathrm{V}"
+  },
+  {
+    "source": "H(s)=-(50 kΩ×20 nF)s/[1+(5 kΩ×20 nF)s]=-0.001s/(1+0.0001s)",
+    "latex": "H\\left(s\\right)=\\allowbreak -\\frac{\\left(50\\,\\mathrm{k\\Omega }\\times 20\\,\\mathrm{nF}\\right)s}{1+\\left(5\\,\\mathrm{k\\Omega }\\times 20\\,\\mathrm{nF}\\right)s}=\\allowbreak -\\frac{0.001s}{1+0.0001s}"
+  },
+  {
+    "source": "1591.55 Hz",
+    "latex": "1591.55\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "-Rf/R1=-10",
+    "latex": "-\\frac{R_{\\mathrm{f}}}{R_{1}}=\\allowbreak -10"
+  },
+  {
+    "source": "Zf=Rf+1/(sC)",
+    "latex": "Z_{\\mathrm{f}}=\\allowbreak R_{\\mathrm{f}}+\\frac{1}{sC}"
+  },
+  {
+    "source": "H=-Rf/Ri-1/(sRiC)",
+    "latex": "H=\\allowbreak -\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}-\\frac{1}{sR_{\\mathrm{i}}C}"
+  },
+  {
+    "source": "Zf=Rf/(1+sRfC)",
+    "latex": "Z_{\\mathrm{f}}=\\allowbreak \\frac{R_{\\mathrm{f}}}{1+sR_{\\mathrm{f}}C}"
+  },
+  {
+    "source": "H=-(Rf/Ri)/(1+sRfC)",
+    "latex": "H=\\allowbreak -\\frac{\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}}{1+sR_{\\mathrm{f}}C}"
+  },
+  {
+    "source": "Rf=20 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "40 kΩ",
+    "latex": "40\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "vp=(6/7)u3",
+    "latex": "v_{\\mathrm{p}}=\\allowbreak \\left(\\frac{6}{7}\\right)u_{3}"
+  },
+  {
+    "source": "u3",
+    "latex": "u_{3}"
+  },
+  {
+    "source": "1 kΩ",
+    "latex": "1\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "6 kΩ",
+    "latex": "6\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "uo=(1+2+0.5)vp-2u1-0.5u2=3u3-2u1-0.5u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak \\left(1+2+0.5\\right)v_{\\mathrm{p}}-2u_{1}-0.5u_{2}=\\allowbreak 3u_{3}-2u_{1}-0.5u_{2}"
+  },
+  {
+    "source": "UR",
+    "latex": "U_{\\mathrm{R}}"
+  },
+  {
+    "source": "30/(30+10)=0.75",
+    "latex": "\\frac{30}{30+10}=\\allowbreak 0.75"
+  },
+  {
+    "source": "UT+=0.75+2.5=3.25 V",
+    "latex": "U_{T+}=\\allowbreak 0.75+2.5=\\allowbreak 3.25\\,\\mathrm{V}"
+  },
+  {
+    "source": "UT-=0.75-2.5=-1.75 V",
+    "latex": "U_{T-}=\\allowbreak 0.75-2.5=\\allowbreak -1.75\\,\\mathrm{V}"
+  },
+  {
+    "source": "ΔUT=5 V",
+    "latex": "\\Delta U_{\\mathrm{T}}=\\allowbreak 5\\,\\mathrm{V}"
+  },
+  {
+    "source": "-1 V",
+    "latex": "-1\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.1 V",
+    "latex": "0.1\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.6 V",
+    "latex": "0.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "0 V",
+    "latex": "0\\,\\mathrm{V}"
+  },
+  {
+    "source": "-0.6 V",
+    "latex": "-0.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "ΔV=IΔt/C=50 nA×200 μs/20 nF=0.5 mV",
+    "latex": "\\Delta V=\\allowbreak \\frac{I\\Delta t}{C}=\\allowbreak \\frac{50\\,\\mathrm{nA}\\times 200\\,\\mathrm{\\mu s}}{20\\,\\mathrm{nF}}=\\allowbreak 0.5\\,\\mathrm{mV}"
+  },
+  {
+    "source": "q=4.096/4096=1 mV",
+    "latex": "q=\\allowbreak \\frac{4.096}{4096}=\\allowbreak 1\\,\\mathrm{mV}"
+  },
+  {
+    "source": "10101100₂=128+32+8+4=172",
+    "latex": "10101100_{2}=\\allowbreak 128+32+8+4=\\allowbreak 172"
+  },
+  {
+    "source": "uo=-5×172/256=-3.359375 V",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\frac{5\\times 172}{256}=\\allowbreak -3.359375\\,\\mathrm{V}"
+  },
+  {
+    "source": "q=5/256=19.53125 mV",
+    "latex": "q=\\allowbreak \\frac{5}{256}=\\allowbreak 19.53125\\,\\mathrm{mV}"
+  },
+  {
+    "source": "2.00 V",
+    "latex": "2.00\\,\\mathrm{V}"
+  },
+  {
+    "source": "3.00 V",
+    "latex": "3.00\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.50 V",
+    "latex": "2.50\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.75 V",
+    "latex": "2.75\\,\\mathrm{V}"
+  },
+  {
+    "source": "1010₂=10",
+    "latex": "1010_{2}=\\allowbreak 10"
+  },
+  {
+    "source": "2.50 V",
+    "latex": "2.50\\,\\mathrm{V}"
+  },
+  {
+    "source": "-0.10 V",
+    "latex": "-0.10\\,\\mathrm{V}"
+  },
+  {
+    "source": "±q/2",
+    "latex": "\\pm \\frac{q}{2}"
+  },
+  {
+    "source": "N=N0Ui/UR=2000×1.25/5=500",
+    "latex": "N=\\allowbreak \\frac{N_{0}U_{\\mathrm{i}}}{U_{\\mathrm{R}}}=\\allowbreak \\frac{2000\\times 1.25}{5}=\\allowbreak 500"
+  },
+  {
+    "source": "T1=2000/100000=20 ms",
+    "latex": "T_{1}=\\allowbreak \\frac{2000}{100000}=\\allowbreak 20\\,\\mathrm{ms}"
+  },
+  {
+    "source": "T2=500/100000=5 ms",
+    "latex": "T_{2}=\\allowbreak \\frac{500}{100000}=\\allowbreak 5\\,\\mathrm{ms}"
+  },
+  {
+    "source": "25 ms",
+    "latex": "25\\,\\mathrm{ms}"
+  },
+  {
+    "source": "5/2ⁿ≤0.001",
+    "latex": "\\frac{5}{2^{n}}\\le \\allowbreak 0.001"
+  },
+  {
+    "source": "2ⁿ≥5000",
+    "latex": "2^{n}\\ge \\allowbreak 5000"
+  },
+  {
+    "source": "2¹²=4096",
+    "latex": "2^{12}=\\allowbreak 4096"
+  },
+  {
+    "source": "2¹³=8192",
+    "latex": "2^{13}=\\allowbreak 8192"
+  },
+  {
+    "source": "0.61035 mV",
+    "latex": "0.61035\\,\\mathrm{mV}"
+  },
+  {
+    "source": "8 kHz<2×5 kHz",
+    "latex": "8\\,\\mathrm{kHz}<\\allowbreak 2\\times 5\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "5 kHz",
+    "latex": "5\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "|8-5|=3 kHz",
+    "latex": "\\left|8-5\\right|=\\allowbreak 3\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "10 kHz",
+    "latex": "10\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "RC=50 kΩ×20 nF=1 ms",
+    "latex": "RC=\\allowbreak 50\\,\\mathrm{k\\Omega }\\times 20\\,\\mathrm{nF}=\\allowbreak 1\\,\\mathrm{ms}"
+  },
+  {
+    "source": "T1=RCΔU/Ui=5 ms",
+    "latex": "T_{1}=\\allowbreak \\frac{RC\\Delta U}{U_{\\mathrm{i}}}=\\allowbreak 5\\,\\mathrm{ms}"
+  },
+  {
+    "source": "f=1/T1=200 Hz",
+    "latex": "f=\\allowbreak \\frac{1}{T_{1}}=\\allowbreak 200\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "T=5 ms+0.05 ms=5.05 ms",
+    "latex": "T=\\allowbreak 5\\,\\mathrm{ms}+0.05\\,\\mathrm{ms}=\\allowbreak 5.05\\,\\mathrm{ms}"
+  },
+  {
+    "source": "f=198.0198 Hz",
+    "latex": "f=\\allowbreak 198.0198\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "(198.0198-200)/200=-0.99010%",
+    "latex": "\\frac{198.0198-200}{200}=\\allowbreak -0.99010\\%"
+  },
+  {
+    "source": "Ui",
+    "latex": "U_{\\mathrm{i}}"
+  },
+  {
+    "source": "T1",
+    "latex": "T_{1}"
+  },
+  {
+    "source": "Tr",
+    "latex": "T_{\\mathrm{r}}"
+  },
+  {
+    "source": "i=4/20 kΩ=0.2 mA",
+    "latex": "i=\\allowbreak \\frac{4}{20\\,\\mathrm{k\\Omega }}=\\allowbreak 0.2\\,\\mathrm{mA}"
+  },
+  {
+    "source": "Q=Is t0=2 mA×25 μs=50 nC",
+    "latex": "Q=\\allowbreak I_{\\mathrm{s}}t_{0}=\\allowbreak 2\\,\\mathrm{mA}\\times 25\\,\\mathrm{\\mu s}=\\allowbreak 50\\,\\mathrm{nC}"
+  },
+  {
+    "source": "f=i/Q=4000 Hz",
+    "latex": "f=\\allowbreak \\frac{i}{Q}=\\allowbreak 4000\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "T=250 μs",
+    "latex": "T=\\allowbreak 250\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "t0/T=0.1",
+    "latex": "\\frac{t_{0}}{T}=\\allowbreak 0.1"
+  },
+  {
+    "source": "i/Is=0.1",
+    "latex": "\\frac{i}{I_{\\mathrm{s}}}=\\allowbreak 0.1"
+  },
+  {
+    "source": "Is-i=0.8 mA",
+    "latex": "I_{\\mathrm{s}}-i=\\allowbreak 0.8\\,\\mathrm{mA}"
+  },
+  {
+    "source": "ΔuC=(0.8 mA×20 μs)/20 nF=0.8 V",
+    "latex": "\\Delta u_{\\mathrm{C}}=\\allowbreak \\frac{0.8\\,\\mathrm{mA}\\times 20\\,\\mathrm{\\mu s}}{20\\,\\mathrm{nF}}=\\allowbreak 0.8\\,\\mathrm{V}"
+  },
+  {
+    "source": "i/C=10000 V/s",
+    "latex": "\\frac{i}{C}=\\allowbreak 10000\\,\\mathrm{V\\,s^{-1}}"
+  },
+  {
+    "source": "=0.8/10000=80 μs",
+    "latex": "=\\frac{0.8}{10000}=\\allowbreak 80\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "100 μs",
+    "latex": "100\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "D=Tw f=100 μs×2 kHz=0.2",
+    "latex": "D=\\allowbreak T_{\\mathrm{w}}f=\\allowbreak 100\\,\\mathrm{\\mu s}\\times 2\\,\\mathrm{kHz}=\\allowbreak 0.2"
+  },
+  {
+    "source": "3×0.2=0.6 V",
+    "latex": "3\\times 0.2=\\allowbreak 0.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "f<1/Tw=10 kHz",
+    "latex": "f<\\allowbreak \\frac{1}{T_{\\mathrm{w}}}=\\allowbreak 10\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "Is=1.9/19000=0.1 mA",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak \\frac{1.9}{19000}=\\allowbreak 0.1\\,\\mathrm{mA}"
+  },
+  {
+    "source": "RtCt=100 μs",
+    "latex": "R_{\\mathrm{t}}C_{\\mathrm{t}}=\\allowbreak 100\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "t0=100 ln3≈109.8612 μs",
+    "latex": "t_{0}=\\allowbreak 100\\ln 3\\approx \\allowbreak 109.8612\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "=Ui/(RLIs t0)=1/(100 kΩ×0.1 mA×109.8612 μs)=910.239 Hz",
+    "latex": "=\\frac{U_{\\mathrm{i}}}{R_{\\mathrm{L}}I_{\\mathrm{s}}t_{0}}=\\allowbreak \\frac{1}{100\\,\\mathrm{k\\Omega }\\times 0.1\\,\\mathrm{mA}\\times 109.8612\\,\\mathrm{\\mu s}}=\\allowbreak 910.239\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "t0≈1.1RtCt",
+    "latex": "t_{0}\\approx \\allowbreak 1.1R_{\\mathrm{t}}C_{\\mathrm{t}}"
+  },
+  {
+    "source": "909.091 Hz",
+    "latex": "909.091\\,\\mathrm{Hz}"
+  },
+  {
+    "source": "ln3",
+    "latex": "\\ln 3"
+  },
+  {
+    "source": "Uo=RLIs t0 f=1 V",
+    "latex": "U_{\\mathrm{o}}=\\allowbreak R_{\\mathrm{L}}I_{\\mathrm{s}}t_{0}f=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "iT",
+    "latex": "iT"
+  },
+  {
+    "source": "Is t0",
+    "latex": "I_{\\mathrm{s}}t_{0}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "RL",
+    "latex": "R_{\\mathrm{L}}"
+  },
+  {
+    "source": "10/4=2.5 μm",
+    "latex": "\\frac{10}{4}=\\allowbreak 2.5\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "80-12=68",
+    "latex": "80-12=\\allowbreak 68"
+  },
+  {
+    "source": "68×2.5=170 μm",
+    "latex": "68\\times 2.5=\\allowbreak 170\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "00→10→11→01→00",
+    "latex": "00\\to \\allowbreak 10\\to \\allowbreak 11\\to \\allowbreak 01\\to \\allowbreak 00"
+  },
+  {
+    "source": "5×4=20",
+    "latex": "5\\times 4=\\allowbreak 20"
+  },
+  {
+    "source": "W/M=20/20=1 μm",
+    "latex": "\\frac{W}{M}=\\allowbreak \\frac{20}{20}=\\allowbreak 1\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "u1>0",
+    "latex": "u_{1}>\\allowbreak 0"
+  },
+  {
+    "source": "u2<0",
+    "latex": "u_{2}<\\allowbreak 0"
+  },
+  {
+    "source": "|u1|<|u2|",
+    "latex": "\\left|u_{1}\\right|<\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "θ=150°",
+    "latex": "\\theta =\\allowbreak 150^{\\circ}"
+  },
+  {
+    "source": "M=360",
+    "latex": "M=\\allowbreak 360"
+  },
+  {
+    "source": "k=150",
+    "latex": "k=\\allowbreak 150"
+  },
+  {
+    "source": "=20(3+150/360)=68.3333 μm",
+    "latex": "=20\\left(3+\\frac{150}{360}\\right)=\\allowbreak 68.3333\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "2 V",
+    "latex": "2\\,\\mathrm{V}"
+  },
+  {
+    "source": "u1<0",
+    "latex": "u_{1}<\\allowbreak 0"
+  },
+  {
+    "source": "u2>0",
+    "latex": "u_{2}>\\allowbreak 0"
+  },
+  {
+    "source": "θ=315°",
+    "latex": "\\theta =\\allowbreak 315^{\\circ}"
+  },
+  {
+    "source": "k=400×315/360=350",
+    "latex": "k=\\allowbreak \\frac{400\\times 315}{360}=\\allowbreak 350"
+  },
+  {
+    "source": "arctan(-1)=-45°",
+    "latex": "\\arctan \\left(-1\\right)=\\allowbreak -45^{\\circ}"
+  },
+  {
+    "source": "X-128=64",
+    "latex": "X-128=\\allowbreak 64"
+  },
+  {
+    "source": "Y-128=64",
+    "latex": "Y-128=\\allowbreak 64"
+  },
+  {
+    "source": "θ=45°",
+    "latex": "\\theta =\\allowbreak 45^{\\circ}"
+  },
+  {
+    "source": "=256×45/360=32",
+    "latex": "=\\frac{256\\times 45}{360}=\\allowbreak 32"
+  },
+  {
+    "source": "=40/800=0.05 μm",
+    "latex": "=\\frac{40}{800}=\\allowbreak 0.05\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "1.8 μm",
+    "latex": "1.8\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "36×40=1440 μm",
+    "latex": "36\\times 40=\\allowbreak 1440\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "W/M",
+    "latex": "\\frac{W}{M}"
+  },
+  {
+    "source": "=99u2/109",
+    "latex": "=\\frac{99u_{2}}{109}"
+  },
+  {
+    "source": "=-10u1+11×99u2/109=-10u1+(1089/109)u2",
+    "latex": "=-10u_{1}+\\frac{11\\times 99u_{2}}{109}=\\allowbreak -10u_{1}+\\left(\\frac{1089}{109}\\right)u_{2}"
+  },
+  {
+    "source": "Kd=(10+1089/109)/2=2179/218≈9.995413",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak \\frac{10+\\frac{1089}{109}}{2}=\\allowbreak \\frac{2179}{218}\\approx \\allowbreak 9.995413"
+  },
+  {
+    "source": "Kc=1089/109-10=-1/109≈-0.00917431",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak \\frac{1089}{109}-10=\\allowbreak -\\frac{1}{109}\\approx \\allowbreak -0.00917431"
+  },
+  {
+    "source": "CMRR=1089.5",
+    "latex": "\\mathrm{CMRR}=\\allowbreak 1089.5"
+  },
+  {
+    "source": "60.7445 dB",
+    "latex": "60.7445\\,\\mathrm{dB}"
+  },
+  {
+    "source": "uc=1 V",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak 1\\,\\mathrm{V}"
+  },
+  {
+    "source": "ud=2 mV",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak 2\\,\\mathrm{mV}"
+  },
+  {
+    "source": "19.99083 mV",
+    "latex": "19.99083\\,\\mathrm{mV}"
+  },
+  {
+    "source": "-9.17431 mV",
+    "latex": "-9.17431\\,\\mathrm{mV}"
+  },
+  {
+    "source": "10.81651 mV",
+    "latex": "10.81651\\,\\mathrm{mV}"
+  },
+  {
+    "source": "ux/R2=-sC2uo",
+    "latex": "\\frac{u_{\\mathrm{x}}}{R_{2}}=\\allowbreak -sC_{2}u_{\\mathrm{o}}"
+  },
+  {
+    "source": "(ux-ui)/R1+ux/R2+(ux-uo)/R3+sC1ux=0",
+    "latex": "\\frac{u_{\\mathrm{x}}-u_{\\mathrm{i}}}{R_{1}}+\\frac{u_{\\mathrm{x}}}{R_{2}}+\\frac{u_{\\mathrm{x}}-u_{\\mathrm{o}}}{R_{3}}+sC_{1}u_{\\mathrm{x}}=\\allowbreak 0"
+  },
+  {
+    "source": "H=Kpω0²/[s²+(ω0/Q)s+ω0²]",
+    "latex": "H=\\allowbreak \\frac{K_{\\mathrm{p}}\\omega_{0}^{2}}{s^{2}+\\left(\\frac{\\omega_{0}}{Q}\\right)s+\\omega_{0}^{2}}"
+  },
+  {
+    "source": "Kp=-R3/R1=-1",
+    "latex": "K_{\\mathrm{p}}=\\allowbreak -\\frac{R_{3}}{R_{1}}=\\allowbreak -1"
+  },
+  {
+    "source": "ω0=1/√(R2R3C1C2)",
+    "latex": "\\omega_{0}=\\allowbreak \\frac{1}{\\sqrt{R_{2}R_{3}C_{1}C_{2}}}"
+  },
+  {
+    "source": "Cf=1/(2π×500×20000)=15.91549 nF",
+    "latex": "C_{\\mathrm{f}}=\\allowbreak \\frac{1}{2\\pi \\times 500\\times 20000}=\\allowbreak 15.91549\\,\\mathrm{nF}"
+  },
+  {
+    "source": "C1=3QCf=33.76186 nF",
+    "latex": "C_{1}=\\allowbreak 3QC_{\\mathrm{f}}=\\allowbreak 33.76186\\,\\mathrm{nF}"
+  },
+  {
+    "source": "C2=Cf/(3Q)=7.502636 nF",
+    "latex": "C_{2}=\\allowbreak \\frac{C_{\\mathrm{f}}}{3Q}=\\allowbreak 7.502636\\,\\mathrm{nF}"
+  },
+  {
+    "source": "Q=1/√2",
+    "latex": "Q=\\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "ω0",
+    "latex": "\\omega_{0}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "-3.0103 dB",
+    "latex": "-3.0103\\,\\mathrm{dB}"
+  },
+  {
+    "source": "Q",
+    "latex": "Q"
+  },
+  {
+    "source": "+us",
+    "latex": "+u_{\\mathrm{s}}"
+  },
+  {
+    "source": "-us",
+    "latex": "-u_{\\mathrm{s}}"
+  },
+  {
+    "source": "=2×0.1×cos60°/π=0.0318310 V",
+    "latex": "=\\frac{2\\times 0.1\\times \\cos 60^{\\circ}}{\\pi }=\\allowbreak 0.0318310\\,\\mathrm{V}"
+  },
+  {
+    "source": "=2×0.1/π=0.0636620 V",
+    "latex": "=\\frac{2\\times 0.1}{\\pi }=\\allowbreak 0.0636620\\,\\mathrm{V}"
+  },
+  {
+    "source": "H=-2-1/(0.005s)",
+    "latex": "H=\\allowbreak -2-\\frac{1}{0.005s}"
+  },
+  {
+    "source": "t",
+    "latex": "t"
+  },
+  {
+    "source": "1.5/0.005=300 V/s",
+    "latex": "\\frac{1.5}{0.005}=\\allowbreak 300\\,\\mathrm{V\\,s^{-1}}"
+  },
+  {
+    "source": "0<t<0.002",
+    "latex": "0<\\allowbreak t<\\allowbreak 0.002"
+  },
+  {
+    "source": "uo=-3-300t",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -3-300t"
+  },
+  {
+    "source": "-3 V",
+    "latex": "-3\\,\\mathrm{V}"
+  },
+  {
+    "source": "-3.6 V",
+    "latex": "-3.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "+6 V",
+    "latex": "+6\\,\\mathrm{V}"
+  },
+  {
+    "source": "2.4 V",
+    "latex": "2.4\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.002<t<0.004",
+    "latex": "0.002<\\allowbreak t<\\allowbreak 0.004"
+  },
+  {
+    "source": "uo=2.4+300(t-0.002)",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 2.4+300\\left(t-0.002\\right)"
+  },
+  {
+    "source": "3 V",
+    "latex": "3\\,\\mathrm{V}"
+  },
+  {
+    "source": "-6 V",
+    "latex": "-6\\,\\mathrm{V}"
+  },
+  {
+    "source": "-3 V",
+    "latex": "-3\\,\\mathrm{V}"
+  },
+  {
+    "source": "10000=1.6 V",
+    "latex": "10000=\\allowbreak 1.6\\,\\mathrm{V}"
+  },
+  {
+    "source": "11000=2.4 V",
+    "latex": "11000=\\allowbreak 2.4\\,\\mathrm{V}"
+  },
+  {
+    "source": "10100=2.0 V",
+    "latex": "10100=\\allowbreak 2.0\\,\\mathrm{V}"
+  },
+  {
+    "source": "10110=2.2 V",
+    "latex": "10110=\\allowbreak 2.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "10111=2.3 V",
+    "latex": "10111=\\allowbreak 2.3\\,\\mathrm{V}"
+  },
+  {
+    "source": "10111₂=23",
+    "latex": "10111_{2}=\\allowbreak 23"
+  },
+  {
+    "source": "2.3 V",
+    "latex": "2.3\\,\\mathrm{V}"
+  },
+  {
+    "source": "1/10",
+    "latex": "\\frac{1}{10}"
+  },
+  {
+    "source": "±0.5 V",
+    "latex": "\\pm 0.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "1 V",
+    "latex": "1\\,\\mathrm{V}"
+  },
+  {
+    "source": "ui=-1 V",
+    "latex": "u_{\\mathrm{i}}=\\allowbreak -1\\,\\mathrm{V}"
+  },
+  {
+    "source": "0.2 V",
+    "latex": "0.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "+0.5 V",
+    "latex": "+0.5\\,\\mathrm{V}"
+  },
+  {
+    "source": "i=0.3 mA",
+    "latex": "i=\\allowbreak 0.3\\,\\mathrm{mA}"
+  },
+  {
+    "source": "Q=1.5 mA×10 μs=15 nC",
+    "latex": "Q=\\allowbreak 1.5\\,\\mathrm{mA}\\times 10\\,\\mathrm{\\mu s}=\\allowbreak 15\\,\\mathrm{nC}"
+  },
+  {
+    "source": "f=i/Q=20 kHz",
+    "latex": "f=\\allowbreak \\frac{i}{Q}=\\allowbreak 20\\,\\mathrm{kHz}"
+  },
+  {
+    "source": "T=50 μs",
+    "latex": "T=\\allowbreak 50\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "20%",
+    "latex": "20\\%"
+  },
+  {
+    "source": "=1.2 mA",
+    "latex": "=1.2\\,\\mathrm{mA}"
+  },
+  {
+    "source": "=1.2 mA×10 μs/10 nF=1.2 V",
+    "latex": "=\\frac{1.2\\,\\mathrm{mA}\\times 10\\,\\mathrm{\\mu s}}{10\\,\\mathrm{nF}}=\\allowbreak 1.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "40 μs",
+    "latex": "40\\,\\mathrm{\\mu s}"
+  },
+  {
+    "source": "1.2 V",
+    "latex": "1.2\\,\\mathrm{V}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "|u1|>|u2|",
+    "latex": "\\left|u_{1}\\right|>\\allowbreak \\left|u_{2}\\right|"
+  },
+  {
+    "source": "atan2(-√3,-1)",
+    "latex": "\\operatorname{atan2}\\left(-\\sqrt{3},-1\\right)"
+  },
+  {
+    "source": "240°",
+    "latex": "240^{\\circ}"
+  },
+  {
+    "source": "k=360×240/360=240",
+    "latex": "k=\\allowbreak \\frac{360\\times 240}{360}=\\allowbreak 240"
+  },
+  {
+    "source": "=18(4+240/360)=84 μm",
+    "latex": "=18\\left(4+\\frac{240}{360}\\right)=\\allowbreak 84\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "18/4=4.5 μm",
+    "latex": "\\frac{18}{4}=\\allowbreak 4.5\\,\\mathrm{\\mu m}"
+  },
+  {
+    "source": "A",
+    "latex": "A"
+  },
+  {
+    "source": "B",
+    "latex": "B"
+  },
+  {
+    "source": "00→10→11→01→00",
+    "latex": "00\\to \\allowbreak 10\\to \\allowbreak 11\\to \\allowbreak 01\\to \\allowbreak 00"
+  },
+  {
+    "source": "Rf=20 kΩ",
+    "latex": "R_{\\mathrm{f}}=\\allowbreak 20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u1",
+    "latex": "u_{1}"
+  },
+  {
+    "source": "20 kΩ",
+    "latex": "20\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u2",
+    "latex": "u_{2}"
+  },
+  {
+    "source": "40 kΩ",
+    "latex": "40\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "u3",
+    "latex": "u_{3}"
+  },
+  {
+    "source": "10 kΩ",
+    "latex": "10\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "40 kΩ",
+    "latex": "40\\,\\mathrm{k\\Omega }"
+  },
+  {
+    "source": "vp=0.8u3",
+    "latex": "v_{\\mathrm{p}}=\\allowbreak 0.8u_{3}"
+  },
+  {
+    "source": "vp",
+    "latex": "v_{\\mathrm{p}}"
+  },
+  {
+    "source": "uo=2.5vp-u1-0.5u2=2u3-u1-0.5u2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak 2.5v_{\\mathrm{p}}-u_{1}-0.5u_{2}=\\allowbreak 2u_{3}-u_{1}-0.5u_{2}"
+  },
+  {
+    "source": "-Rf/Ri",
+    "latex": "-\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}"
+  },
+  {
+    "source": "1+Rf/Rg",
+    "latex": "1+\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{g}}}"
+  },
+  {
+    "source": "H=-Zf/Zi",
+    "latex": "H=\\allowbreak -\\frac{Z_{\\mathrm{f}}}{Z_{\\mathrm{i}}}"
+  },
+  {
+    "source": "NG=1+Rf/Ri",
+    "latex": "\\mathrm{NG}=\\allowbreak 1+\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}"
+  },
+  {
+    "source": "fB≈ft/NG",
+    "latex": "f_{\\mathrm{B}}\\approx \\allowbreak \\frac{f_{\\mathrm{t}}}{\\mathrm{NG}}"
+  },
+  {
+    "source": "Um",
+    "latex": "U_{\\mathrm{m}}"
+  },
+  {
+    "source": "2πfUm≤SR",
+    "latex": "2\\pi fU_{\\mathrm{m}}\\le \\allowbreak \\mathrm{SR}"
+  },
+  {
+    "source": "Rp=Ri∥Rf",
+    "latex": "R_{\\mathrm{p}}=\\allowbreak R_{\\mathrm{i}}\\parallel R_{\\mathrm{f}}"
+  },
+  {
+    "source": "NG·abs(VOS)+Rf·abs(IOS)",
+    "latex": "\\mathrm{NG}\\cdot \\left|V_{\\mathrm{OS}}\\right|+R_{\\mathrm{f}}\\cdot \\left|I_{\\mathrm{OS}}\\right|"
+  },
+  {
+    "source": "ud=u2-u1",
+    "latex": "u_{\\mathrm{d}}=\\allowbreak u_{2}-u_{1}"
+  },
+  {
+    "source": "uc=(u1+u2)/2",
+    "latex": "u_{\\mathrm{c}}=\\allowbreak \\frac{u_{1}+u_{2}}{2}"
+  },
+  {
+    "source": "uo=-au1+bu2",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -au_{1}+bu_{2}"
+  },
+  {
+    "source": "Kd=(a+b)/2",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak \\frac{a+b}{2}"
+  },
+  {
+    "source": "Kc=b-a",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak b-a"
+  },
+  {
+    "source": "CMRR=abs(Kd/Kc)",
+    "latex": "\\mathrm{CMRR}=\\allowbreak \\left|\\frac{K_{\\mathrm{d}}}{K_{\\mathrm{c}}}\\right|"
+  },
+  {
+    "source": "dB=20lg(CMRR)",
+    "latex": "\\,\\mathrm{dB}=\\allowbreak 20\\lg \\left(\\mathrm{CMRR}\\right)"
+  },
+  {
+    "source": "Kd=k(1+2R/RG)",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak k\\left(1+\\frac{2R}{R_{\\mathrm{G}}}\\right)"
+  },
+  {
+    "source": "ui",
+    "latex": "u_{\\mathrm{i}}"
+  },
+  {
+    "source": "kui",
+    "latex": "ku_{\\mathrm{i}}"
+  },
+  {
+    "source": "Ac(1+mcosΩt)cosωct",
+    "latex": "A_c\\left(1+m\\cos \\Omega t\\right)\\cos \\omega_{\\mathrm{c}}t"
+  },
+  {
+    "source": "Acm/2",
+    "latex": "\\frac{A_cm}{2}"
+  },
+  {
+    "source": "Um abs(sinωt)",
+    "latex": "U_{\\mathrm{m}}\\left|\\sin \\omega t\\right|"
+  },
+  {
+    "source": "2Um/π",
+    "latex": "\\frac{2U_{\\mathrm{m}}}{\\pi }"
+  },
+  {
+    "source": "D=s²+(ω0/Q)s+ω0²",
+    "latex": "D=\\allowbreak s^{2}+\\left(\\frac{\\omega_{0}}{Q}\\right)s+\\omega_{0}^{2}"
+  },
+  {
+    "source": "α=1/Q",
+    "latex": "\\alpha =\\allowbreak \\frac{1}{Q}"
+  },
+  {
+    "source": "f0=ω0/(2π)",
+    "latex": "f_{0}=\\allowbreak \\frac{\\omega_{0}}{2\\pi }"
+  },
+  {
+    "source": "Kpω0²",
+    "latex": "K_{\\mathrm{p}}\\omega_{0}^{2}"
+  },
+  {
+    "source": "Kps²",
+    "latex": "K_{\\mathrm{p}}s^{2}"
+  },
+  {
+    "source": "Kp(ω0/Q)s",
+    "latex": "K_{\\mathrm{p}}\\left(\\frac{\\omega_{0}}{Q}\\right)s"
+  },
+  {
+    "source": "Kp(s²+ω0²)",
+    "latex": "K_{\\mathrm{p}}\\left(s^{2}+\\omega_{0}^{2}\\right)"
+  },
+  {
+    "source": "f0=1/(2πRC)",
+    "latex": "f_{0}=\\allowbreak \\frac{1}{2\\pi RC}"
+  },
+  {
+    "source": "Q=1/(3-K)",
+    "latex": "Q=\\allowbreak \\frac{1}{3-K}"
+  },
+  {
+    "source": "K=1+R0/Rg",
+    "latex": "K=\\allowbreak 1+\\frac{R_{0}}{R_{\\mathrm{g}}}"
+  },
+  {
+    "source": "Kp=-1",
+    "latex": "K_{\\mathrm{p}}=\\allowbreak -1"
+  },
+  {
+    "source": "Cf=1/(2πf0R)",
+    "latex": "C_{\\mathrm{f}}=\\allowbreak \\frac{1}{2\\pi f_{0}R}"
+  },
+  {
+    "source": "C1=3QCf",
+    "latex": "C_{1}=\\allowbreak 3QC_{\\mathrm{f}}"
+  },
+  {
+    "source": "C2=Cf/(3Q)",
+    "latex": "C_{2}=\\allowbreak \\frac{C_{\\mathrm{f}}}{3Q}"
+  },
+  {
+    "source": "m≤1",
+    "latex": "m\\le \\allowbreak 1"
+  },
+  {
+    "source": "H=-1/(sRC)",
+    "latex": "H=\\allowbreak -\\frac{1}{sRC}"
+  },
+  {
+    "source": "H=-R2/R1-1/(sR1C)",
+    "latex": "H=\\allowbreak -\\frac{R_{2}}{R_{1}}-\\frac{1}{sR_{1}C}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "H=-(Rf/Ri)/(1+sRfC)",
+    "latex": "H=\\allowbreak -\\frac{\\frac{R_{\\mathrm{f}}}{R_{\\mathrm{i}}}}{1+sR_{\\mathrm{f}}C}"
+  },
+  {
+    "source": "Rf",
+    "latex": "R_{\\mathrm{f}}"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "H=-RfCs",
+    "latex": "H=\\allowbreak -R_{\\mathrm{f}}Cs"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "1+sR1C",
+    "latex": "1+sR_{1}C"
+  },
+  {
+    "source": "H=-RfCs/[(1+sR1C)(1+sRfCf)]",
+    "latex": "H=\\allowbreak -\\frac{R_{\\mathrm{f}}Cs}{\\left(1+sR_{1}C\\right)\\left(1+sR_{\\mathrm{f}}C_{\\mathrm{f}}\\right)}"
+  },
+  {
+    "source": "R1",
+    "latex": "R_{1}"
+  },
+  {
+    "source": "R2",
+    "latex": "R_{2}"
+  },
+  {
+    "source": "UR",
+    "latex": "U_{\\mathrm{R}}"
+  },
+  {
+    "source": "ΔUT=(UOH-UOL)R2/(R1+R2)",
+    "latex": "\\Delta U_{\\mathrm{T}}=\\allowbreak \\frac{\\left(U_{\\mathrm{OH}}-U_{\\mathrm{OL}}\\right)R_{2}}{R_{1}+R_{2}}"
+  },
+  {
+    "source": "abs(ΔV)≈IleakTH/CH",
+    "latex": "\\left|\\Delta V\\right|\\approx \\allowbreak \\frac{I_{\\mathrm{leak}}T_{\\mathrm{H}}}{C_{\\mathrm{H}}}"
+  },
+  {
+    "source": "abs(ΔV)≈Qinj/CH",
+    "latex": "\\left|\\Delta V\\right|\\approx \\allowbreak \\frac{Q_{\\mathrm{inj}}}{C_{\\mathrm{H}}}"
+  },
+  {
+    "source": "q=Vspan/2ⁿ",
+    "latex": "q=\\allowbreak \\frac{V_{\\mathrm{span}}}{2^{n}}"
+  },
+  {
+    "source": "2ⁿ-1",
+    "latex": "2^{n}-1"
+  },
+  {
+    "source": "uo=-gURD/2ⁿ",
+    "latex": "u_{\\mathrm{o}}=\\allowbreak -\\frac{gU_{\\mathrm{R}}D}{2^{n}}"
+  },
+  {
+    "source": "g",
+    "latex": "g"
+  },
+  {
+    "source": "Ui=UR N/N0",
+    "latex": "U_{\\mathrm{i}}=\\allowbreak \\frac{U_{\\mathrm{R}}N}{N_{0}}"
+  },
+  {
+    "source": "T1=N0/fclk",
+    "latex": "T_{1}=\\allowbreak \\frac{N_{0}}{f_{\\mathrm{clk}}}"
+  },
+  {
+    "source": "T2=N/fclk",
+    "latex": "T_{2}=\\allowbreak \\frac{N}{f_{\\mathrm{clk}}}"
+  },
+  {
+    "source": "f=1/[RCΔU/Ui+Tr]",
+    "latex": "f=\\allowbreak \\frac{1}{\\frac{RC\\Delta U}{U_{\\mathrm{i}}}+T_{\\mathrm{r}}}"
+  },
+  {
+    "source": "Tr",
+    "latex": "T_{\\mathrm{r}}"
+  },
+  {
+    "source": "Ui/(RCΔU)",
+    "latex": "\\frac{U_{\\mathrm{i}}}{RC\\Delta U}"
+  },
+  {
+    "source": "iT=Is t0",
+    "latex": "iT=\\allowbreak I_{\\mathrm{s}}t_{0}"
+  },
+  {
+    "source": "f=Ui/(RIs t0)",
+    "latex": "f=\\allowbreak \\frac{U_{\\mathrm{i}}}{RI_{\\mathrm{s}}t_{0}}"
+  },
+  {
+    "source": "Is>i",
+    "latex": "I_{\\mathrm{s}}>\\allowbreak i"
+  },
+  {
+    "source": "Uo=RLIs t0 f",
+    "latex": "U_{\\mathrm{o}}=\\allowbreak R_{\\mathrm{L}}I_{\\mathrm{s}}t_{0}f"
+  },
+  {
+    "source": "Uo=UL+(UH-UL)Tw f",
+    "latex": "U_{\\mathrm{o}}=\\allowbreak U_{\\mathrm{L}}+\\left(U_{\\mathrm{H}}-U_{\\mathrm{L}}\\right)T_{\\mathrm{w}}f"
+  },
+  {
+    "source": "Is=1.9 V/Rs",
+    "latex": "I_{\\mathrm{s}}=\\allowbreak \\frac{1.9\\,\\mathrm{V}}{R_{\\mathrm{s}}}"
+  },
+  {
+    "source": "t0=RtCt ln3≈1.1RtCt",
+    "latex": "t_{0}=\\allowbreak R_{\\mathrm{t}}C_{\\mathrm{t}}\\ln 3\\approx \\allowbreak 1.1R_{\\mathrm{t}}C_{\\mathrm{t}}"
+  },
+  {
+    "source": "u1=A sinθ",
+    "latex": "u_{1}=\\allowbreak A\\sin \\theta "
+  },
+  {
+    "source": "u2=A cosθ",
+    "latex": "u_{2}=\\allowbreak A\\cos \\theta "
+  },
+  {
+    "source": "θ=atan2(u1,u2)",
+    "latex": "\\theta =\\allowbreak \\operatorname{atan2}\\left(u_{1},u_{2}\\right)"
+  },
+  {
+    "source": "W/M",
+    "latex": "\\frac{W}{M}"
+  },
+  {
+    "source": "N",
+    "latex": "N"
+  },
+  {
+    "source": "xq=W(N+k/M)",
+    "latex": "x_{\\mathrm{q}}=\\allowbreak W\\left(N+\\frac{k}{M}\\right)"
+  },
+  {
+    "source": "n",
+    "latex": "n"
+  },
+  {
+    "source": "x=nW/M",
+    "latex": "x=\\allowbreak \\frac{nW}{M}"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "fB=fb(1+A0β)≈βft=ft/NG",
+    "latex": "f_{\\mathrm{B}}=\\allowbreak f_{\\mathrm{b}}\\left(1+A_{0}\\beta \\right)\\approx \\allowbreak \\beta f_{\\mathrm{t}}=\\allowbreak \\frac{f_{\\mathrm{t}}}{\\mathrm{NG}}"
+  },
+  {
+    "source": "H=-RfCs/(1+sR1C)",
+    "latex": "H=\\allowbreak -\\frac{R_{\\mathrm{f}}Cs}{1+sR_{1}C}"
+  },
+  {
+    "source": "Cf",
+    "latex": "C_{\\mathrm{f}}"
+  },
+  {
+    "source": "Kc=-1/99",
+    "latex": "K_{\\mathrm{c}}=\\allowbreak -\\frac{1}{99}"
+  },
+  {
+    "source": "Kd=2377/198",
+    "latex": "K_{\\mathrm{d}}=\\allowbreak \\frac{2377}{198}"
+  },
+  {
+    "source": "f0=fc",
+    "latex": "f_{0}=\\allowbreak f_{\\mathrm{c}}"
+  },
+  {
+    "source": "f0",
+    "latex": "f_{0}"
+  },
+  {
+    "source": "Q=1/√2",
+    "latex": "Q=\\allowbreak \\frac{1}{\\sqrt{2}}"
+  },
+  {
+    "source": "±0.5",
+    "latex": "\\pm 0.5"
+  },
+  {
+    "source": "Kd",
+    "latex": "K_{\\mathrm{d}}"
+  },
+  {
+    "source": "R",
+    "latex": "R"
+  },
+  {
+    "source": "C",
+    "latex": "C"
+  },
+  {
+    "source": "X",
+    "latex": "X"
+  },
+  {
+    "source": "Y",
+    "latex": "Y"
+  },
+  {
+    "source": "S",
+    "latex": "S"
+  },
+  {
+    "source": "D",
+    "latex": "D"
+  }
+]

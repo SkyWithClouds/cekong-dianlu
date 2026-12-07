@@ -1,0 +1,332 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesExplPackage{exam2024}{2026-11-15}{1.0}{Chinese math exam layout}
+\RequirePackage{geometry}
+\RequirePackage{amsmath}
+\RequirePackage{unicode-math}
+\RequirePackage{array}
+\RequirePackage{xcolor}
+\RequirePackage{fancyhdr}
+\RequirePackage{xparse}
+\ExplSyntaxOff
+\geometry{a4paper,left=31.75mm,right=31.75mm,top=25.5mm,bottom=30mm,
+  headheight=11pt,headsep=5pt,footskip=27pt}
+\setmainfont{TeX Gyre Termes}
+\setmathfont{STIX Two Math}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\fontsize{9pt}{11pt}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0.45pt}
+\definecolor{ExamTitleGreen}{HTML}{00B050}
+\definecolor{ExamNumberRed}{HTML}{FF0000}
+\ExplSyntaxOn
+
+\seq_new:N \g_exam_sections_seq
+\tl_new:N \l_exam_items_tl
+\int_new:N \g_exam_next_int
+\int_new:N \g_exam_section_int
+\int_new:N \l_exam_count_int
+\int_new:N \l_exam_section_start_int
+\int_new:N \l_exam_first_int
+\fp_new:N \g_exam_total_fp
+\fp_new:N \l_exam_section_default_fp
+\fp_new:N \l_exam_section_total_fp
+\fp_new:N \l_exam_section_first_score_fp
+\fp_new:N \l_exam_points_fp
+\bool_new:N \l_exam_section_uniform_bool
+\bool_new:N \l_exam_section_scores_bool
+\bool_new:N \l_exam_in_section_bool
+\bool_new:N \l_exam_in_exam_bool
+\bool_new:N \l_exam_summary_bool
+\tl_new:N \l_exam_title_tl
+\tl_new:N \l_exam_subtitle_tl
+\tl_new:N \l_exam_header_tl
+\tl_new:N \l_exam_minutes_tl
+\tl_new:N \l_exam_title_color_tl
+\tl_new:N \l_exam_number_color_tl
+\tl_new:N \l_exam_option_layout_tl
+\tl_new:N \l_exam_range_tl
+\tl_new:N \l_exam_section_status_tl
+\tl_new:N \l_exam_section_heading_tl
+\dim_new:N \l_exam_section_gap_dim
+\dim_new:N \l_exam_gap_dim
+\dim_new:N \l_exam_options_width_dim
+\dim_new:N \l_exam_max_option_dim
+\int_new:N \l_exam_option_cols_int
+\box_new:N \l_exam_question_box
+\box_new:N \l_exam_option_box
+
+\keys_define:nn { exam / paper }
+  {
+    title .tl_set:N = \l_exam_title_tl,
+    subtitle .tl_set:N = \l_exam_subtitle_tl,
+    header .tl_set:N = \l_exam_header_tl,
+    minutes .tl_set:N = \l_exam_minutes_tl,
+    first-number .int_set:N = \l_exam_first_int,
+    show-summary .bool_set:N = \l_exam_summary_bool,
+    color .choice:,
+    color / mono .code:n =
+      {
+        \tl_set:Nn \l_exam_title_color_tl { black }
+        \tl_set:Nn \l_exam_number_color_tl { black }
+      },
+    color / reference .code:n =
+      {
+        \tl_set:Nn \l_exam_title_color_tl { ExamTitleGreen }
+        \tl_set:Nn \l_exam_number_color_tl { ExamNumberRed }
+      }
+  }
+\keys_define:nn { exam / section }
+  {
+    points .fp_set:N = \l_exam_section_default_fp,
+    gap .dim_set:N = \l_exam_section_gap_dim,
+    show-points .bool_set:N = \l_exam_section_scores_bool
+  }
+\keys_define:nn { exam / question }
+  {
+    points .fp_set:N = \l_exam_points_fp,
+    gap .dim_set:N = \l_exam_gap_dim,
+    columns .choice:,
+    columns / auto .code:n = { \tl_set:Nn \l_exam_option_layout_tl { auto } },
+    columns / 1 .code:n = { \tl_set:Nn \l_exam_option_layout_tl { 1 } },
+    columns / 2 .code:n = { \tl_set:Nn \l_exam_option_layout_tl { 2 } },
+    columns / 4 .code:n = { \tl_set:Nn \l_exam_option_layout_tl { 4 } }
+  }
+\msg_new:nnn { exam2024 } { outside-exam }
+  { ExamSection~must~be~inside~an~Exam~environment. }
+\msg_new:nnn { exam2024 } { outside-section }
+  { ExamQuestion~and~ExamChoice~must~be~inside~an~ExamSection. }
+\msg_new:nnn { exam2024 } { empty-exam }
+  { The~Exam~contains~no~questions. }
+\msg_new:nnn { exam2024 } { bad-points }
+  { Supply~a~finite,~nonnegative~points~value~for~each~question~or~its~section. }
+\msg_new:nnn { exam2024 } { bad-number }
+  { first-number~must~be~a~positive~integer. }
+\msg_new:nnn { exam2024 } { nested }
+  { Exam~and~ExamSection~environments~cannot~be~nested~within~themselves. }
+
+\NewDocumentCommand \ExamBlank { O{17mm} } { \underline{\hspace{#1}} }
+\NewDocumentCommand \ExamSubquestion { m +m }
+  { \par\hangindent=2.4em\hangafter=1\hspace{1em}（#1）#2\par }
+
+\cs_new_protected:Npn \exam_option_measure:n #1
+  {
+    \hbox_set:Nn \l_exam_option_box { （M）\strut #1 }
+    \dim_set:Nn \l_exam_max_option_dim
+      { \dim_max:nn { \l_exam_max_option_dim } { \box_wd:N \l_exam_option_box } }
+  }
+
+\cs_new_protected:Npn \exam_options:nnnnn #1#2#3#4#5
+  {
+    \par\smallskip\noindent\hspace{1.8em}
+    \dim_set:Nn \l_exam_options_width_dim { \linewidth - 1.8em }
+    \str_if_eq:nnTF { #1 } { auto }
+      {
+        \dim_zero:N \l_exam_max_option_dim
+        \exam_option_measure:n { #2 }
+        \exam_option_measure:n { #3 }
+        \exam_option_measure:n { #4 }
+        \exam_option_measure:n { #5 }
+        \dim_compare:nNnTF { \l_exam_max_option_dim + 0.7em } <
+          { \l_exam_options_width_dim / 4 }
+          { \int_set:Nn \l_exam_option_cols_int { 4 } }
+          {
+            \dim_compare:nNnTF { \l_exam_max_option_dim + 0.7em } <
+              { \l_exam_options_width_dim / 2 }
+              { \int_set:Nn \l_exam_option_cols_int { 2 } }
+              { \int_set:Nn \l_exam_option_cols_int { 1 } }
+          }
+      }
+      { \int_set:Nn \l_exam_option_cols_int { #1 } }
+    \begin{minipage}[t]{\l_exam_options_width_dim}
+      \setlength{\tabcolsep}{0pt}
+      \renewcommand{\arraystretch}{1.12}
+      \int_case:nn { \l_exam_option_cols_int }
+        {
+          { 4 } {
+            \begin{tabular}{@{}*{4}{>{\raggedright\arraybackslash}p{.25\linewidth}}@{}}
+            （A）#2 & （B）#3 & （C）#4 & （D）#5
+            \end{tabular}
+          }
+          { 2 } {
+            \begin{tabular}{@{}*{2}{>{\raggedright\arraybackslash}p{.5\linewidth}}@{}}
+            （A）#2 & （B）#3 \\[2pt]
+            （C）#4 & （D）#5
+            \end{tabular}
+          }
+          { 1 } {
+            \raggedright
+            （A）#2\par\smallskip
+            （B）#3\par\smallskip
+            （C）#4\par\smallskip
+            （D）#5\par
+          }
+        }
+    \end{minipage}\par
+  }
+
+\cs_new_protected:Npn \exam_question_add:nnn #1#2#3
+  {
+    \bool_if:NF \l_exam_in_section_bool { \msg_fatal:nn { exam2024 } { outside-section } }
+    \fp_set_eq:NN \l_exam_points_fp \l_exam_section_default_fp
+    \dim_set_eq:NN \l_exam_gap_dim \l_exam_section_gap_dim
+    \tl_set:Nn \l_exam_option_layout_tl { auto }
+    \keys_set:nn { exam / question } { #1 }
+    \fp_compare:nF { 0 <= \l_exam_points_fp < inf }
+      { \msg_fatal:nn { exam2024 } { bad-points } }
+    \int_incr:N \l_exam_count_int
+    \int_compare:nNnTF { \l_exam_count_int } = { 1 }
+      { \fp_set_eq:NN \l_exam_section_first_score_fp \l_exam_points_fp }
+      {
+        \fp_compare:nNnF { \l_exam_points_fp } = { \l_exam_section_first_score_fp }
+          { \bool_set_false:N \l_exam_section_uniform_bool }
+      }
+    \fp_add:Nn \l_exam_section_total_fp { \l_exam_points_fp }
+    \tl_put_right:Nx \l_exam_items_tl
+      {
+        \exp_not:N \exam_question_render:nnnnn
+        { \int_use:N \g_exam_next_int }
+        { \fp_use:N \l_exam_points_fp }
+        { \dim_use:N \l_exam_gap_dim }
+        { \exp_not:n { #2 } }
+        { #3 }
+      }
+    \int_gincr:N \g_exam_next_int
+  }
+\NewDocumentCommand \ExamQuestion { O{} +m }
+  { \exam_question_add:nnn { #1 } { #2 } {} }
+\NewDocumentCommand \ExamChoice { O{} +m +m +m +m +m }
+  {
+    \exam_question_add:nnn { #1 } { #2 }
+      { \exp_not:N \exam_options:nnnnn
+        { \tl_use:N \l_exam_option_layout_tl }
+        { \exp_not:n { #3 } } { \exp_not:n { #4 } }
+        { \exp_not:n { #5 } } { \exp_not:n { #6 } } }
+  }
+\cs_new_protected:Npn \exam_question_render:nnnnn #1#2#3#4#5
+  {
+    \par\nointerlineskip
+    \vbox_set:Nn \l_exam_question_box
+      {
+        \tl_if_empty:NF \l_exam_section_heading_tl
+          { \tl_use:N \l_exam_section_heading_tl }
+        \noindent
+        { \color{\l_exam_number_color_tl}\bfseries【#1】 }
+        \bool_if:NTF \l_exam_section_scores_bool
+          { （本题满分~#2~分）\par\nobreak\noindent\hspace{2em} }
+          { }
+        #4\par
+        #5
+      }
+    \dim_compare:nNnTF
+      { \box_ht:N \l_exam_question_box + \box_dp:N \l_exam_question_box }
+      > { \textheight }
+      { \tex_unvbox:D \l_exam_question_box }
+      { \box_use_drop:N \l_exam_question_box }
+    \tl_clear:N \l_exam_section_heading_tl
+    \vspace{#3}
+  }
+
+\cs_new_protected:Npn \exam_render_section:nnnnn #1#2#3#4#5
+  {
+    \group_begin:
+      \bool_set:Nn \l_exam_section_scores_bool { #4 }
+      \tl_set:Nn \l_exam_section_heading_tl { \exam_section_heading:nnn { #1 } { #2 } { #3 } }
+      #5
+    \group_end:
+  }
+\cs_new_protected:Npn \exam_section_heading:nnn #1#2#3
+  {
+    \noindent{\heiti #1：}#2
+    \tl_if_blank:nF { #3 } { \quad #3 }
+    \par\nobreak\vspace{3mm}
+  }
+\NewDocumentEnvironment { ExamSection } { O{} m m +b }
+  {
+    \bool_if:NF \l_exam_in_exam_bool { \msg_fatal:nn { exam2024 } { outside-exam } }
+    \bool_if:NT \l_exam_in_section_bool { \msg_fatal:nn { exam2024 } { nested } }
+    \bool_set_true:N \l_exam_in_section_bool
+    \keys_set:nn { exam / section } { points=-1, gap=6mm, show-points=false, #1 }
+    \tl_clear:N \l_exam_items_tl
+    \int_zero:N \l_exam_count_int
+    \int_set_eq:NN \l_exam_section_start_int \g_exam_next_int
+    \fp_zero:N \l_exam_section_total_fp
+    \bool_set_true:N \l_exam_section_uniform_bool
+    #4
+    \int_compare:nNnT { \l_exam_count_int } > { 0 }
+      {
+        \fp_gadd:Nn \g_exam_total_fp { \l_exam_section_total_fp }
+        \int_gincr:N \g_exam_section_int
+        \tl_set:Nx \l_exam_range_tl { \int_use:N \l_exam_section_start_int }
+        \int_compare:nNnT { \l_exam_count_int } > { 1 }
+          { \tl_put_right:Nx \l_exam_range_tl { ～\int_eval:n { \g_exam_next_int - 1 } } }
+        \tl_set:Nx \l_exam_section_status_tl { \l_exam_range_tl~小题， }
+        \bool_if:NTF \l_exam_section_uniform_bool
+          {
+            \bool_if:NF \l_exam_section_scores_bool
+              { \tl_put_right:Nx \l_exam_section_status_tl { 每小题~\fp_use:N \l_exam_section_first_score_fp~分， } }
+          }
+          { \bool_set_true:N \l_exam_section_scores_bool }
+        \tl_put_right:Nx \l_exam_section_status_tl { 共~\fp_use:N \l_exam_section_total_fp~分。 }
+        \seq_gput_right:Nx \g_exam_sections_seq
+          {
+            \exp_not:N \exam_render_section:nnnnn
+            { \exp_not:N \zhnumber { \int_use:N \g_exam_section_int }、\exp_not:n { #2 } }
+            { \exp_not:V \l_exam_section_status_tl }
+            { \exp_not:n { #3 } }
+            { \bool_if:NTF \l_exam_section_scores_bool { \c_true_bool } { \c_false_bool } }
+            { \exp_not:V \l_exam_items_tl }
+          }
+      }
+  }
+  { }
+
+\cs_new_protected:Npn \exam_render_title:
+  {
+    \begin{center}
+      { \heiti\bfseries\color{\l_exam_title_color_tl}
+        \fontsize{16pt}{23pt}\selectfont
+        \tl_use:N \l_exam_title_tl\par
+        \tl_if_empty:NF \l_exam_subtitle_tl
+          { \vspace{1mm}\tl_use:N \l_exam_subtitle_tl\par }
+      }
+      \bool_if:NT \l_exam_summary_bool
+        {
+          \vspace{1.5mm}
+          \tl_if_empty:NF \l_exam_minutes_tl
+            { 考试时间~\tl_use:N \l_exam_minutes_tl~分钟\qquad }
+          满分~\fp_use:N \g_exam_total_fp~分\par
+        }
+    \end{center}
+    \vspace{1mm}
+  }
+\NewDocumentEnvironment { Exam } { O{} +b }
+  {
+    \bool_if:NT \l_exam_in_exam_bool { \msg_fatal:nn { exam2024 } { nested } }
+    \bool_set_true:N \l_exam_in_exam_bool
+    \keys_set:nn { exam / paper }
+      { title=考研数学模拟试题,subtitle=,header=,minutes=,first-number=1,
+        show-summary=true,color=mono,#1 }
+    \int_compare:nNnF { \l_exam_first_int } > { 0 }
+      { \msg_fatal:nn { exam2024 } { bad-number } }
+    \int_gset_eq:NN \g_exam_next_int \l_exam_first_int
+    \int_gzero:N \g_exam_section_int
+    \fp_gzero:N \g_exam_total_fp
+    \seq_gclear:N \g_exam_sections_seq
+    #2
+    \seq_if_empty:NT \g_exam_sections_seq { \msg_fatal:nn { exam2024 } { empty-exam } }
+    \tl_if_empty:NT \l_exam_header_tl { \tl_set_eq:NN \l_exam_header_tl \l_exam_title_tl }
+    \fancyhead[L]{\heiti\fontsize{9pt}{11pt}\selectfont\tl_use:N \l_exam_header_tl}
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{0pt}
+    \fontsize{10.55pt}{17.5pt}\selectfont
+    \raggedbottom
+    \exam_render_title:
+    \seq_use:Nn \g_exam_sections_seq {}
+    \clearpage
+  }
+  { }
+\ExplSyntaxOff
+\endinput
+
+
+

@@ -1,0 +1,51 @@
+\documentclass[UTF8,a4paper,fontset=fandol,zihao=-4]{ctexart}
+\usepackage{exam2024}
+\ExplSyntaxOn
+\keys_set:nn {exam / paper} {color=mono}
+\ExplSyntaxOff
+\usepackage[american voltages,european resistors]{circuitikz}
+\usetikzlibrary{calc}
+\usepackage{graphicx}
+\usepackage{needspace}
+\usepackage[hidelinks,unicode,pdfencoding=auto]{hyperref}
+\usepackage{bookmark}
+\geometry{headheight=14pt}
+\setlength{\emergencystretch}{1em}
+\graphicspath{{../fig/}}
+\input{../figures.tex}
+\input{../waves.tex}
+\input{../complex.tex}
+\input{../logic.tex}
+\input{../psa.tex}
+\newcommand{\Q}[1]{%
+  \par\addvspace{1.05em}\Needspace{4\baselineskip}%
+  \pdfbookmark[0]{第#1题}{question.#1}%
+  \noindent{\heiti\large 第#1题}\par\nobreak\smallskip}
+\newcommand{\Sub}[2]{\ExamSubquestion{#1}{#2}}
+\newcommand{\Review}{%
+ \par\addvspace{.55em}\Needspace{3\baselineskip}%
+ \noindent\rule{\linewidth}{.35pt}\par\nobreak
+ \noindent{\heiti 【复核与勘误】}\par\nobreak\smallskip}
+\newcommand{\Pic}[2]{%
+ \par\smallskip\noindent\makebox[\linewidth][c]{%
+ \includegraphics[width=#2\linewidth,height=.61\textheight,keepaspectratio]{#1.png}}\par\smallskip}
+\newcommand{\Circuit}[1]{%
+ \par\smallskip{\centering\csname diagram-#1\endcsname\par}\smallskip}
+\newcommand{\BookTitle}[2]{%
+  \hypersetup{pdftitle={天津大学 #1 年测控电路#2},pdfauthor={测控电路课程资料}}%
+  \fancyhead[L]{\small 天津大学 \enspace 806B 测控电路}%
+  \fancyhead[R]{\small #1 年 \enspace #2}%
+  \begin{center}
+  {\heiti\bfseries\fontsize{19pt}{26pt}\selectfont 天津大学 #1 年硕士研究生入学考试\par}
+  \vspace{1mm}
+  {\heiti\fontsize{14pt}{21pt}\selectfont 806B 测控电路\enspace #2\par}
+  \end{center}}
+\AtBeginDocument{%
+ \setlength{\parindent}{0pt}\setlength{\parskip}{.27em}%
+ \setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}%
+ \setlength{\abovedisplayshortskip}{4pt}\setlength{\belowdisplayshortskip}{4pt}%
+ \interdisplaylinepenalty=10000\clubpenalty=10000\widowpenalty=10000%
+ \fontsize{10.55pt}{16pt}\selectfont\raggedbottom}
+\begin{document}
+\input{run.tex}
+\end{document}

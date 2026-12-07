@@ -8,81 +8,63 @@
         "type": "tabs",
         "children": [
           {
-            "id": "694d6a1183c58f02",
+            "id": "f4f9b759c950c821",
             "type": "leaf",
             "pinned": true,
             "state": {
               "type": "markdown",
               "state": {
-                "file": "001重点.md",
+                "file": "000非手写笔记.md",
                 "mode": "source",
                 "source": false
               },
               "pinned": true,
               "icon": "lucide-file",
-              "title": "001重点"
+              "title": "000非手写笔记"
             }
           },
           {
-            "id": "c47532968f2d9960",
+            "id": "7f89c5629675b06a",
             "type": "leaf",
             "pinned": true,
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "0000笔记.md",
-                "mode": "source",
-                "source": false
+                "file": "1/806B测控电路--天大求实考研2026真题及答案.pdf"
               },
               "pinned": true,
-              "icon": "lucide-file",
-              "title": "0000笔记"
+              "icon": "lucide-file-text",
+              "title": "806B测控电路--天大求实考研2026真题及答案"
             }
           },
           {
-            "id": "57b1044abc01e4f1",
+            "id": "162bd412e29eb2eb",
             "type": "leaf",
             "pinned": true,
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "1/26年期末.md",
-                "mode": "source",
-                "source": false
+                "file": "output/pdf/第五章信号分离电路_历年真题专项答案.pdf"
               },
               "pinned": true,
-              "icon": "lucide-file",
-              "title": "26年期末"
+              "icon": "lucide-file-text",
+              "title": "第五章信号分离电路_历年真题专项答案"
             }
           },
           {
-            "id": "f78036cb9c28cc80",
+            "id": "e3fb2d64336124f0",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "第六章  信号运算电路 -学生.pdf"
+                "file": "第五章 信号分离电路学生2026.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "第六章  信号运算电路 -学生"
-            }
-          },
-          {
-            "id": "f66df886a9263028",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1/26年期末.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "26年期末"
+              "title": "第五章 信号分离电路学生2026"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -141,7 +123,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 290.5
+    "width": 424
   },
   "right": {
     "id": "8e28c6ba7cdd340c",
@@ -247,36 +229,48 @@
       "remotely-save:Remotely Save": false
     }
   },
-  "active": "ca39b44a0d45b5bb",
+  "active": "162bd412e29eb2eb",
   "lastOpenFiles": [
-    "0000笔记.md",
-    "第二章2 运算放大器静态限制.zip",
-    "第八章第二部分2026.pdf",
-    "测控电路课程知识点整理.md",
-    "第八章第一部分2026学生.pdf",
-    "第六章  信号运算电路 -学生.pdf",
-    "1/806测控电路真题21-23.pdf",
-    "信号转换II 电压比较电路2026学生.pdf",
-    "信号转换I 模拟开关 采样保持电路学生 2026(1).pdf",
-    "002自组试题.md",
     "第五章 信号分离电路学生2026.pdf",
+    "output/pdf/第五章信号分离电路_历年真题专项答案.pdf",
+    "__pycache__/sync_drive.cpython-312.pyc",
+    "__pycache__",
+    "sync_drive.py",
+    "a_sync_to_drive.bat",
+    "tmp/ch5_exam_book/qa/page_16.png",
+    "tmp/ch5_exam_book/qa/page_15.png",
+    "tmp/ch5_exam_book/qa/page_14.png",
+    "tmp/ch5_exam_book/qa/page_13.png",
+    "tmp/ch5_exam_book/qa/page_12.png",
+    "tmp/ch5_exam_book/qa/page_11.png",
+    "tmp/ch5_exam_book/qa/page_10.png",
+    "tmp/ch5_exam_book/qa/page_09.png",
+    "tmp/ch5_exam_book/qa/page_08.png",
+    "tmp/ch5_exam_book/qa/page_07.png",
+    "tmp/ch5_exam_book/qa",
+    "output/pdf/第五章信号分离电路_历年真题册.pdf",
+    "tmp/ch5_exam_book/ch5_exam_book.pdf",
+    "tmp/ch5_exam_book/ch5_exam_book.aux",
+    "tmp/ch5_exam_book/ch5_exam_book.log",
+    "000非手写笔记.md",
+    "tmp/pdfs/retypeset_2526/review.md",
+    "感觉是垃圾/测控电路课程知识点整理.md",
+    "感觉是垃圾/草稿.md",
+    "草稿.md",
+    "测控电路课程知识点整理.md",
+    "001重点.md",
+    "0000笔记.md",
+    "1/26年期末.md",
+    "tmp/pdfs/guide_06.md",
+    "tmp/pdfs/guide_05.md",
+    "tmp/pdfs/guide_04.md",
+    "tmp/pdfs/guide_03.md",
+    "tmp/pdfs/guide_02.md",
+    "tmp/pdfs/guide_01.md",
+    "README.md",
+    "002自组试题.md",
     "1/1.md",
     "电赛消耗.md",
-    "001重点.md",
-    "1/26年期末.md",
-    "1/assets/26年期末/file-20260708185531247.png",
-    "1/assets/26年期末/file-20260708184948089.png",
-    "信号转换IV-频率电压转换电路 2026学生.pdf",
-    "1/assets/26年期末/file-20260708184404230.png",
-    "1/assets/26年期末/file-20260708183027410.png",
-    "1/assets/26年期末/file-20260708182946879.png",
-    "1/assets/26年期末/file-20260708182935930.png",
-    "1/assets/26年期末/file-20260708182854691.png",
-    "信号转换III 模数转换电路2026 - 学生(1).pdf",
-    "1/assets/26年期末/file-20260708182630930.png",
-    "1/assets/26年期末/file-20260708182452056.png",
-    "1/assets/26年期末/file-20260708172832201.png",
-    "草稿.md",
     "DCMI引脚.md",
     "信号分离电路（滤波器）零基础详细知识点整理.md"
   ]

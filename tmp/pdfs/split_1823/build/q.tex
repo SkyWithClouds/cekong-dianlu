@@ -1,0 +1,399 @@
+
+\documentclass[UTF8,a4paper,fontset=fandol]{ctexart}
+\usepackage{exam2024}
+\usepackage{graphicx}
+\usepackage[hidelinks,unicode,pdfencoding=auto]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={测控电路 806B 分章真题},pdfauthor={测控电路课程资料}}
+\graphicspath{{figures/}}
+\input{answer_macros.tex}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\raggedbottom
+\ExplSyntaxOn
+% Retain the template's item layout. Replace its scored section caption.
+\cs_set_protected:Npn \exam_section_heading:nnn #1#2#3 { #3\par\nobreak\vspace{3mm} }
+\ExplSyntaxOff
+\newcommand{\ChapterMark}[2]{%
+  \par\noindent\pdfbookmark[0]{第#1章\quad #2}{chapter.#1}%
+  {\heiti\bfseries 第#1章\quad #2}\par\nobreak}
+\newcommand{\BandwidthCross}[1]{%
+  \ChapterMark{2}{运算放大器}\noindent 带宽考查见第三章\hyperref[item.#1]{【#1】}第（3）问。\par\nobreak\vspace{4mm}}
+\newcommand{\Sub}[2]{\ExamSubquestion{#1}{#2}}
+\newcommand{\SetItem}[2]{\def\ItemAsset{#1}\phantomsection\label{item.#2}\ignorespaces}
+\newcommand{\Fig}[2]{%
+  \par\nobreak\smallskip\noindent\hbox to \linewidth{\hfil
+  \includegraphics[width=#2\linewidth,height=.50\textheight,keepaspectratio]{\ItemAsset-#1.png}\hfil}\par\smallskip}
+\newcommand{\Pair}[4]{%
+  \par\nobreak\smallskip\noindent\hbox to \linewidth{\hfil
+  \includegraphics[width=#2\linewidth]{\ItemAsset-#1.png}\hskip.025\linewidth
+  \includegraphics[width=#4\linewidth]{\ItemAsset-#3.png}\hfil}\par\smallskip}
+\newcommand{\CheckHead}[1]{%
+  \par\smallskip\noindent\rule{\linewidth}{0.35pt}\par\nobreak
+  {\heiti #1}\par\nobreak}
+\newcommand{\CheckText}[1]{\par{\small #1\par}}
+\newcommand{\IndexHead}[1]{%
+  \thispagestyle{fancy}\noindent{\heiti\bfseries\large #1}\par\vspace{3mm}}
+
+\begin{document}
+\begin{Exam}[title={测控电路 806B 分章真题},subtitle={2018--2023 年},header={天津大学 806B 测控电路 · 分章真题},show-summary=false,color=mono]
+\begin{ExamSection}[points=0,gap=6mm]{}{\BandwidthCross{6}\ChapterMark{3}{信号放大电路}}
+\ExamQuestion{\SetItem{q-2018-1}{1}
+求图示电路的差模增益 $K_d$、共模增益 $K_c$ 和共模抑制比 $\mathrm{CMRR}$。
+\Fig{1}{.57}
+}
+\ExamQuestion{\SetItem{q-2018-2}{2}
+如图所示电路。
+\Sub{1}{求输入电阻 $R_i$ 的表达式。}
+\Sub{2}{$R_1=R_2$ 时，求输入电阻 $R_i$。}
+\Fig{1}{.55}
+}
+\ExamQuestion{\SetItem{q-2019-1}{3}
+分析图示电路。
+\Sub{1}{写出电路名称。}
+\Sub{2}{说明电路功能如何实现，指出 $R_1$、$R_2$ 应满足的条件。}
+\Fig{1}{.57}
+}
+\ExamQuestion{\SetItem{q-2019-3}{4}
+图示三运放高共模抑制比放大电路中，$N_1$、$N_2$ 为输入级，$N_3$ 为输出级，$R_3=R_4$，$R_5=R_6$。
+\Sub{1}{输入级和输出级各有什么作用？对 $N_1$、$N_2$ 有什么要求？}
+\Sub{2}{求 $u_{o1}$、$u_{o2}$ 与 $u_{i1}$、$u_{i2}$ 的关系。}
+\Sub{3}{求 $u_o$ 与 $u_{i1}$、$u_{i2}$ 的关系。}
+\Sub{4}{求整个电路的差模增益。}
+\Fig{1}{.80}
+}
+\ExamQuestion{\SetItem{q-2020-1}{5}
+如图所示电路。
+\Sub{1}{求 $u_{o1}$ 与 $u_{i1}$、$u_{i2}$ 的关系。}
+\Sub{2}{设 $u_{ic}=(u_{i1}+u_{i2})/2$，为获得零共模增益，$R_1$、$R_2$、$R_3$、$R_4$ 应满足什么关系？}
+\Fig{1}{.46}
+}
+\ExamQuestion{\SetItem{q-2020-2}{6}
+如图所示电路。
+\Sub{1}{求共模输入阻抗和差模输入阻抗。}
+\Sub{2}{当 $R_1=R_3$、$R_3=R$ 时，求 $U_o$ 和 $U_o/\delta$。}
+\Sub{3}{放大器的单位增益频率为 $f_t$，在第（2）问条件下，求该电路的实际带宽。}
+\Fig{1}{.53}
+}
+\ExamQuestion{\SetItem{q-2021-1}{7}
+求图示电路的差模增益 $K_d$、共模增益 $K_c$ 和共模抑制比 $\mathrm{CMRR}$。
+\Fig{1}{.57}
+}
+\ExamQuestion{\SetItem{q-2021-2}{8}
+图示为斩波稳零集成运算放大电路。
+\Sub{1}{时钟为高电平时，电路是什么状态？求此时的 $U_{o2}$。}
+\Sub{2}{时钟为低电平时，电路是什么状态？求此时的 $U_{o1}$、$U_{o2}$。}
+\Sub{3}{分析电路如何降低放大器的输入失调电压和输入共模失调误差。}
+\Sub{4}{分析该电路如何提高增益和共模抑制比。}
+\Fig{1}{.90}
+}
+\ExamQuestion{\SetItem{q-2022-1}{9}
+如图所示为反相电桥电路。
+\Sub{1}{求电桥开路输出电压 $u_{ab}$。}
+\Sub{2}{设 $Z_1=Z_2=Z_4=R$，$Z_3=R(1+\delta)$，求输出 $u_o$。}
+\Fig{1}{.64}
+}
+\ExamQuestion{\SetItem{q-2022-7}{10}
+图示为双运放反相串联型高共模抑制比放大电路。两输入端满足
+\[u_{i1}=u_{ic}+0.5u_{id},\qquad u_{i2}=u_{ic}-0.5u_{id}.\]
+给定 $R_1=(1-\varepsilon)\,\mathrm{k}\Omega$，$R_2=10(1+\varepsilon)\,\mathrm{k}\Omega$，$R_4=10(1-\varepsilon)\,\mathrm{k}\Omega$，$R_5=(1+\varepsilon)\,\mathrm{k}\Omega$，$R_6=100\,\mathrm{k}\Omega$。假定运放输入失调电流、输入偏置电流均为零，$u_{ic}=1\,\mathrm V$。
+\Sub{1}{$\varepsilon=0$，$\mathrm{CMRR}=\infty$，求电路的差模增益。}
+\Sub{2}{$\varepsilon=0.01$，求共模输出电压、共模增益及共模抑制比。}
+\Fig{1}{.76}
+}
+\ExamQuestion{\SetItem{q-2023-1}{11}
+分析图示电路。
+\Fig{1}{.79}
+\Sub{1}{$R_1$、$R_2$ 对第一级的共模抑制比有无影响？第一级的共模抑制比由什么决定？}
+\Sub{2}{求仅由电阻失配造成的第二级共模抑制比。}
+\Sub{3}{求电阻失配且运放不理想时的第二级共模抑制比。}
+\Sub{4}{在电阻失配且运放不理想时，求电路的总共模抑制比，说明它是否与第一级共模抑制比及电阻失配有关。}
+}
+\ExamQuestion{\SetItem{q-2023-2}{12}
+分析图示电桥电路。
+\Fig{1}{.62}
+\Sub{1}{求输出电压 $u_o$ 的表达式。}
+\Sub{2}{$u_o$ 与桥臂电阻是否有关？$R$ 对电路增益是否有影响？}
+\Sub{3}{设 $\Delta R=\delta R$，$u_o$ 与 $\delta$ 是否呈线性关系？}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{4}{调制解调}}
+\ExamQuestion{\SetItem{q-2018-3}{13}
+如图所示电路，$R_1=R_2=R_3=R_4=R_5=R_6/2$。
+\Sub{1}{$u_s$ 和 $U_c$ 如图所示，求 $u_o$ 的表达式和波形。}
+\Sub{2}{说出该电路的名称和功能。}
+\Fig{1}{.66}
+\Fig{2}{.69}
+}
+\ExamQuestion{\SetItem{q-2018-4}{14}
+如图为二极管包络检波电路。载波频率为 $100\,\mathrm{kHz}$，调制频率为 $1\,\mathrm{kHz}$，求电容 $C_2$ 的大小范围。
+\Fig{1}{.88}
+}
+\ExamQuestion{\SetItem{q-2019-4}{15}
+分析图示电路。
+\Fig{1}{.76}
+\Sub{1}{写出电路名称和功能，简述如何实现该功能。}
+\Sub{2}{分别在 $U_s>0$ 和 $U_s<0$ 时画出等效电路，并求 $U_0$ 的表达式。}
+\Sub{3}{$U_s$ 的波形如下图，试画出 $U_0$ 的波形。}
+\Fig{2}{.42}
+}
+\ExamQuestion{\SetItem{q-2020-3}{16}
+分析图示的两个电路。
+\Sub{1}{写出电路的名称和功能。}
+\Sub{2}{求两个电路的输出 $u_o$。}
+\Sub{3}{哪个电路的抗干扰能力强？简述原因。}
+\Fig{1}{.83}
+\Fig{2}{.83}
+}
+\ExamQuestion{\SetItem{q-2021-3}{17}
+分析图示检波电路。
+\Fig{1}{.50}
+\Sub{1}{图示为相敏检波电路还是包络检波电路？也可写出该电路名称。}
+\Sub{2}{$u_s>0$ 与 $u_s<0$ 时，分别判断四个二极管的导通和截止状态，并求 $u_o$。}
+\Sub{3}{$N_1$、$N_2$ 分别构成什么电路？}
+\Sub{4}{若 $u_s$ 为正弦波，画出 $u_1$、$u_2$、$u_o$ 的波形。}
+}
+\ExamQuestion{\SetItem{q-2022-4}{18}
+图示电路中，$R_1=R_2=R_3=R_4=R_5=R_6/2$。
+\Fig{1}{.90}
+\Sub{1}{判断图 a、b 分别为包络检波还是相敏检波、半波检波还是全波检波。}
+\Sub{2}{分别求出两个电路的 $u_o$。}
+\Sub{3}{画出对应波形。}
+}
+\ExamQuestion{\SetItem{q-2023-5}{19}
+分析图示电路。
+\Fig{1}{.85}
+\Sub{1}{写出电路名称。}
+\Sub{2}{不考虑电容 $C$，求输出电压 $u_o$ 的表达式。}
+\Sub{3}{$U_c$ 与 $u_s$ 如下图所示。画出 $u_A$ 的波形，以及考虑和不考虑电容 $C$ 时的 $u_o$ 波形。}
+\Fig{2}{.40}
+\Sub{4}{将 $V_1$、$V_2$ 替换成二极管后得到什么电路？分析这种电路相对于原电路的局限性。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{5}{信号分离电路}}
+\ExamQuestion{\SetItem{q-2018-5}{20}
+如图为压控电压源低通滤波器。
+\Sub{1}{求其传递函数。}
+\Sub{2}{求固有频率和品质因数。}
+\Fig{1}{.57}
+}
+\ExamQuestion{\SetItem{q-2019-5}{21}
+图示电路中，$R_1=R_2=R$，$C_1=C_2=C$。
+\Sub{1}{写出电路名称。}
+\Sub{2}{求传递函数。}
+\Sub{3}{求固有频率 $f_0$ 和阻尼系数 $\alpha$。}
+\Fig{1}{.51}
+}
+\ExamQuestion{\SetItem{q-2020-4}{22}
+根据图示电路和幅频特性回答下列问题。
+\Pair{1}{.52}{2}{.43}
+\Sub{1}{图示电路为压控电压源型滤波器还是多路反馈型滤波器？}
+\Sub{2}{图示电路为低通滤波器还是高通滤波器？}
+\Sub{3}{现给阻值为 $R$ 的电阻 3 个、阻值为 $R_0$ 的电阻 1 个、容值为 $C$ 的电容 2 个，$Y_1$ 至 $Y_5$ 应该如何选择？}
+}
+\ExamQuestion{\SetItem{q-2021-4}{23}
+分析图示滤波器。
+\Fig{1}{.57}
+\Sub{1}{写出滤波器名称。}
+\Sub{2}{求传递函数、品质因数和固有频率。}
+}
+\ExamQuestion{\SetItem{q-2022-3}{24}
+图示滤波电路中，$R_1=R_2=15.9\,\mathrm{k}\Omega$，$R=10\,\mathrm{k}\Omega$，$R_0=5.9\,\mathrm{k}\Omega$，$C_1=C_2=1\,\mu\mathrm F$。
+\Fig{1}{.57}
+\Sub{1}{写出电路名称和阶数。}
+\Sub{2}{求传递函数、品质因数和固有频率。}
+}
+\ExamQuestion{\SetItem{q-2023-3}{25}
+分析图示滤波电路。
+\Fig{1}{.60}
+\Sub{1}{判断滤波器类型和阶数。}
+\Sub{2}{求传递函数。}
+\Sub{3}{求固有频率、品质因数与通带增益。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{6}{信号运算电路}}
+\ExamQuestion{\SetItem{q-2018-8}{26}
+图示为比例积分电路。$u_i$ 为占空比 $1:1$、幅值 $\pm2\,\mathrm V$、周期 $20\,\mathrm{ms}$ 的方波，求 $u_o$ 的波形。设 $t=0$ 时电容电压为零，$R_1=R_2=10\,\mathrm{k}\Omega$，$C=1\,\mu\mathrm F$。
+\Pair{1}{.54}{2}{.41}
+}
+\ExamQuestion{\SetItem{q-2019-6}{27}
+理想运放构成如图所示的电路。$R_1=R_2=100\,\mathrm{k}\Omega$，$C_1=10\,\mu\mathrm F$，$C_2=5\,\mu\mathrm F$。输入信号 $u_i$ 的波形如图所示，分别画出 $u_{o1}$ 和 $u_{o2}$ 的波形。
+\Fig{1}{.98}
+}
+\ExamQuestion{\SetItem{q-2020-5}{28}
+现有若干理想运算放大器以及 $10\,\mathrm{k}\Omega$、$20\,\mathrm{k}\Omega$ 两种定值电阻，试设计一个减法运算电路，满足 $u_0=u_{i1}-u_{i2}$。画出电路原理图，并给出所选电阻值。
+}
+\ExamQuestion{\SetItem{q-2021-8}{29}
+用运放和电阻设计一个电路，使输出满足 $u_o=6u_{i3}-0.5u_{i2}-4u_{i1}$。
+}
+\ExamQuestion{\SetItem{q-2022-2}{30}
+图示为比例积分电路。$u_i$ 为占空比 $1:1$、幅值 $\pm2\,\mathrm V$、周期 $10\,\mathrm{ms}$ 的方波，求 $u_o$ 的波形。设 $t=0$ 时电容电压为零，$R_1=R_2=5\,\mathrm{k}\Omega$，$C=1\,\mu\mathrm F$。
+\Pair{1}{.54}{2}{.41}
+}
+\ExamQuestion{\SetItem{q-2022-8}{31}
+用运放和电阻设计一个电路，使输出满足 $u_o=4u_{i3}-0.5u_{i2}-3u_{i1}$。
+}
+\ExamQuestion{\SetItem{q-2023-4}{32}
+分析图 a、b 所示的两个电路。
+\Fig{1}{.98}
+\Sub{1}{求两个电路的传递函数。}
+\Sub{2}{分析为什么 a 电路不实用、b 电路实用。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{7}{信号转换电路}}
+\ExamQuestion{\SetItem{q-2018-7}{33}
+对于图示 $V/f$ 转换电路，$U_z$ 为限幅电压。
+\Sub{1}{简述工作原理。}
+\Sub{2}{若电容放电时的平均电流 $I\approx\left|\dfrac{U_1+U_2}{2(R_3+r_{ce})}\right|$，其中 $r_{ce}$ 为 $ce$ 结电阻，且 $\dfrac{R_i}{U_i}\gg\left|\dfrac{2(R_3+r_{ce})}{U_1+U_2}\right|$，求输出脉冲频率。}
+\Fig{2}{.81}
+}
+\ExamQuestion{\SetItem{q-2019-2}{34}
+如图为 T 型 $R$-$2R$ 电阻网络。$n=6$，$U_R=10\,\mathrm V$，$D_{\mathrm{in}}=110011$，$R_1=2R$。求输出 $U_0$。
+\Fig{1}{.98}
+}
+\ExamQuestion{\SetItem{q-2019-7}{35}
+如图所示为 $V/f$ 转换电路。
+\Sub{1}{简述电路工作过程。}
+\Sub{2}{说明电路组成和特点。}
+\Sub{3}{根据 $u_c$ 和 $u_0$ 的波形，求输出频率。}
+\Fig{1}{.64}
+}
+\ExamQuestion{\SetItem{q-2020-6}{36}
+双积分 ADC 电路的基准时钟频率为 $f_{cp}=20\,\mathrm{kHz}$，参考电压为 $-U_R=-10\,\mathrm V$。十进制计数器的最大计数值 $N=(3000)_{10}$。
+\Fig{1}{.69}
+\Sub{1}{求最大转换时间。}
+\Sub{2}{计数器数值为 $(750)_{10}$ 时，输入电压为多少？}
+\Sub{3}{输入模拟电压为 $4.2\,\mathrm V$ 时，经转换后的输出量为多少？}
+}
+\ExamQuestion{\SetItem{q-2020-7}{37}
+图示为 LM131 构成的 $f/V$ 转换器。直流电源的输出电流受电阻 $R_s$ 控制，$I_s=1.9\,\mathrm V/R_s$。
+\Fig{1}{.97}
+\Sub{1}{求直流电源给 $C_L$ 提供的总电荷量 $Q_s$。}
+\Sub{2}{求电阻 $R_L$ 在一个周期内消耗的电量。}
+\Sub{3}{求输出平均电压 $u_o$。}
+}
+\ExamQuestion{\SetItem{q-2021-5}{38}
+图示为电荷平衡式 $V/f$ 转换电路。
+\Sub{1}{说明工作原理。}
+\Sub{2}{画出 $u_c$、$u_o$ 的波形。}
+\Sub{3}{求输出脉冲电压 $u_o$ 的频率。}
+\Sub{4}{与积分复原式 $V/f$ 转换电路相比，该电路有什么优点？}
+\Fig{1}{.65}
+}
+\ExamQuestion{\SetItem{q-2021-7}{39}
+如图为 T 型 $R$-$2R$ 电阻网络。$n=8$，$D_{\mathrm{in}}=11010101$，$R_1=2R$。求输出 $U_0$。
+\Fig{1}{.98}
+}
+\ExamQuestion{\SetItem{q-2022-5}{40}
+如图所示，$\mathrm{VS}_2$、$\mathrm{VS}_3$ 的稳压值为 $U_z$。
+\Fig{1}{.84}
+\Sub{1}{求 $N_2$ 组成的滞回比较器的门限电平 $U_1$ 和 $U_2$。}
+\Sub{2}{求输出脉冲频率。}
+}
+\ExamQuestion{\SetItem{q-2022-6}{41}
+如图所示为加权电阻网络。$n=4$，$U_R=5\,\mathrm V$，$R_1=5\,\mathrm{k}\Omega$，$R=10\,\mathrm{k}\Omega$，$d_1d_2d_3d_4=1010$。求电路输出。
+\Fig{1}{.71}
+}
+\ExamQuestion{\SetItem{q-2023-6}{42}
+用 6 位逐次比较 ADC 对 $U_i=2.3\,\mathrm V$ 进行转换，分辨率为 $0.05\,\mathrm V$。写出逐次比较过程和最终输出的数字量。
+\Fig{1}{.70}
+}
+\ExamQuestion{\SetItem{q-2023-8}{43}
+用 1 个 741 运放、1 个 339 比较器、1 个 n 沟道 JFET 和若干电阻设计电路。输入为 $u_i$，输出为 $u_o$，控制电压为 $V_1$、$V_2$。要求 $V_1>V_2$ 时 $u_o=2u_i$，$V_1<V_2$ 时 $u_o=-2u_i$。
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{8}{信号细分与辨向电路}}
+\ExamQuestion{\SetItem{q-2018-6}{44}
+某光栅测量系统的光栅栅距为 $20\,\mu\mathrm m$。待细分的正余弦信号在某时刻的值为 $u_1=-0.57\,\mathrm V$、$u_2=-1\,\mathrm V$。采用微机进行 200 细分，可逆计数器的读数为 10。求光栅读数和最终测量值。
+}
+\ExamQuestion{\SetItem{q-2019-8}{45}
+图示为电阻链二倍频细分电路。
+\Sub{1}{说明滞回电路的优点。}
+\Sub{2}{图中 $N_1$、$N_2$、$N_3$、$N_4$ 为过零比较器，画出 1、2、3、4 的波形。}
+\Sub{3}{将 A、B 输入到单稳四细分辨向电路，可以实现多少细分？}
+\Fig{1}{.69}
+}
+\ExamQuestion{\SetItem{q-2020-8}{46}
+图示计算机细分电路的两路原始信号为 $u_1=A\sin x$、$u_2=A\cos x$。
+\Sub{1}{如何实现 400 细分？说明各相位函数的表达式。}
+\Sub{2}{当 $u_{i1}=-1\,\mathrm V$、$u_{i2}=0.5\,\mathrm V$，可逆计数器计数值为 5 时，显示电路显示什么？}
+\Fig{1}{.67}
+}
+\ExamQuestion{\SetItem{q-2021-6}{47}
+图示为单稳四细分辨向电路。A 与 B 的相位差为 $90^\circ$，正向移动时 A 超前 B。
+\Sub{1}{说明正向移动时电路的工作原理。}
+\Sub{2}{画出正向移动时 A、B、四个与门、$u_{o1}$、$u_{o2}$ 的波形。}
+\Sub{3}{画出正向移动时 A、B、四个与门、$u_{o1}$、$u_{o2}$ 的波形。}
+\Fig{1}{.69}
+}
+\ExamQuestion{\SetItem{q-2023-7}{48}
+某光栅测量系统的光栅栅距为 $20\,\mu\mathrm m$，某时刻待细分的正余弦信号为 $u_1=-2.65\,\mathrm V$、$u_2=-1.33\,\mathrm V$。采用微机进行 400 细分，判断所属卦限，求相应的 $\theta$ 和 $k$。若可逆计数器的读数为 8，求光栅读数和最终测量值。
+}
+\end{ExamSection}
+\end{Exam}
+\fancyhead[L]{\heiti\fontsize{9pt}{11pt}\selectfont 天津大学 806B 测控电路 · 分章真题}
+\fontsize{10.55pt}{17.5pt}\selectfont
+\clearpage
+\pdfbookmark[0]{题号与来源索引}{index}
+\IndexHead{题号与来源索引}
+{\small 原题及原解页码按《806B历年真题.pdf》的实际页码计算。\par}\smallskip
+\noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\hline 题号 & 原题（年-号） & 原题页 & 原解页 & 真题册 & 答案册 \\ \hline
+\hyperref[item.1]{1} & 2018-1 & 1 & 29 & 1 & 1 \\
+\hyperref[item.2]{2} & 2018-2 & 1 & 29 & 1 & 1 \\
+\hyperref[item.3]{3} & 2019-1 & 5 & 34 & 2 & 2 \\
+\hyperref[item.4]{4} & 2019-3 & 6 & 34 & 2 & 2 \\
+\hyperref[item.5]{5} & 2020-1 & 9 & 39 & 3 & 3 \\
+\hyperref[item.6]{6} & 2020-2 & 9 & 40 & 3 & 3 \\
+\hyperref[item.7]{7} & 2021-1 & 13 & 44 & 4 & 4 \\
+\hyperref[item.8]{8} & 2021-2 & 13 & 45 & 4 & 4 \\
+\hyperref[item.9]{9} & 2022-1 & 17 & 51 & 5 & 5 \\
+\hyperref[item.10]{10} & 2022-7 & 20 & 56 & 5 & 5 \\
+\hyperref[item.11]{11} & 2023-1 & 21 & 58 & 6 & 6 \\
+\hyperref[item.12]{12} & 2023-2 & 21 & 59 & 6 & 7 \\
+\hyperref[item.13]{13} & 2018-3 & 2 & 30 & 7 & 8 \\
+\hyperref[item.14]{14} & 2018-4 & 2 & 30 & 7 & 9 \\
+\hyperref[item.15]{15} & 2019-4 & 6 & 35 & 8 & 10 \\
+\hyperref[item.16]{16} & 2020-3 & 10 & 40、41 & 9 & 11 \\
+\hyperref[item.17]{17} & 2021-3 & 14 & 46 & 10 & 12 \\
+\hyperref[item.18]{18} & 2022-4 & 18 & 53 & 11 & 13 \\
+\hyperref[item.19]{19} & 2023-5 & 23 & 61 & 12 & 14 \\
+\hyperref[item.20]{20} & 2018-5 & 3 & 31 & 13 & 15 \\
+\hyperref[item.21]{21} & 2019-5 & 7 & 36 & 13 & 16 \\
+\hyperref[item.22]{22} & 2020-4 & 10 & 41 & 14 & 16 \\
+\hyperref[item.23]{23} & 2021-4 & 14 & 47 & 14 & 17 \\
+\hyperref[item.24]{24} & 2022-3 & 18 & 52 & 15 & 18 \\
+\hline\end{tabular*}
+\clearpage
+\IndexHead{题号与来源索引（续）}
+{\small 原题及原解页码按《806B历年真题.pdf》的实际页码计算。\par}\smallskip
+\noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\hline 题号 & 原题（年-号） & 原题页 & 原解页 & 真题册 & 答案册 \\ \hline
+\hyperref[item.25]{25} & 2023-3 & 22 & 60 & 15 & 19 \\
+\hyperref[item.26]{26} & 2018-8 & 4 & 33 & 16 & 20 \\
+\hyperref[item.27]{27} & 2019-6 & 7 & 37 & 16 & 21 \\
+\hyperref[item.28]{28} & 2020-5 & 11 & 41 & 16 & 21 \\
+\hyperref[item.29]{29} & 2021-8 & 16 & 50 & 16 & 22 \\
+\hyperref[item.30]{30} & 2022-2 & 17 & 51 & 16 & 23 \\
+\hyperref[item.31]{31} & 2022-8 & 20 & 57 & 17 & 24 \\
+\hyperref[item.32]{32} & 2023-4 & 22 & 60 & 17 & 24 \\
+\hyperref[item.33]{33} & 2018-7 & 4 & 32、33 & 17 & 25 \\
+\hyperref[item.34]{34} & 2019-2 & 5 & 34 & 18 & 26 \\
+\hyperref[item.35]{35} & 2019-7 & 8 & 37 & 18 & 26 \\
+\hyperref[item.36]{36} & 2020-6 & 11 & 41、42 & 19 & 27 \\
+\hyperref[item.37]{37} & 2020-7 & 12 & 43 & 19 & 27 \\
+\hyperref[item.38]{38} & 2021-5 & 15 & 48 & 20 & 28 \\
+\hyperref[item.39]{39} & 2021-7 & 16 & 50 & 20 & 28 \\
+\hyperref[item.40]{40} & 2022-5 & 19 & 54、55 & 21 & 29 \\
+\hyperref[item.41]{41} & 2022-6 & 19 & 55 & 21 & 29 \\
+\hyperref[item.42]{42} & 2023-6 & 24 & 61 & 22 & 30 \\
+\hyperref[item.43]{43} & 2023-8 & 24 & 62 & 22 & 31 \\
+\hyperref[item.44]{44} & 2018-6 & 3 & 32 & 22 & 32 \\
+\hyperref[item.45]{45} & 2019-8 & 8 & 38 & 22 & 32 \\
+\hyperref[item.46]{46} & 2020-8 & 12 & 43 & 23 & 33 \\
+\hyperref[item.47]{47} & 2021-6 & 15 & 49 & 23 & 34 \\
+\hyperref[item.48]{48} & 2023-7 & 24 & 62 & 24 & 35 \\
+\hline\end{tabular*}
+\end{document}

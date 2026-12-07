@@ -1,0 +1,153 @@
+\Q{1}
+\Sub{1}{原解列出}
+\[
+u_{o1}=\left(1+\frac{R_2}{R_1}\right)u_{i1},\qquad
+\frac{u_{o1}-u_{i2}}{R_3}=\frac{u_{i2}-u_o}{R_4},
+\quad
+u_o=\left(1+\frac{R_4}{R_3}\right)u_{i2}
+-\left(1+\frac{R_2}{R_1}\right)\frac{R_4}{R_3}u_{i1}.
+\]
+代入题给数据，原解写作 $u_o=3v_1-3v_2$。
+\Sub{2}{令 $u_{ic}=(u_{i1}+u_{i2})/2$、$u_{id}=u_{i2}-u_{i1}$，得}
+\[
+u_o=\left(1-\frac{R_2R_4}{R_1R_3}\right)u_{ic}+
+\frac12\left(1+\frac{2R_4}{R_3}+\frac{R_2R_4}{R_1R_3}\right)u_{id}.
+\]
+代入有共模增益 $0$，差模增益 $3$。
+\Sub{3}{原解给出的线性比为}
+\[
+\mathrm{CMRR}=\frac{V_{\mathrm{DM}}}{V_{\mathrm{CM}}}
+=\frac{2.5+R_4/[2(R_1+\delta R)]}{1-R_4/(R_1+\delta R)}.
+\]
+\Review
+图中 $u_{i1}=v_1$、$u_{i2}=v_2$，代入 $R_1=R_4=40\,\mathrm{k}\Omega$、$R_2=R_3=20\,\mathrm{k}\Omega$ 应得 $v_o=3v_2-3v_1$（原解正负号写反）。第（3）问原解误将电压符号写成增益比，且未取绝对值（$\delta R<0$ 时为负）。记 $R=40\,\mathrm{k}\Omega$，则
+\[
+K_c=\frac{\delta R}{R+\delta R},\quad
+K_d=\frac52+\frac{R}{2(R+\delta R)},\quad
+\mathrm{CMRR}=\left|\frac{K_d}{K_c}\right|
+=\left|\frac{6R+5\delta R}{2\delta R}\right|
+=\left|\frac{240\,\mathrm{k}\Omega+5\delta R}{2\delta R}\right|.
+\]
+完全匹配（$\delta R=0$）时理想值为无穷大，分贝值按 $20\lg\mathrm{CMRR}$ 换算。
+\Q{2}
+\Sub{1}{时钟为高时，处于误差检测和寄存阶段。}
+\[
+U_{o2}=K_2U_{\mathrm{os2}}+K_{c2}U_c-K'_2U_{o2}.
+\]
+\Sub{2}{时钟为低时，处于校零和放大阶段。}\nopagebreak
+\[
+U_{o1}=K_1(U_{\mathrm{os1}}+U_i)+K_{c1}U_c+K'_1U_{o2}.
+\]
+原解将 $U_{o2}=K_2U_i$ 代入，得到
+$U_{o3}=(K_1+K'_1K_2)U_i+K_1U_{\mathrm{os1}}+K_{c1}U_c$。
+\Sub{3}{$K_1+K'_1K_2$ 为总开环增益。一般取 $K_1\simeq K'_1$、$K_2\gg1$，因而近似为 $K_1K_2$。}
+\Sub{4}{将 $K_1U_{\mathrm{os1}}$ 折算至输入端，得到}
+\[
+U_{\mathrm{os}}=\frac{K_1U_{\mathrm{os1}}}{K_1+K'_1K_2}
+\simeq\frac{U_{\mathrm{os1}}}{1+K_2}\simeq\frac{U_{\mathrm{os1}}}{K_2}.
+\]
+原解将共模误差折算为
+\[
+U'_c=\frac{K_{c1}U_c}{K_1+K'_1K_2}\simeq
+\frac{K_{c1}U_c}{K_1K_2}=\frac{U_c}{K_2\mathrm{CMRR}_1}
+=\frac{U_c}{\mathrm{CMRR}_1},
+\]
+并得出 $\mathrm{CMRR}=K_2\mathrm{CMRR}_1$。
+\Review
+第（1）问原解未移项解出 $U_{o2}$：高电平时 $S_{a1},S_{a2}$ 闭合，$C_2$ 储存电压
+\[
+U_{C2}=U_{o2}=\frac{K_2U_{\mathrm{os2}}+K_{c2}U_c}{1+K'_2}\approx\frac{K_2U_{\mathrm{os2}}+K_{c2}U_c}{K'_2}.
+\]
+低电平时 $S_{b1},S_{b2}$ 闭合、$C_2$ 保持，辅助运放输出为 $U_{o2}=K_2(U_i+U_{\mathrm{os2}})+K_{c2}U_c-K'_2U_{C2}=K_2U_i+U_{C2}$，即辅助级失调与共模误差被大幅抑制而仅保留残余 $U_{C2}$，仅当 $|U_{C2}|\ll |K_2U_i|$ 时才可近似为 $U_{o2}\approx K_2U_i$。主放大器实际只有一个输出端 $v_o$（题中 $U_{o1}$、$U_{o3}$ 实为代入近似前后的同一输出记号）；保留辅助级残余后，展开得
+\[
+\begin{aligned}
+v_o&=G_dU_i+G_cU_c+b,\qquad G_d=K_1+K'_1K_2,\\
+G_c&=K_{c1}+\frac{K'_1K_{c2}}{1+K'_2},\qquad b=K_1U_{\mathrm{os1}}+\frac{K'_1K_2U_{\mathrm{os2}}}{1+K'_2}.
+\end{aligned}
+\]
+总共模抑制比为 $\mathrm{CMRR}=|G_d/G_c|$；当取 $K'_1\simeq K_1$、$K_2\gg1$ 且忽略辅助级残余 $K'_1K_{c2}/(1+K'_2)$ 时，方才退化为 $\mathrm{CMRR}\simeq K_2\mathrm{CMRR}_1$（原解第（4）问共模折算链末项漏写分母 $K_2$）。等效输入失调为 $b/G_d$。增大 $K_2$ 可减小主级失调的折算值；其余增益固定时，辅助级贡献在 $K_2\to\infty$ 时趋于 $U_{\mathrm{os2}}/(1+K'_2)$，其漂移仍须计入。
+\Q{3}
+\Sub{1}{若 $R_1=R_2=R_3=R_4=R_5=R_6/2$，$U_c=1$ 时 $V_1$ 导通、$V_2$ 截止，$u_o=-u_s$。在 $U_c=0$ 的半周期内，$V$ 截止，输出 $u_o=u_s$。}
+\Sub{2}{取 $R_1=R_2$、$R'_3=2R_3$。$U_c$ 高时 $V_1$ 截止、$V_2$ 导通，$u_A=-u_s$，$u_o=(R_4/2R_3)u_s$。$U_c$ 低时 $V_2$ 截止、$V_1$ 导通，$u_A=0$，$u_o=-(R_4/2R_3)u_s$。}
+\Circuit{pswaves}
+\Sub{3}{原解认为开关式相敏检波相较于精密整流型，通常精度较低、噪声较大、频率响应较差，需要更多滤波处理且功耗较高。}
+\Sub{4}{可以鉴别调制信号的相位，并具有选频能力，提高抗干扰能力。}
+\Review
+按课件，$V_1,V_2$ 为 n 沟道 JFET。下文的 $1/0$ 指逻辑高/低，驱动电压分别为零/负。1）第（1）问控制为低时实为 $V_1$ 截止、$V_2$ 导通（原解漏下标误作单管“$V$ 截止”），此时 $v_+=u_s/3$、$u_o=(1+R_6/R_3)v_+=u_s$；$U_c=1$ 时 $v_+=0$、$u_o=-R_6u_s/(R_2+R_3)=-u_s$。2）第（2）问原扫描图第 2 个波形末行误标为 $u_c$（已改为 $u_o$）；所列两式及上方图（d）波形均为\textbf{忽略反馈电容 $C$} 时的纯换向结果。计入 $C$ 后反馈阻抗为 $R_4/(1+sR_4C)$，控制高/低电平分别记为 $m=+1/-1$，电路先对 $u_s$ 换向再线性滤波，微分方程为 $R_4C\,\dot u_o+u_o=\frac{R_4}{2R_3}m u_s$。记右端为 $g$，$P=R_4U_{sm}/(2R_3)$，$U_{sm}$ 为输入峰值。图（d）正交输入的稳态输出均值为零，连续纹波基频为 $2f$。下图取 $\theta=\omega t$。
+\Circuit{psfilter}
+3）图（a）的开关位于反馈环外，导通电阻及漏电会影响检波增益。取两态增益 $-1,+1$ 需 $R_6=R_2+R_3$、$R_5R_6/R_3=R_1+R_4$，原解阻值为一组可行解。图（c）通过 $N_1$ 反馈抑制开关误差，并在 $N_2$ 级低通；单凭运放数量不能比较频响和功耗。4）相敏检波可保留调制信号的正负，并抑制与参考不相关的分量。
+\Q{4}
+\Sub{1}{无负脉冲时，$u_6=U>U_7$，$U_1=0$。RS 触发器保持复位，$Q=0$，电流开关 $S$ 接地，$V_2$ 导通，$u_5=u_{Ct}=0$。}
+\Sub{2}{负脉冲的前、后沿经微分后产生负、正尖峰。负尖峰使 $u_6<U_7$、$U_1=1$；此时 $U_2=0$，触发器置位，$Q=1$，开关 $S$ 与 1 脚接通，$I_S$ 为 $C_L$ 与 $R_L$ 供电。$V_2$ 截止，$C_t$ 由 $U$ 经 $R_t$ 充电。$u_5=u_{Ct}$ 到达阈值时，触发器复位，$S$ 接地，停止对 $C_L$ 充电，晶体管导通使电容迅速放电，等待下一次负脉冲。}
+\Sub{3}{$u_{Ct}$ 从零充至 $2U/3$ 的时间为 $t_1\simeq R_tC_t\ln3\simeq1.1R_tC_t$，故 $Q_S=I_St_1=1.9t_1/R_S$。}
+\Sub{4}{一个周期 $T_i$ 内，$R_L$ 消耗的电量 $Q_R=i_LT_i=(u_o/R_L)T_i$。由 $Q_S=Q_R$，得}
+\[
+u_o=1.9\frac{t_1}{T_i}\frac{R_L}{R_S}\simeq
+2.09\frac{R_L}{R_S}R_tC_t f_i.
+\]
+\Review
+原扫描第 27 页有以下标号混写，上方正文按图整理：1）误将定时比较器输出 $U_2$ 与输入节点 $u_6$ 混写为“$U_2$ 已回升至 $u_6>U_7$”（实际应为 $u_5=u_{Ct}\ge\tfrac23U$ 时\textbf{定时比较器 $U_2=1$}，同时负尖峰已过使 $u_6>U_7$、输入比较器 $U_1=0$）；2）放电晶体管漏写下标 $V\to V_2$；3）两处“$C_1$”含义不同：恒流源供电的外接滤波电容是 $C_L$，经 $V_2$ 快速放电的是 $C_t$。按《信号转换 IV》第 9 页，$+U$ 接 $R_d,R_t,R_1$ 上端和 8 脚；1 脚输出接 $R_L,C_L$ 并联支路，定时比较器反相端接 $2U/3$。此外，式 $I_S=1.9\,\mathrm V/R_S$ 源于 LM331 内部基准，第（4）问末式常数带有电压单位，严谨应写作 $\overline{u_o}\simeq(2.09\,\mathrm V)\frac{R_L}{R_S}R_tC_tf_i$；$Q_S=I_St_1$ 是恒流源向输出节点提供的总电荷，在 $T_i>t_1$ 的周期稳态下方才等于 $R_L$ 消耗的电荷。
+\Q{5}
+\Sub{1}{$A$ 低时 $\mathrm{DG}_1$ 输出高电平，经 $R$ 对 $C$ 充电。$A$ 由低到高时，原解写作 $\mathrm{DG}_2$ 两输入均高，输出 $A'$ 高。电容迅速放电后 $A'$ 下降。原解称 $\mathrm{DG}_{10}$ 保持高，$A$ 上升沿、下降沿时 $\mathrm{DG}_5$ 输出低。两路正交信号共有四个边沿，经单稳态触发，每周期得到四个脉冲。}
+\Needspace{12\baselineskip}
+\Sub{2}{正、负向运动的波形如下。}
+\Circuit{logicwaves}
+\Sub{3}{原解在“（4）”说明，若 $A$ 的上升沿出现在 $B$ 的负半周期，则 $A$ 超前 $B$，为正向运动；出现在 $B$ 的正半周期则为负向。}
+\Review
+扫描第 27 页将本题误编号为“4”、第（3）问误作“（4）”，并把产生 $A'$ 的与门 $\mathrm{DG}_3$ 误作反相器 $\mathrm{DG}_2$。正向时，$A$ 上升遇 $B=0$，$A'\overline B$ 使 $\mathrm{DG}_5$ 输出低脉冲。原解漏答下降沿：此前 $\mathrm{DG}_2$ 输出高、$C_2$ 已充电；$A$ 下降时 $\mathrm{DG}_1$ 输出高，$C_2$ 暂保高，$\mathrm{DG}_4$ 产生 $(\overline A)'$，直至 $C_2$ 电压跌穿门限。此时 $B=1$，$(\overline A)'B$ 选通，$\mathrm{DG}_5$ 发低脉冲，$\mathrm{DG}_{10}$ 保持高。正向四项依次为 $A'\overline B,\ B'A,\ (\overline A)'B,\ (\overline B)'\overline A$；反向四项依次为 $A'B,\ (\overline B)'A,\ (\overline A)'\overline B,\ B'\overline A$，由 $\mathrm{DG}_{10}$ 发低脉冲。原扫描第（3）问的“$A$，”指上升沿脉冲 $A'$。
+\Q{6}
+\Sub{1}{原解电路及传递函数如下。}
+\begin{center}\resizebox{.55\linewidth}{!}{\csname diagram-high\endcsname}\end{center}
+\[
+H(s)=\frac{s^2}{s^2+
+\frac1{R_2}\left(\frac1{C_1}+\frac1{C_2}\right)s+\frac{1-K_f}{R_1C_1}s+\frac1{R_1R_2C_1C_2}}.
+\]
+\Sub{2}{原解写作 $\omega_0=1/\sqrt{R_1R_2C_1C_1}$。取 $C_1=C_2=C_f$，则 $f_0=1/(2\pi C_fR_f)$，$R_1=R_f/(2Q)$，$R_2=2QR_f$。}
+\Review
+对照扫描第 28 页原文，原解实际印有 $\frac{1-K_f}{R_1C_1}s$ 一次项，但存在两项问题：1）图中运放已接成电压跟随器（$K_f=1$），若保留一般增益 $K_f$，分子应为 $K_f s^2$；代入本题单位增益 $K_f=1$ 后，$\frac{1-K_f}{R_1C_1}s$ 项消去，正确传递函数为
+\[
+H(s)=\frac{s^2}{s^2+\frac1{R_2}\left(\frac1{C_1}+\frac1{C_2}\right)s+\frac1{R_1R_2C_1C_2}};
+\]
+2）第（2）问根号内的 $C_1C_1$ 应为 $C_1C_2$，即 $\omega_0=1/\sqrt{R_1R_2C_1C_2}$。取 $C_1=C_2=C_f$ 时，令 $R_f=\sqrt{R_1R_2}$，则 $Q=\tfrac12\sqrt{R_2/R_1}$，原解的 $R_1=R_f/(2Q)$、$R_2=2QR_f$ 成立。
+\Q{7}
+\Circuit{subsum}
+原解取 $X=10$、$Y=2.5$，写作 $Z=X-Y-1=3.5$。取
+$R_Y=R_F/3.5$、$R_1=R_F/10$、$R_2=R_F/2$、$R_3=R_F/0.5$。
+\Review
+由理想运放虚短 $v_-=v_+=u_{i3}$ 及反相端节点电流方程得
+\[
+u_o=\left(1+\frac{R_F}{R_2}+\frac{R_F}{R_3}+\frac{R_F}{R_Y}\right)u_{i3}
+-\frac{R_F}{R_2}u_{i1}-\frac{R_F}{R_3}u_{i2}.
+\]
+对照 $u_o=10u_{i3}-0.5u_{i2}-2u_{i1}$，得 $R_F/R_2=2$、$R_F/R_3=0.5$，故
+\[
+Z=\frac{R_F}{R_Y}=10-2-0.5-1=6.5\ \Longrightarrow\ R_Y=\frac{R_F}{6.5}=\frac{2}{13}R_F.
+\]
+原解低级算术算错为 $Z=3.5$（使 $u_{i3}$ 系数仅为 $7$）。此外，原手绘图把 $u_{i2}$ 支路电阻也误标成了 $R_2$（应为 $R_3$）。同相端串联电阻 $R_1$ 不影响理想闭环增益，取 $R_1=R_F/10$ 用于平衡两输入端直流等效电阻以抑制偏置电流误差。
+\clearpage
+\Q{8}
+\Circuit{window}
+原解给定上下阈值 $15.75\,\mathrm V$ 和 $14.25\,\mathrm V$，令
+\[
+\frac{R_1}{R_1+R_2+R_3}15.75=2.5,\qquad
+\frac{R_1+R_2}{R_1+R_2+R_3}14.25=2.5.
+\]
+取 $R_1=10\,\mathrm{k}\Omega$，得 $R_2=1.05\,\mathrm{k}\Omega$、$R_3=51.95\,\mathrm{k}\Omega$（建议 $52.3\,\mathrm{k}\Omega$）。原解取 $R_4=R_6=(15-1.8)/(2\,\mathrm{mA})=6.6\,\mathrm{k}\Omega$（建议 $6.65\,\mathrm{k}\Omega$），$R_5=(15-2.5)/(1\,\mathrm{mA})=12.5\,\mathrm{k}\Omega$（建议 $12.4\,\mathrm{k}\Omega$）。
+\Review
+精确解为 $R_1+R_2+R_3=63\,\mathrm{k}\Omega$、$R_2=\tfrac{20}{19}\,\mathrm{k}\Omega\approx1.0526\,\mathrm{k}\Omega$、$R_3=\tfrac{987}{19}\,\mathrm{k}\Omega\approx51.947\,\mathrm{k}\Omega$；若用推荐标称值 $R_2=1.05\,\mathrm{k}\Omega$、$R_3=52.3\,\mathrm{k}\Omega$，实际阈值将上偏至 $14.33\,\mathrm V$ 与 $15.84\,\mathrm V$。原手绘图中，上方比较器同相端接高抽头 $V_H$、反相端接 $V_T=2.5\,\mathrm V$（欠压检测），下方比较器同相端接 $V_T$、反相端接低抽头 $V_L$（过压检测），两路开集电极线与后驱动红灯。
+
+\clearpage
+\noindent\textbf{第 8 题（续）\quad 修正电路与工作点}\par
+\Circuit{windowfix}
+$V$ 为受监测电源。图中同名 $V_T$ 均接 LM385 阴极；三个比较器共用一片 LM339。窗口分压自地起为 $R_1=10$、$R_2=1.05$、$R_3=51.95$（单位均为 $\mathrm{k}\Omega$），对应窗口约 $14.253$ 至 $15.750\,\mathrm V$。原图中，窗口内 $W$ 的高电平取决于红灯的微电流特性与输入偏流。经典 LM339 的另一输入处在有效共模范围时仍可正常判别，不能单凭 $W$ 接近正轨判定原图失效。
+\par\smallskip\textbf{窗口内。} 两个检测输出均释放。取图中 $R_4=5.96\,\mathrm{k}\Omega$，按红灯截止、忽略输入偏流计算，电流依次流过 $R_4$、红灯旁路及对地分压链。在 $V=15\,\mathrm V$ 时，
+\[
+ I=\frac{15\,\mathrm V}{(5.96+10+100+100)\,\mathrm{k}\Omega}
+ =69.46\,\mu\mathrm A,\quad U_{\rm red}=0.695\,\mathrm V,\quad U_{3-}=6.946\,\mathrm V .
+\]
+在 $14.25$ 至 $15.75\,\mathrm V$ 范围内，按窗口态计算，$U_{3-}$ 为 $6.598$ 至 $7.293\,\mathrm V$，高于 $V_T$ 且低于 $V-1.5\,\mathrm V$。第三级输出导通。取 $V_{OL}=0.2\,\mathrm V$、灯压降 $U_F=1.8\,\mathrm V$，在 $15\,\mathrm V$ 下绿灯电流为 $(15-0.2-1.8)/6.65\,\mathrm{k}\Omega=1.955\,\mathrm{mA}$。红灯标称工作点本身不足以保证其微电流亮度。
+\par\smallskip\textbf{越界。} 任一检测输出导通时 $W\simeq0.2\,\mathrm V$，$U_{3-}\simeq0.1\,\mathrm V<V_T$，绿灯熄灭。红灯电流为
+\[
+ I_{\rm red}=\frac{V-V_{OL}-U_F}{R_4}-\frac{U_F}{10\,\mathrm{k}\Omega}.
+\]
+按 $15\,\mathrm V$ 折算亮态，原取值 $6.65\,\mathrm{k}\Omega$ 得 $1.775\,\mathrm{mA}$；修正图取 $5.96\,\mathrm{k}\Omega$ 得 $2.001\,\mathrm{mA}$。在接近上、下阈值的越界侧，红灯电流分别约为 $2.127$ 和 $1.875\,\mathrm{mA}$；这些数值采用定压降近似。

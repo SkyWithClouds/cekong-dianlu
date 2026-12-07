@@ -1,0 +1,55 @@
+\expandafter\def\csname diagram-psa\endcsname{%
+\begin{circuitikz}
+\Amp{a}{6.1}{1.52}{N}{}
+\node[nmos] (v1) at (1.18,.47) {};
+\node[nmos,xscale=-1,transform shape] (v2) at (2.40,.47) {};
+\draw (.85,3.88) node[left] {$u_s$} to[short,o-*] (1.45,3.88)
+ -- (2.15,3.88) to[R,l=$R_2$] (2.15,2.60) to[short,-*] (2.15,0 |- a.-)
+ coordinate(x) to[R,l=$R_3$] (4.15,0 |- a.-) -- (a.-);
+\draw (1.45,3.88) to[R,l_=$R_1$] (1.45,2.60) -- (1.45,0 |- a.+)
+ coordinate(y) to[R,l=$R_4$,*-] (4.15,0 |- a.+) -- (a.+);
+\draw (y) |- (v1.D) (v1.S) -- ++(0,-.35) node[ground]{}
+ (v1.G) to[short,-o] ++(-.48,0) node[left] {$U_c$};
+\draw (x) |- (v2.D) (v2.S) -- ++(0,-.35) node[ground]{}
+ (v2.G) -- ++(1.15,0) to[short,-o] ++(0,-.42) node[below] {$\overline U_c$};
+\node[left] at (v1.D) {$V_1$};
+\node[above right,inner sep=1.5pt] at (v2.S) {$V_2$};
+\draw (4.85,0 |- a.+) to[R,l=$R_5$,*-] (4.85,-.05) node[ground]{};
+\draw (4.40,0 |- a.-) to[short,*-] (4.40,3.47) to[R,l=$R_6$] (7.35,3.47) -- (7.35,1.52);
+\draw (a.out) -- (7.35,1.52) to[short,*-o] (7.78,1.52) node[right] {$u_o$};
+\end{circuitikz}}
+\expandafter\def\csname diagram-psc\endcsname{%
+\begin{circuitikz}[x=.92cm,y=.92cm]
+\Amp{a}{3.3}{1.65}{N_1}{}
+\Amp{b}{8.6}{1.65}{N_2}{}
+\coordinate (in) at (0,0 |- a.-);
+\draw (in) to[short,o-*] (.65,0 |- a.-) coordinate(s)
+ to[R,l=$R_1$] (2.05,0 |- a.-) coordinate(j1) -- (a.-);
+\draw (s) -- (.65,4.75) -- (6.15,4.75) -- (6.15,2.50)
+ to[R,l=$R'_3$] (7.45,2.50) -- (7.45,0 |- b.-) -- (b.-);
+\draw (j1) to[short,*-] (2.05,4.10) to[R,l=$R_2$] (5.90,4.10) -- (5.90,1.65);
+\node[nmos,rotate=90] (v1) at (3.65,3.12) {};
+\node[nmos,rotate=90] (v2) at (5.20,1.65) {};
+\draw (j1) -- (2.05,3.12) to[R,l=$R'_2$] (3.15,3.12) -- (v1.D)
+ (v1.S) -- (4.45,3.12) -- (4.45,1.65);
+\draw (v1.G) -- (3.65,2.55) -- (4.65,2.55) to[short,-o] (4.65,.52) node[below] {$\overline U_c$};
+\draw (a.out) -- (4.45,1.65) to[short,*-] (v2.D)
+ (v2.S) -- (5.90,1.65) to[short,*-] (6.15,1.65)
+ to[R,l_=$R_3$,-*] (7.45,1.65) -- (7.45,0 |- b.-);
+\draw (v2.G) to[short,-o] (5.20,.52) node[below] {$U_c$};
+\node[above] at (3.65,3.38) {$V_1$};
+\node[above,inner sep=2pt] at (5.20,1.88) {$V_2$};
+\node[below,inner sep=3pt] at (5.90,1.65) {$u_A$};
+\draw (0,.88) to[short,o-] (7.6,.88) to[short,*-o] (10.15,.88);
+\node[left] at (0,1.52) {$u_s$};
+\draw (a.+) -- (2.15,0 |- a.+) -- (2.15,.88) node[below=-1pt,ground]{};
+\fill (2.15,.88) circle[radius=1.1pt];
+\draw (b.+) -- (7.6,0 |- b.+) -- (7.6,.88) node[ground]{};
+\draw (7.45,0 |- b.-) to[short,*-] (7.45,3.15)
+ to[C,l=$C$] (9.75,3.15) -- (9.75,1.65);
+\draw (7.45,3.15) to[short,*-] (7.45,4.20)
+ to[R,l=$R_4$] (9.75,4.20) -- (9.75,3.15);
+\fill (9.75,3.15) circle[radius=1.1pt];
+\draw (b.out) -- (9.75,1.65) to[short,*-o] (10.15,1.65);
+\node[right] at (10.15,1.26) {$u_o$};
+\end{circuitikz}}

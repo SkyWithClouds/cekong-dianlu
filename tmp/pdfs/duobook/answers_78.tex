@@ -1,0 +1,54 @@
+\needspace{90mm}
+\subsection*{第7章小测解析}
+\paragraph{7-T1：位权与试码过程}
+R-2R 题 $D=101011_2=43$。本图反馈比 $R_f/R=2$，故
+\[
+u_o=-2\times4\times\frac{43}{64}=-5.375\,\mathrm V,
+\quad q=\frac{8}{64}=0.125\,\mathrm V,
+\quad u_{o,\text{满码}}=-8\frac{63}{64}=-7.875\,\mathrm V.
+\]
+SAR 从最高位开始，试码过程为
+\begin{center}\begin{tabular}{@{}cccl@{}}\toprule
+试码 & 整数值 & $U_D/\mathrm V$ & 本位决定 \\\midrule
+100000 &32&1.60&保留 \\
+110000 &48&2.40&清除 \\
+101000 &40&2.00&清除 \\
+100100 &36&1.80&保留 \\
+100110 &38&1.90&清除 \\
+100101 &37&1.85&保留 \\\bottomrule
+\end{tabular}\end{center}
+最终 $100101_2=37$，重构 $1.85\,\mathrm V$，余差 $0.02\,\mathrm V<q$。不要把第二次的 48 清除后误保留低位，也不要直接四舍五入 $1.87/0.05$ 而跳过题目要求的试码过程。
+
+\paragraph{7-T2：先定时，再用输入与参考之比}
+\[
+T_1=\frac{10000}{100000}=0.1\,\mathrm s,
+\quad N=N_0\frac{U_i}{U_R}=10000\frac{3.2}{5}=6400,
+\quad T_2=\frac{6400}{100000}=0.064\,\mathrm s.
+\]
+两段合计 $T_1+T_2=0.164\,\mathrm s$。固定积分窗口 $0.1\,\mathrm s$ 是50 Hz的5周期，也是60 Hz的6周期；对频率准确、稳定正弦干扰，其窗口积分为零。实际频率偏差、非正弦分量及窗口误差仍会留下残余，不等于完全无噪声。
+
+\paragraph{7-T3：两个斜率验证同一纹波}
+输入电流 $i=2/(20\,\mathrm{k\Omega})=0.1\,\mathrm{mA}$，每包电荷 $I_st_0=0.5\,\mathrm{mA}\times40\,\mathrm{\mu s}=20\,\mathrm{nC}$。
+\[
+f=\frac{0.1\,\mathrm{mA}}{20\,\mathrm{nC}}=5\,\mathrm{kHz},
+\quad T=200\,\mathrm{\mu s},\quad d=ft_0=0.2.
+\]
+导通时 $du_C/dt=(0.5-0.1)\,\mathrm{mA}/20\,\mathrm{nF}=0.02\,\mathrm{V/\mu s}$，持续40微秒，上升0.8 V；断开时斜率 $-0.005\,\mathrm{V/\mu s}$，持续160微秒，下降0.8 V。纹波为 $0.8\,\mathrm V$，两段回到原值。改作 F/V 时
+\[
+U_o=R_LI_st_0f=100\,\mathrm{k\Omega}\times20\,\mathrm{nC}\times2\,\mathrm{kHz}=4\,\mathrm V.
+\]
+检查 $ft_0=0.08<1$，固定宽度脉冲有恢复间隔。
+
+\subsection*{第8章小测解析}
+\paragraph{8-T1：先判断序列方向，再求净计数}
+$00\to01$ 为 $B\uparrow$ 且 $A=0$；$01\to11$ 为 $A\uparrow$ 且 $B=1$；$11\to10$ 为 $B\downarrow$ 且 $A=1$；$10\to00$ 为 $A\downarrow$ 且 $B=0$。四个条件均符合反向门控，故该完整周期是反向四计数。另一问净计数 $23-7=16$，每计数 $20/4=5\,\mathrm{\mu m}$，净位移 $+80\,\mathrm{\mu m}$。
+\paragraph{8-T2：前级周期数与后级边沿数相乘}
+总细分 $M=5\times4=20$，计数步距 $W/M=1\,\mathrm{\mu m}$，负37计数对应 $-37\,\mathrm{\mu m}$。滞回太大使翻转偏离标称零点，产生相位及分度误差；它不是越大越好。
+\paragraph{8-T3：先归一全相位，再合成位移}
+两路符号为负、正，位于第四象限；绝对值相等，正好在第7、第8卦限的共同边界 $315^\circ$。这是同一位置，不应因边界命名不同产生两个相位。
+\[
+\theta=315^\circ,
+\quad k_{\rm full}=400\frac{315}{360}=350,
+\quad x_q=20\left(6+\frac{350}{400}\right)=137.5\,\mathrm{\mu m}.
+\]
+本例正好落在码边界，向下和最近取整都为350。$-45^\circ$ 与 $315^\circ$ 是同相位，但此处 $N$ 已表示当前周期起点，周期内角必须落在 $[0,360^\circ)$。直接用负角而不同时调整整周期数，会少算一个栅距。

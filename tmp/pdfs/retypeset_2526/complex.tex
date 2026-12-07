@@ -1,0 +1,137 @@
+\expandafter\def\csname diagram-fv26\endcsname{%
+\resizebox{\linewidth}{!}{\begin{circuitikz}[x=.84cm,y=.84cm]
+\Amp{a}{2.55}{3}{N_1}{}
+\Amp{b}{6.70}{3}{N_2}{}
+\Amp{c}{14.15}{3}{N_3}{}
+\coordinate (n) at (5.28,0 |- b.-);
+\coordinate (p) at (5.28,0 |- b.+);
+\draw (0,0 |- a.-) node[left] {$u_i$} to[short,o-*] (.62,0 |- a.-) coordinate(i) -- (a.-);
+\draw (.62,1.1) node[below] {$-E$} to[D,l=$\mathrm{VD}_2$,o-] (i)
+to[D,l=$\mathrm{VD}_1$,-o] (.62,5.32) node[above] {$+E$};
+\draw (a.+) -- ++(-.22,0) |- (1.50,1.05) coordinate(h)
+to[R,l_={$R_4=100R_3$},*-] (3.72,1.05) -- (3.72,3.40)
+ (h) to[R,l_=$R_3$] (1.50,.0) node[ground]{};
+\draw (a.out) -- (3.72,3) -- (3.72,0 |- a.-) to[C,l=$C_1$] (4.67,0 |- a.-)
+ coordinate(f) to[D,l=$\mathrm{VD}_3$] (n) -- (b.-);
+\draw (f) to[R,l_=$R_5$,*-] (4.67,1.78) node[ground]{};
+\node[above] at (3.60,3.07) {$u_1$};
+\draw (3.98,5.3) node[left] {$-E$} to[R,l=$R_1$,o-*] (5.28,5.3)
+ to[R,l=$R_2$] (7.0,5.3) -- (10.43,5.3) -- (10.43,4.15) to[short,-*] (11.24,4.15);
+\draw (5.28,5.3) to[short,-*] (n) node[above right] {$u_N$};
+\draw (p) -- (b.+) (p) -- (5.28,.86) coordinate (t)
+ (3.82,.86) node[left] {$+E$} to[R,l_=$R$,o-*] (t)
+ to[C,l_=$C$] (5.28,-.23) node[ground]{};
+\node[below left] at (p) {$u_P$};
+\node[npn] (v1) at (10.62,3) {};
+\node[npn,xscale=-1] (v2) at (7.72,.6) {};
+\node[above] at (10.34,3.12) {$V_1$};
+\node[above] at (7.60,.88) {$V_2$};
+\draw (t) to[R,l=$R_6$] (6.83,.86) -| (v2.C)
+ (v2.E) -- ++(0,-.5) node[ground]{};
+\draw (b.out) to[D,l=$\mathrm{VD}_4$] (8.30,3) coordinate (d)
+ to[R,l=$R_9$] (v1.B);
+\draw (d) to[R,l=$R_7$,*-] (8.30,.6) coordinate(k) -- (v2.B)
+ (k) to[R,l=$R_8$,*-] (8.30,-.62) node[ground]{};
+\draw (v1.B) ++(-.22,0) to[R,l=$R_{10}$,*-] ++(0,-1.48) node[ground]{};
+\draw (v1.C) |- (11.24,4.15) (v1.E) |- (11.24,2.0) node[ground]{};
+\draw (11.24,5.75) node[above] {$+E$} to[R,l_=$R_{11}$,o-*] (11.24,4.15)
+ node[above left] {$u_2$};
+\draw (11.24,2.0) -- (11.85,2.0) coordinate(z)
+ to[zD,l_=$\mathrm{VS}$,*-] (11.85,4.15)
+ (11.24,4.15) to[R,l=$R_{12}$,-*] (12.8,4.15)
+ to[C] (12.8,2.0) -- (z)
+ (12.8,4.15) -- (12.95,4.15) |- (c.+);
+\node[left,inner sep=1pt] at (12.8,2.71) {$C_2$};
+\draw (c.-) -- ++(-.30,0) |- (13.11,5.30) -- (15.39,5.30) |- (c.out)
+ -- (15.39,3) to[short,*-o] (15.8,3) node[right] {$u_o$};
+\end{circuitikz}}}
+\expandafter\def\csname diagram-q7original\endcsname{\Pic{q7original}{.68}}
+\expandafter\def\csname diagram-window\endcsname{\Pic{window}{.72}}
+\expandafter\def\csname diagram-q7correct\endcsname{%
+\begin{circuitikz}
+\Amp{a}{6.70}{2.2}{741}{}
+\coordinate (n) at (3.55,0 |- a.-);
+\coordinate (p) at (3.55,0 |- a.+);
+\draw (0,0 |- a.-) node[left] {$u_i$} to[short,o-] (.65,0 |- a.-)
+ coordinate(i) to[R,l=$R_i$,-*] (n) -- (a.-);
+\draw (n) -- (3.55,4.0) to[R,l=$R_f$] (8,4.0) -- (8,2.2);
+\draw (n) -- (4.82,0 |- a.-) to[R,l=$R_g$,*-] (4.82,3.24) node[ground,rotate=180]{};
+\draw (i) to[short,*-] (.65,0 |- p) to[R,l_=$R_a$,-*] (p) -- (a.+);
+\node[njfet] (j) at (3.55,.60) {};
+\draw (p) -| (j.D) (j.S) -- ++(0,-.35) node[ground]{}
+ (j.G) to[short,-o] ++(-.56,0) node[left] {$v_G$};
+\draw (a.out) -- (8,2.2) to[short,*-o] (8.45,2.2) node[right] {$u_o$};
+\end{circuitikz}}
+\expandafter\def\csname diagram-phase26\endcsname{%
+\begin{circuitikz}
+\draw (0,3.15)  to[short,o-] (.72,3.15) to[L] (.72,1.75) to[short,-o] (0,1.75);
+\node[left] at (0,2.45) {$u_s$};
+\node[above] at (.74,3.18) {$T_1$};
+\draw (1.12,1.73)--(1.12,3.17);
+\draw (1.55,3.87) to[L] (1.55,2.45) to[L] (1.55,1.03);
+\draw (1.55,3.87) -- (1.55,4.47) coordinate(a) node[above] {$a$}
+ to[D,l=$\mathrm{VD}_1$] (4.72,4.47) coordinate(c) node[above] {$c$}
+ to[short,*-o] (7.08,4.47);
+\draw (1.55,1.03) -- (1.55,.64) coordinate(b) node[below] {$b$}
+ to[D,l=$\mathrm{VD}_2$] (4.72,.64) coordinate(e) node[below] {$e$}
+ to[short,*-o] (7.08,.64);
+\draw (c) to[C,l_=$C_1$] (4.72,2.45) coordinate(d) to[C,l_=$C_2$,*-] (e);
+\node[above left] at (d) {$d$};
+\draw (6.12,4.47) to[R,l=$R_1$,*-] (6.12,3.13)
+ to[pR,l=$R_P$,name=pot] (6.12,1.77) to[R,l=$R_2$,-*] (6.12,.64);
+\draw (d) -- (pot.wiper);
+\node[right] at (7.08,2.45) {$u_o$};
+\draw (1.55,2.45) to[short,*-] (2.39,2.45) -- (2.39,-.48)
+ to[L] (3.92,-.48) |- (d);
+\draw (2.39,-1.67) to[short,o-] (2.39,-.93) to[L] (3.92,-.93)
+ to[short,-o] (3.92,-1.67);
+\draw (2.52,-.71)--(3.78,-.71);
+\node[left] at (2.4,-.79) {$T_2$};
+\node[above] at (3.16,-.48) {$+\,u'_c\,-$};
+\node[below] at (3.16,-1.62) {$u_c$};
+\node[right] at (1.68,3.27) {$+\,u_{s1}$};
+\node[right] at (1.68,1.80) {$+\,u_{s2}$};
+\node[right] at (1.55,2.66) {$-$};
+\node[right] at (1.55,.94) {$-$};
+\end{circuitikz}}
+\expandafter\def\csname diagram-two\endcsname{%
+\begin{circuitikz}
+\draw (1,4.8) to[R,l_=$18\,\mathrm{k}\Omega$,*-*] (1,3.6)
+ to[R,l_=$18\,\mathrm{k}\Omega$,-*] (1,2.4)
+ to[R,l_=$18\,\mathrm{k}\Omega$,-*] (1,1.2)
+ to[R,l_=$18\,\mathrm{k}\Omega$,-*] (1,0);
+\draw (0,4.8) node[left] {$E\sin\omega t$} to[short,o-] (1,4.8)
+ (0,2.4) node[left] {$E\cos\omega t$} to[short,o-] (1,2.4)
+ (0,0) node[left] {$-E\sin\omega t$} to[short,o-] (1,0);
+\foreach \j/\yy/\ph in {1/4.8/0,2/3.6/45,3/2.4/90,4/1.2/135}{
+ \node[draw,minimum width=.82cm,minimum height=.78cm] (n\j) at (6.1,\yy) {};
+ \coordinate (minus\j) at ($(n\j.west)+(0,.19)$);
+ \coordinate (plus\j) at ($(n\j.west)+(0,-.19)$);
+ \node[inner sep=.9pt,anchor=west,font=\scriptsize] at (minus\j) {$-$};
+ \node[inner sep=.9pt,anchor=west,font=\scriptsize] at (plus\j) {$+$};
+ \node[font=\scriptsize] at ($(n\j.center)+(.15,0)$) {$N$};
+ \coordinate (x\j) at (1,0 |- minus\j);
+ \draw (1,\yy) -- (x\j);
+ \ifnum\j=1
+   \draw (x\j) to[R,l=$12\,\mathrm{k}\Omega$] (3.64,0 |- minus\j) -- (minus\j);
+ \else\ifnum\j=3
+   \draw (x\j) to[R,l=$12\,\mathrm{k}\Omega$] (3.64,0 |- minus\j) -- (minus\j);
+ \else\draw (x\j) -- (minus\j);\fi\fi
+ \node[above left] at ($(minus\j)+(-.04,.07)$) {$\ph^\circ$};
+ \draw (3.68,0 |- plus\j) to[R,*-*] (5.04,0 |- plus\j) -- (plus\j)
+  (5.04,0 |- plus\j) -- (5.04,{\yy-.52}) to[R] (7.31,{\yy-.52})
+  -- (7.31,\yy) (n\j.east) -- (7.31,\yy);
+ \fill (7.31,\yy) circle[radius=1.1pt];
+ \node[above right] at (7.31,\yy) {$\j$};}
+\draw (3.68,0 |- plus1) -- (3.68,-.24) node[below] {$U_R$};
+\node[draw,minimum height=.84cm,minimum width=.7cm] (g) at (9.55,4.54) {$=1$};
+\node[draw,minimum height=.84cm,minimum width=.7cm] (h) at (9.55,2.95) {$=1$};
+\draw (7.31,4.8)--(g.west |- 0,4.8)
+ (7.31,2.4)--(8.63,2.4)--(8.63,4.33)--(g.west |- 0,4.33)
+ (7.31,3.6)--(8.03,3.6)--(8.03,3.18)--(h.west |- 0,3.18)
+ (7.31,1.2)--(8.94,1.2)--(8.94,2.72)--(h.west |- 0,2.72)
+ (g.east) to[short,-o] ++(.49,0) node[right] {$u_{o1}$}
+ (h.east) to[short,-o] ++(.49,0) node[right] {$u_{o2}$};
+\end{circuitikz}}
+
+

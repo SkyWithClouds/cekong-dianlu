@@ -1,0 +1,61 @@
+\clearpage
+\subsection*{第5章小测答案与检查方法}
+\paragraph{5-T1} 先把分子、分母同时除以2：
+\[
+H(s)=\frac{4\times10^6}{s^2+1000s+10^6}.
+\]
+分子为常数，所以是二阶低通。$K_p=H(0)=4$，$\omega_0=\sqrt{10^6}=1000\,\mathrm{rad/s}$，$f_0=159.155\,\mathrm{Hz}$，$Q=1000/1000=1$，不是巴特沃斯。在$f_0$处，$|H|=|K_p|Q=4$，并未降到$4/\sqrt2$。
+令$r=f/f_0$，$-3\,\mathrm{dB}$条件为$(1-r^2)^2+r^2=2$。正解$r=1.27201965$，故$f_c=202.449\,\mathrm{Hz}$。检查点：分子也必须除以2；截止频率不能直接写成$f_0$。
+
+\paragraph{5-T2} 对等值VCVS低通，$Q=1/(3-K)$。二阶巴特沃斯取$Q=1/\sqrt2$，故
+\[
+K=3-\sqrt2=1.585786,
+\quad R_0=(K-1)R=(2-\sqrt2)\times10\,\mathrm{k\Omega}=5.857864\,\mathrm{k\Omega}.
+\]
+频率约束给出
+\[
+R_f=\frac1{2\pi f_0C_f}=\frac1{2\pi\times1000\times10^{-8}}
+=15.915494\,\mathrm{k\Omega}.
+\]
+若$R_0=0$，$K=1$，此时$Q=0.5$，而$f_0=1/(2\pi R_fC_f)$不变，仍为1kHz。但$-3\,\mathrm{dB}$截止频率降为约$0.6436f_0=643.6\,\mathrm{Hz}$。这说明改增益也改形状，不能说“除了放大倍数都不变”。
+
+\paragraph{5-T3} $R_f=50\,\mathrm{k\Omega}$、$f_0=1\,\mathrm{kHz}$、$Q=1$。先算几何平均电容，再按比例分配：
+\[
+C_f=\frac1{2\pi f_0R_f}=3.1830989\,\mathrm{nF},\quad
+C_1=3QC_f=9.5492966\,\mathrm{nF},\quad
+C_2=\frac{C_f}{3Q}=1.0610330\,\mathrm{nF}.
+\]
+回代：$\sqrt{C_1C_2}=3.1830989\,\mathrm{nF}$，故$f_0=1\,\mathrm{kHz}$；$C_1/C_2=9$，故$Q=1$；$K_p=-R_3/R_1=-1$。在$f_0$处幅值为$|K_p|Q=1$，不是相对通带的$1/\sqrt2$，所以此时还没有达到$-3\,\mathrm{dB}$。
+
+\clearpage
+\subsection*{第6章小测答案与检查方法}
+\paragraph{6-T1} 比例系数$-R_2/R_1=-2$，积分时间常数$R_1C=10\,\mathrm{ms}$，积分斜率幅值$1/0.01=100\,\mathrm{V/s}$。$t$以秒计：
+\[
+u_o(t)=\begin{cases}
+-2-100t,&0\le t<0.010,\\
+1+100(t-0.010),&0.010\le t<0.020,
+\end{cases}
+\qquad u_o(t+0.020)=u_o(t).
+\]
+所以$u_o(0^+)=-2\,\mathrm V$；$10\,\mathrm{ms}^-$为$-3\,\mathrm V$，$10\,\mathrm{ms}^+$跳到$+1\,\mathrm V$；$20\,\mathrm{ms}^-$为$+2\,\mathrm V$，$20\,\mathrm{ms}^+$跳回$-2\,\mathrm V$。
+每次输入翻转幅度2V，输出比例跳变幅度为4V；积分项在一个周期末回零。若误把PI画成连续三角波，就是丢了比例项。
+
+\paragraph{6-T2} 两个时间常数相等：$R_1C=RC_1=10^{-4}\,\mathrm s$，且$RC=10^{-3}\,\mathrm s$，故
+\[
+H(s)=-\frac{10^{-3}s}{(1+10^{-4}s)^2},\qquad
+f_1=f_2=\frac1{2\pi\times10^{-4}}=1591.55\,\mathrm{Hz}.
+\]
+输入频率100Hz时，$\omega\tau=0.0628319\ll1$，所以近似微分较好。精确幅值为
+\[
+U_{om}=\frac{0.5(2\pi\times100)10^{-3}}{1+(2\pi\times100\times10^{-4})^2}
+=0.312924\,\mathrm V.
+\]
+理想微分幅值$0.314159\,\mathrm V$，约有0.39\%幅值下降。若还要求相位，相对输入为$-90^\circ-2\arctan(0.0628319)\approx-97.19^\circ$。本题两个限带因子都要保留。
+
+\paragraph{6-T3} 给出一种方案。取反馈电阻$R_f=20\,\mathrm{k\Omega}$；$u_1$经$20\,\mathrm{k\Omega}$接负端，$u_2$经$10\,\mathrm{k\Omega}$接负端；$u_3$经$10\,\mathrm{k\Omega}$接正端，再用$10\,\mathrm{k\Omega}$从正端接地。理想输入电流为零，故$v_p=u_3/2$。
+\[
+u_o=\left(1+\frac{20}{20}+\frac{20}{10}\right)\frac{u_3}{2}
+-\frac{20}{20}u_1-\frac{20}{10}u_2
+=2u_3-u_1-2u_2.
+\]
+正端直接接$u_3$会得到$4u_3$，因此分压不是可省略的装饰。电阻值可按比例改变；判断答案正确与否，应核对连接和代入后的各项系数。

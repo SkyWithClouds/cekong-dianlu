@@ -1,0 +1,141 @@
+\ctikzset{resistors/scale=.73,capacitors/scale=.72,diodes/scale=.72}
+\tikzset{every picture/.style={line width=.65pt}, every node/.style={font=\small}}
+\newcommand{\Amp}[5]{%
+  \node[op amp,#5] (#1) at (#2,#3) {};
+  \node[font=\scriptsize] at ($(#1.center)+(.20,0)$) {$#4$};}
+\newcommand{\Tap}[2]{\fill (#1) circle[radius=1.1pt] node[#2] {};}
+\newcommand{\FigureLabel}[1]{\par{\small #1}\par}
+\newcommand{\Diff}[5]{%
+\begin{circuitikz}
+\Amp{a}{2.8}{2}{#1_1}{noinv input up}
+\Amp{b}{2.8}{4.4}{#1_2}{noinv input up}
+\draw (0,0 |- a.+) node[left] {$#2$} to[short,o-] (a.+)
+ (0,0 |- b.+) node[left] {$#3$} to[short,o-] (b.+);
+\draw (a.-) -- ++(-.35,0) |- (4.65,.95)
+ (b.-) -- ++(-.35,0) |- (4.65,3.2);
+\draw (4.65,0) node[ground]{} to[R,l=$R_1$] (4.65,.95)
+ to[R,l=$R_2$] (4.65,2) to[R,l=$R_3$] (4.65,3.2) to[R,l=$R_4$] (4.65,4.4);
+\draw (a.out) -- (4.65,2) node[right] {$#4$}
+ (b.out) -- (4.65,4.4) to[short,-o] (5.8,4.4) node[right] {$#5$};
+\foreach \y in {.95,2,3.2,4.4}{\fill (4.65,\y) circle[radius=1.1pt];}
+\end{circuitikz}}
+\expandafter\def\csname diagram-diff26\endcsname{\Diff{N}{u_{i1}}{u_{i2}}{u_{o1}}{u_o}}
+\expandafter\def\csname diagram-diff25\endcsname{\Diff{A}{v_1}{v_2}{v_{o1}}{v_o}}
+\newcommand{\Boot}[1]{%
+\begin{circuitikz}
+\Amp{a}{3.15}{1.45}{N}{}
+\coordinate (p) at (0,0 |- a.+);
+\draw (p) node[left] {$u_i$} to[C,l=$C_1$,o-] (.85,0 |- a.+) -- (1.55,0 |- a.+) coordinate(x) -- (a.+);
+\draw (a.-) -- ++(-.25,0) |- (2.25,2.65) to[R,l=$R_3$] (4.5,2.65)
+ |- (a.out) -- (4.5,1.45) to[short,-o] (5.0,1.45) node[right] {$u_o$};
+\draw (x) to[R,l=$R_1$,*-] (1.55,-.05) coordinate(y);
+\ifnum#1=1
+ \draw (y) node[ground]{};
+\else
+ \draw (y) to[R,l=$R_2$,*-] (1.55,-1.25) node[ground]{};
+ \ifnum#1=2
+  \draw (y) -- (1.12,-.05) -- (1.12,2.04) to[C,l=$C_2$] (1.92,2.04)
+  -- (1.92,0 |- a.-) -- (a.-);
+  \fill (1.92,0 |- a.-) circle[radius=1.1pt];
+ \else
+  \draw (y) to[C,l=$C_2$] (4.5,-.05) -- (4.5,1.45);
+  \fill (4.5,1.45) circle[radius=1.1pt];
+ \fi
+\fi
+\end{circuitikz}}
+\expandafter\def\csname diagram-bootone\endcsname{\Boot{1}\FigureLabel{图 1}}
+\expandafter\def\csname diagram-boot\endcsname{%
+\begin{minipage}[t]{.31\linewidth}\centering\resizebox{\linewidth}{!}{\Boot{1}}\FigureLabel{图 1}\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}\centering\resizebox{\linewidth}{!}{\Boot{2}}\FigureLabel{图 2}\end{minipage}\hfill
+\begin{minipage}[t]{.33\linewidth}\centering\resizebox{\linewidth}{!}{\Boot{3}}\FigureLabel{图 3}\end{minipage}}
+\newcommand{\SK}[1]{%
+\begin{circuitikz}
+\Amp{a}{5.7}{1.45}{N}{noinv input up}
+\coordinate (p) at (3.55,0 |- a.+);
+\ifnum#1=0
+ \draw (0,0 |- a.+) node[left] {$u_i(t)$} to[R,l=$R_1$,o-] (1.8,0 |- a.+)
+ coordinate(x) to[R,l=$R_2$] (p) -- (a.+);
+ \draw (x) -- (1.8,3.05) to[C,l=$C_1$] (7.05,3.05) -- (7.05,1.45);
+ \draw (p) to[C,l_=$C_2$,*-] (3.55,-.59);
+ \draw (a.-) -- ++(-.45,0) |- (4.5,.48) to[R,l_=$R_0$,*-] (7.05,.48) -- (7.05,1.45);
+ \draw (4.5,.48) to[R,l_=$R$] (4.5,-.59);
+\else
+ \draw (0,0 |- a.+) node[left] {$u_i(t)$} to[C,l=$C_1$,o-] (1.8,0 |- a.+)
+ coordinate(x) to[C,l=$C_2$] (p) -- (a.+);
+ \draw (x) -- (1.8,3.05) to[R,l=$R_1$] (7.05,3.05) -- (7.05,1.45);
+ \draw (p) to[R,l_=$R_2$,*-] (3.55,-.59);
+ \draw (a.-) -- ++(-.45,0) |- (4.5,.48) -- (7.05,.48) -- (7.05,1.45);
+\fi
+\draw (a.out) -- (7.05,1.45) to[short,*-o] (7.65,1.45) node[right] {$u_o(t)$};
+\draw (0,-.59) to[short,o-o] (7.65,-.59) (3.55,-.59) node[ground]{};
+\fill (x) circle[radius=1.1pt];
+\fill (3.55,-.59) circle[radius=1.1pt];
+\ifnum#1=0 \fill (4.5,-.59) circle[radius=1.1pt]; \fi
+\end{circuitikz}}
+\expandafter\def\csname diagram-low\endcsname{\SK{0}}
+\expandafter\def\csname diagram-high\endcsname{\SK{1}}
+\newcommand{\Calc}[1]{%
+\begin{circuitikz}
+\Amp{a}{3.85}{1.05}{N}{}
+\coordinate (x) at (1.8,0 |- a.-);
+\ifnum#1=1
+ \draw (0,0 |- a.-) node[left] {$u_i$} to[C,l=$C$,o-] (x) -- (a.-);
+ \draw (x) -- (1.8,2.7) to[R,l=$R$] (5,2.7) -- (5,1.05);
+ \draw (a.+) -- ++(-.55,0) node[ground]{};
+\else
+ \ifnum#1=2
+  \draw (0,0 |- a.-) node[left] {$u_i$} to[R,l=$R$,o-] (x) -- (a.-);
+  \draw (x) -- (1.8,2.7) to[C,l=$C$] (5,2.7) -- (5,1.05);
+  \draw (a.+) to[R,l_=$R_1$] ++(-1.7,0) node[ground]{};
+ \else
+  \draw (0,0 |- a.-) node[left] {$u_i$} to[R,l=$R_1$,o-] (x) -- (a.-);
+  \draw (x) -- (1.8,2.7) to[R,l=$R_2$] (3.5,2.7) to[C,l=$C$] (5,2.7) -- (5,1.05);
+  \draw (a.+) -- (2.45,0 |- a.+) coordinate(z) to[R,l=$R_1$,*-] (2.45,-.85) node[ground]{};
+  \draw (z) -- (1.1,0 |- a.+) to[R,l_=$R_2$] (1.1,-.25) to[C,l_=$C$] (1.1,-1.1) node[ground]{};
+ \fi
+\fi
+\draw (a.out)-- (5,1.05) to[short,*-o] (5.55,1.05) node[right] {$u_o$};
+\fill (x) circle[radius=1.1pt];
+\end{circuitikz}}
+\expandafter\def\csname diagram-calc\endcsname{\resizebox{.47\linewidth}{!}{\Calc{1}}\hfill\resizebox{.47\linewidth}{!}{\Calc{2}}}
+\expandafter\def\csname diagram-pi\endcsname{\resizebox{.34\textwidth}{!}{\Calc{3}}}
+\expandafter\def\csname diagram-zero\endcsname{%
+\begin{circuitikz}
+\Amp{a}{3.02}{3.85}{\mathrm{OA}_1}{noinv input up}
+\Amp{b}{3.02}{1.28}{\mathrm{OA}_2}{noinv input up}
+\draw (.4,0 |- a.+) to[short,o-] (a.+)
+ (.4,0 |- a.-) to[short,o-] (a.-)
+ (.4,3.85) node[left] {$v_i$}
+ (a.out) to[short,-o] (5.9,3.85) node[right] {$v_o$};
+\draw (1.65,0 |- a.+) to[nos,l_=$S_{b1}$,*-] (1.65,0 |- b.+) -- (b.+)
+ (1.65,0 |- b.+) to[nos,l_=$S_{a1}$,*-] (1.65,0 |- b.-) -- (b.-)
+ (.91,0 |- a.-) to[short,*-] (.91,0 |- b.-) -- (1.65,0 |- b.-);
+\draw (a.down) |- (5.75,2.65) to[C,l=$C_1$] (5.75,1.28)
+ to[C,l=$C_2$] (5.75,-.18) -| (b.down);
+\node[font=\tiny] at ($(a.center)+(0,-.38)$) {$+$};
+\node[font=\tiny] at ($(b.center)+(0,-.38)$) {$-$};
+\node[font=\scriptsize,below right,inner sep=1.5pt] at ($(a.down)+(.04,-.04)$) {$A_1$};
+\node[font=\scriptsize,below right,inner sep=1.5pt] at ($(b.down)+(.04,-.04)$) {$A_2$};
+\draw (b.out) -- (4.65,1.28)
+ (4.65,1.28) to[nos,l_=$S_{b2}$,*-*] (4.65,2.65)
+ (4.65,1.28) to[nos,l_=$S_{a2}$,-*] (4.65,-.18)
+ (5.75,1.28) to[short,*-] (6.75,1.28) node[ground]{};
+\end{circuitikz}}
+\expandafter\def\csname diagram-subsum\endcsname{%
+\begin{circuitikz}
+\Amp{a}{6.0}{1.15}{N}{}
+\coordinate (x) at (2.45,0 |- a.-);
+\draw (0,2.90) node[left] {$u_{i1}$} to[R,l=$R_2$,o-] (2.45,2.90) -- (x) -- (a.-);
+\draw (0,0 |- a.-) node[left] {$u_{i2}$} to[R,l=$R_3$,o-*] (x);
+\draw (0,0 |- a.+) node[left] {$u_{i3}$} to[R,l=$R_1$,o-] (a.+);
+\draw (x) -- (3.20,0 |- a.-) to[R,l_=$R_Y$,*-] (3.20,3.18) node[ground,rotate=180]{};
+\draw (4.48,0 |- a.-) to[short,*-] (4.48,3.05) to[R,l=$R_F$] (7.35,3.05) -- (7.35,1.15);
+\draw (a.out) -- (7.35,1.15) to[short,*-o] (7.91,1.15) node[right] {$u_o$};
+\end{circuitikz}}
+\expandafter\def\csname diagram-ps25\endcsname{%
+\begin{minipage}[t]{.47\linewidth}\vspace{0pt}\centering
+\makebox[\linewidth][c]{\resizebox{!}{36mm}{\csname diagram-psa\endcsname}}
+\FigureLabel{图（a）}\PSInput{0}\FigureLabel{图（b）}\end{minipage}\hfill
+\begin{minipage}[t]{.50\linewidth}\vspace{0pt}\centering
+\makebox[\linewidth][c]{\resizebox{!}{36mm}{\csname diagram-psc\endcsname}}
+\FigureLabel{图（c）}\PSInput{90}\FigureLabel{图（d）}\end{minipage}}

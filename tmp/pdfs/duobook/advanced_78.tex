@@ -1,0 +1,391 @@
+\chaptertitle{7}{信号转换电路}
+\topic{07-01}{比较、窗口与可控正负增益}{重点题型｜2016、2022、2023、2024}
+\src{E（806B历年真题.pdf）：2024 第7题，PDF 第28页；2023 第8题，PDF 第24页；2022 第5题的门限部分见本章 07-04。}
+\paragraph{题前必要知识}比较器只需判断 $u_+>u_-$ 还是反之。设计题先把“什么时候输出有效”写成逻辑条件，再决定比较器极性。LM339 的开集电极输出释放时需要外部上拉，导通时能把节点拉低；多个输出可以按适当极性并接，实现任一越界即拉低。
+\subsection*{例 7-1A：2024 窗口指示设计（原题条件，补足器件压降约定）}
+用一只 741、一只 LM339（内含四个比较器）、一只晶体管及电阻，电源为 $+15\,\mathrm V$。输入 $u_i$、固定正信号 $u_t$；当 $-u_t<u_i<u_t$ 时点亮 LED。LED 电流 $10\,\mathrm{mA}$、压降 $1.5\,\mathrm V$；原文晶体管“电流是 $1\,\mathrm{mA}$”未指明端口，以下解释为\textbf{基极驱动电流}，取 $V_{BE}=0.7\,\mathrm V$、$V_{CE(sat)}=0.2\,\mathrm V$。
+\paragraph{切入点：单电源不必产生负参考}把三个比较量同时作变换 $v=(15+u)/2$，原不等式等价于
+\[
+V_L=\frac{15-u_t}{2}<v_s=\frac{15+u_i}{2}<V_H=\frac{15+u_t}{2}.
+\]
+这里的 15 表示 $15\,\mathrm V$。信号和阈值平移到正电压区域，便可在单电源条件下比较。假定 $u_i,u_t$ 为低输出阻抗信号，且选定的 $u_t$ 与输入范围使所有器件均处于允许的输入共模、输出摆幅范围；这不是任意大小输入都可用的电路。
+\paragraph{第一步：生成三个比较电压}
+$v_s$ 用两只相等电阻分别接 $u_i$ 与 $+15\,\mathrm V$，取中点；$V_H$ 同理，把 $u_i$ 换成 $u_t$。例如各取 $100\,\mathrm{k\Omega}$，比较器输入电流忽略。741 用 $R_{in}=20\,\mathrm{k\Omega}$、$R_f=10\,\mathrm{k\Omega}$，正端接 $5\,\mathrm V$，于是
+\[
+V_L=\left(1+\frac{R_f}{R_{in}}\right)5-\frac{R_f}{R_{in}}u_t
+=7.5-0.5u_t.
+\]
+正端 $5\,\mathrm V$ 可由 $+15\,\mathrm V$ 到地的 $20\,\mathrm{k\Omega}/10\,\mathrm{k\Omega}$ 分压得到。如下图是该设计的下门限电路，标号是本解答新增。
+\begin{center}
+\begin{circuitikz}[american,scale=0.85,transform shape]
+\draw (3,0) node[op amp] (op) {741};
+\draw (0,0.49) node[left]{$u_t$} to[R,l=$20\,\mathrm{k\Omega}$] (op.-);
+\draw (op.out) -- (5,0) node[right]{$V_L$};
+\draw (4.5,0) -- (4.5,1.7) to[R,l=$10\,\mathrm{k\Omega}$] (1.8,1.7) -- (1.8,0.49);
+\draw (op.+) -- (1.2,-0.49) node[left]{$5\,\mathrm V$};
+\end{circuitikz}
+\end{center}
+\clearpage
+\paragraph{第二步：接比较器与指示输出}
+比较器 L 的正端接 $v_s$、负端接 $V_L$；比较器 H 的正端接 $V_H$、负端接 $v_s$。两路开集电极输出并接到 NPN 基极。基极节点通过 $R_B$ 接 $+15\,\mathrm V$，NPN 发射极接地；集电极依次通过 LED、限流电阻接 $+15\,\mathrm V$，LED 阳极朝电源。
+\begin{center}
+\begin{circuitikz}[american,scale=0.80,transform shape]
+\draw (1.7,1.2) node[op amp] (cl) {L};
+\draw (1.7,-1.1) node[op amp] (ch) {H};
+\draw (cl.-) -- ++(-.6,0) node[left]{$V_L$};
+\draw (cl.+) -- ++(-.6,0) node[left]{$v_s$};
+\draw (ch.-) -- ++(-.6,0) node[left]{$v_s$};
+\draw (ch.+) -- ++(-.6,0) node[left]{$V_H$};
+\draw (cl.out) -- (3.5,1.2) -- (3.5,0);
+\draw (ch.out) -- (3.5,-1.1) -- (3.5,0);
+\draw (5.5,0) node[npn] (q) {};
+\draw (3.5,0) -- (q.B);
+\draw (4.0,0) to[R,l=$R_B$] (4.0,3) node[above]{$+15\,\mathrm V$};
+\fill (3.5,0) circle (1.2pt);
+\fill (4.0,0) circle (1.2pt);
+\draw (5.5,3) node[above]{$+15\,\mathrm V$} to[R,l=$R_{LED}$] (5.5,1.8) to[leD,l=LED] (q.C);
+\draw (q.E) -- ++(0,-.6) node[ground]{};
+\node at (1.7,-2.2) {LM339 开集输出并接};
+\end{circuitikz}
+\end{center}
+\begin{center}\begin{tabular}{@{}llll@{}}\toprule
+输入区域 & L 输出管 & H 输出管 & 指示 \\\midrule
+$u_i\le -u_t$ & 导通 & 释放 & 基极低，灭 \\
+$-u_t<u_i<u_t$ & 释放 & 释放 & 基极获驱动，亮 \\
+$u_i\ge u_t$ & 释放 & 导通 & 基极低，灭 \\\bottomrule
+\end{tabular}\end{center}
+等号处理是理想逻辑边界；真实无滞回比较器在阈值处不应保证唯一状态。为抑制边界抖动，可另加入小滞回，但应同时说明窗口边界随之改变。
+\paragraph{第三步：算限流与驱动}
+\[
+R_{LED}=\frac{15-1.5-0.2}{10\,\mathrm{mA}}=1.33\,\mathrm{k\Omega},\qquad
+R_B=\frac{15-0.7}{1\,\mathrm{mA}}=14.3\,\mathrm{k\Omega}.
+\]
+NPN 以强迫电流增益 $10$ 工作。窗外比较器需吸收约 $1\,\mathrm{mA}$ 上拉电流，低电平应足以使 NPN 截止。实物选择还需核对器件的输入范围、输出低电平与驱动能力；题目未给型号细节，不能把这些典型压降说成原题已知。
+\paragraph{检查与可迁移方法}取 $u_t=2\,\mathrm V$，则阈值是 $6.5,8.5\,\mathrm V$；$u_i=0$ 给 $v_s=7.5\,\mathrm V$，在窗内；$u_i=3\,\mathrm V$ 给 $9\,\mathrm V$，窗外。设计的关键是\textbf{一起变换信号与阈值}，不必在单电源下强行生成 $-u_t$。
+
+\clearpage
+\subsection*{例 7-1B：2023 一只运放实现可控 $\pm2u_i$}
+原题允许一只 741、一只 339 比较器、一只 n-JFET 和若干电阻，要求 $V_1>V_2$ 时 $u_o=2u_i$，$V_1<V_2$ 时 $u_o=-2u_i$。原题未给供电与 JFET 参数，以下先给理想开关条件下的连接，再明确实际驱动条件。
+\paragraph{先构造两个状态共用的方程}让负端经 $R_i=10\,\mathrm{k\Omega}$ 接 $u_i$，经 $R_g=20\,\mathrm{k\Omega}$ 接地，反馈 $R_f=20\,\mathrm{k\Omega}$；正端电压为 $v_p$。负端 KCL 给出
+\[
+\frac{v_p-u_i}{10\,\mathrm{k\Omega}}+
+\frac{v_p}{20\,\mathrm{k\Omega}}+
+\frac{v_p-u_o}{20\,\mathrm{k\Omega}}=0
+\quad\Rightarrow\quad u_o=4v_p-2u_i.
+\]
+正端通过 $R_p=10\,\mathrm{k\Omega}$ 接 $u_i$，n-JFET 的沟道接在正端与地之间。关断时无输入电流，$v_p=u_i$，得 $+2u_i$；导通且导通电阻可忽略时，$v_p\approx0$，得 $-2u_i$。
+\begin{center}
+\begin{circuitikz}[american,scale=0.82,transform shape]
+\draw (4,0) node[op amp] (a) {741};
+\draw (0,.49) node[left]{$u_i$} to[R,l=$10\,\mathrm{k\Omega}$] (a.-);
+\draw (a.out) -- (6,0) node[right]{$u_o$};
+\draw (5.5,0) -- (5.5,2) to[R,l=$20\,\mathrm{k\Omega}$] (2.8,2) -- (2.8,.49);
+\draw (2.1,.49) to[R,l_=$20\,\mathrm{k\Omega}$] (2.1,2.4) node[ground,rotate=180]{};
+\draw (a.+) -- (2.8,-.49) node[below right]{$v_p$};
+\draw (0,-.49) node[left]{$u_i$} to[R,l_=$10\,\mathrm{k\Omega}$] (2.8,-.49);
+\draw (2.8,-.49) to[normal open switch,l={n-JFET 等效开关}] (2.8,-2.3) node[ground]{};
+\end{circuitikz}
+\end{center}
+\paragraph{再安排控制极性}要求 $V_1>V_2$ 时开关关断。因此比较器正端接 $V_2$、负端接 $V_1$。一种供电约定是比较器有负电源 $V_-<0$，开集输出经电阻上拉至 $0\,\mathrm V$，连接 JFET 栅极：比较器拉低时栅极为负，JFET 截止；释放时栅极近零，JFET 导通。$V_-$ 的大小须使 JFET 截止又不超过栅结耐压；信号范围要使栅结不正向导通，导通电阻相对 $R_p$ 足够小。没有具体 JFET 参数，不能进一步给出普适的栅极电压数值。
+
+\paragraph{2016比较器变式：单限为什么会抖动} O16第5题（005.jpg）中，信号$u_i$经$R_1$、参考$U$经$R_2$接负端，正端为0。翻转时负端为0，KCL给出$U_T=-(R_1/R_2)U$。信号在门限附近叠加噪声，会反复穿越同一门限。改为正反馈滞回后，正端经$R_a$接输出、经$R_b$接参考$U_R$，输入接负端，则
+\[
+U_{T+}=\frac{R_aU_R+R_bU_{OH}}{R_a+R_b},\qquad
+U_{T-}=\frac{R_aU_R+R_bU_{OL}}{R_a+R_b}.
+\]
+上升输入越过$U_{T+}$才变低，下降输入越过$U_{T-}$才变高。位于两门限之间时保持原状态；原题问的是单限与滞回改进，并非窗口比较。
+
+\topic{07-02}{DAC：从原图求位权与模拟增益}{重点题型｜2019、2021、2022}
+\src{E：2022 第6题，第19页；2021 第7题，第16页；2019 第2题，第5页。}
+\paragraph{题前必要知识}数字码规定哪些支路把电流送入求和点；运放只把这些电流相加，再经反馈电阻转换成负输出电压。题图中的反馈电阻决定模拟增益，因此“R-2R”不是一条不含电阻比的固定公式。
+\subsection*{例 7-2A：2022 加权电阻 DAC（原题）}
+$n=4$，$U_R=5\,\mathrm V$，支路基准电阻 $R=5\,\mathrm{k\Omega}$，反馈电阻图示 $R_1=10\,\mathrm{k\Omega}$，码 $d_1d_2d_3d_4=1010$。求输出。
+\fig{assets/exam_p19_i2.png}{0.78}{2022 原图。$d_1$ 对应 $R$，是最高位；本解答将图示反馈 $R_1$ 记为 $R_f$。}
+\paragraph{第一步：逐支路列电流}负端虚地。开关为 1 时接 $U_R$；为 0 时接地，流入求和点电流为零。因此
+\[
+I_1=\frac5{5\,\mathrm{k\Omega}}=1\,\mathrm{mA},\quad I_2=0,
+\quad I_3=\frac5{20\,\mathrm{k\Omega}}=0.25\,\mathrm{mA},\quad I_4=0.
+\]
+\paragraph{第二步：求和并乘反馈电阻}
+\[
+u_o=-R_f(I_1+I_2+I_3+I_4)
+=-10\,\mathrm{k\Omega}\times1.25\,\mathrm{mA}=-12.5\,\mathrm V.
+\]
+\paragraph{检查}最高位单独为 1 就产生 $-10\,\mathrm V$，再加第三位应更负，故 $-3.125\,\mathrm V$ 不可能符合此题图及给定电阻。E 所附参考解答的该数值与条件不一致，本书采用重算结果。以上成立于运放保持线性且负摆幅足够；若给电源限制，还要判断饱和。
+
+\subsection*{例 7-2B：2021 R-2R 网络（原题）}
+$n=8$，输入码 $11010101$，图中反馈 $R_1=2R$。原题未给 $U_R$ 数值，答案应保留参考电压。
+\fig{assets/exam_p16_i1.png}{0.90}{2021 原图。开关两种位置均接地电位或虚地，故梯形网络各级分流关系不变。}
+\paragraph{第一步：确认网络总电流与位权}从最右端向左逐级等效，每级“$2R$ 与 $R+R$ 并联”等效为 $R$。最左节点见到的等效电阻是 $R$，总电流 $I_R=U_R/R$。各位流入支路依次为 $I_R/2,I_R/4,\ldots,I_R/2^n$，因此
+\[
+I_o=\frac{U_R}{R}\sum_{j=1}^n\frac{d_j}{2^j}
+=\frac{U_R}{R}\frac{D}{2^n}.
+\]
+\paragraph{第二步：数字码转整数} $D=128+64+16+4+1=213$，所以
+\[
+u_o=-2R\frac{U_R}{R}\frac{213}{256}
+=-\frac{213}{128}U_R=-1.6640625U_R.
+\]
+\paragraph{同类变化：2019 原题}改为 $n=6$、$D=110011_2=51$、$U_R=10\,\mathrm V$，仍 $R_f=2R$，得 $u_o=-15.9375\,\mathrm V$。若改成 $R_f=R$ 才会减半；不要把后者作为原题答案。
+\paragraph{可迁移检查}本结构的模拟步距 $q=(R_f/R)|U_R|/2^n$；满码电压幅值是 $(R_f/R)|U_R|(1-2^{-n})$。满码不是恰好参考电压；分辨率也不等同于包含失配、偏置、非线性的实际精度。
+
+\topic{07-03}{ADC：逐次逼近与双积分}{重点题型｜2015、2016、2020、2023}
+\src{E：2023 第6题，第24页；2020 第6题，第11页。旧图：2016 第6题（005.jpg），2015 第3题（001.jpg）。}
+\paragraph{题前必要知识}SAR 是二进制试码：每次只决定一位。双积分是同一积分器前后两段的电压时间面积相等。两类题的中间过程分别用\textbf{试码表}和\textbf{时间比}最清楚。
+\subsection*{例 7-3A：2023 SAR 六次比较（原题）}
+输入 $U_i=2.3\,\mathrm V$，6 bit 逐次比较，分辨率 $q=0.05\,\mathrm V$。写出比较过程及最终数字量。
+\fig{assets/exam_p24_i1.png}{0.70}{E 第24页原图：比较器比较输入与内部 DAC 的试探电压。}
+\paragraph{规则先声明}按下界码规则，试探电压 $U_D\le U_i$ 时保留该位，否则清除该位；本题等于输入时保留。未给建立误差，按理想 ADC 处理。
+\begin{center}\begin{tabular}{@{}cccl@{}}\toprule
+本次位 & 试探码 & $U_D=qD$ & 判断后保留的码 \\\midrule
+$2^5$ & 100000 & $1.60\,\mathrm V$ & 100000 \\
+$2^4$ & 110000 & $2.40\,\mathrm V$ & 100000，清除本位 \\
+$2^3$ & 101000 & $2.00\,\mathrm V$ & 101000 \\
+$2^2$ & 101100 & $2.20\,\mathrm V$ & 101100 \\
+$2^1$ & 101110 & $2.30\,\mathrm V$ & 101110 \\
+$2^0$ & 101111 & $2.35\,\mathrm V$ & 101110，清除本位 \\\bottomrule
+\end{tabular}\end{center}
+最终 $D=46=101110_2$，重构电压 $46\times0.05=2.30\,\mathrm V$。
+\paragraph{结果检查}6 位共有 64 个码，量程宽度 $64q=3.20\,\mathrm V$，最大 DAC 试探值 $63q=3.15\,\mathrm V$。不要从“3.2 V”开始作为第一试码；第一试码是半量程 $32q$。
+\paragraph{同类变化}输入若为 $2.32\,\mathrm V$，在同一截断规则下仍输出 46，余差 $0.02\,\mathrm V$。若题目改为最近量化，量化误差界与门限定义也要改，不能一概声称所有 ADC 误差均为 $\pm0.5$ LSB。
+
+\subsection*{例 7-3B：2020 双积分 ADC（原题）}
+时钟 $f_{\rm clk}=20\,\mathrm{kHz}$，参考 $-U_R=-10\,\mathrm V$，十进制计数器最大计数值 3000。求最大转换时间；计数 750 对应输入；输入 $4.2\,\mathrm V$ 对应输出。按原题通常采用的工作约定，3000 是\textbf{固定输入积分段计数} $N_0$，并以 $U_i\le U_R$ 为量程。
+\paragraph{第一步：两段同 RC，积分面积相等}
+输入阶段固定积分 $T_1$，输出从复零状态向一方向变化；换反极性参考后，积分至零所需 $T_2$。于是
+\[
+\frac{U_iT_1}{RC}=\frac{U_RT_2}{RC},\qquad
+T_1=\frac{N_0}{f_{\rm clk}},\quad T_2=\frac{N}{f_{\rm clk}},
+\qquad U_i=U_R\frac{N}{N_0}.
+\]
+\paragraph{第二步：分别回答三个问}
+\begin{enumerate}
+\item $T_1=3000/20000=0.15\,\mathrm s$。满量程 $U_i=10\,\mathrm V$ 时 $T_2=T_1$，故最大两段积分时间 $T_{\max}=0.30\,\mathrm s$。没有给自动调零和复位时间，不另添加。
+\item $N=750$：$U_i=10\times750/3000=2.5\,\mathrm V$。
+\item $U_i=4.2\,\mathrm V$：$N=3000\times4.2/10=1260$；回积分 $T_2=63\,\mathrm{ms}$，两段合计 $213\,\mathrm{ms}$。
+\end{enumerate}
+\paragraph{为什么不是对所有误差免疫}相消的是两阶段共同的 $RC$；参考误差、比较器零点、漏电和计时误差仍会影响结果。固定积分窗口若为工频整周期，可平均抑制该正弦干扰；此题 $0.15\,\mathrm s$ 对 50 Hz 是 7.5 周期，不能顺手写成“完全抑制 50 Hz”。
+\note{2015 双积分、2016 SAR 是更早同类练习来源。复习时优先掌握上述近年代表过程，再用旧题检验更换时钟、参考、位数后能否重新列式。}
+
+\topic{07-04}{积分复原 V/F：门限差决定积分时间}{重点题型｜2018、2022}
+\src{E：2022 第5题，PDF 第19页；2018 第7题，PDF 第4页。课件《信号转换IV-频率电压转换电路 2026学生.pdf》第1--2页。}
+\paragraph{题前必要知识}积分器斜率为 $du_C/dt=-u_i/(R_1C)$。比较器输出经正反馈决定两个门限。\textbf{先算门限差，再用“电压变化量÷斜率”求时间}，不必从零积分重做整个过程。
+\subsection*{例 7-4：2022 门限与频率（原题）}
+图中稳压管 $VS_2,VS_3$ 的稳压值为 $U_z$。求 $N_2$ 组成的滞回比较器门限和输出脉冲频率。按课程理想近似忽略串联管正向压降，限幅电平为 $\pm U_z$；负参考节点为 $-U$。
+\fig{assets/exam_p19_i1.png}{0.82}{2022 原图。$u_C$ 接比较器负端，正端 $u_p$ 由 $-U$ 与输出经 $R_6,R_7$ 加权。}
+\paragraph{第一步：两个旧状态分别求正端电位}
+比较器输入电流忽略，$R_8$ 串在运放输出与限幅节点之间，$R_4$ 不产生输入压降。
+\[
+\frac{u_p+U}{R_6}+\frac{u_p-u_o}{R_7}=0
+\quad\Longrightarrow\quad
+u_p=\frac{-UR_7+u_oR_6}{R_6+R_7}.
+\]
+令 $u_o=+U_z$ 与 $-U_z$，得
+\[
+U_H=\frac{-UR_7+U_zR_6}{R_6+R_7},\qquad
+U_L=\frac{-UR_7-U_zR_6}{R_6+R_7},\qquad
+\Delta U=U_H-U_L=\frac{2U_zR_6}{R_6+R_7}.
+\]
+\paragraph{第二步：明确动作与时间}对正输入 $u_i$，$N_1$ 输出向负方向斜变。$u_C$ 降至 $U_L$ 时，$N_2$ 输出变正，晶体管导通，电容快速复原；$u_C$ 回升到 $U_H$ 时输出变负，晶体管截止，再开始缓慢积分。
+\[
+T_1=\frac{R_1C\Delta U}{u_i},\qquad
+T=T_1+T_r,\qquad
+f=\frac1T\approx\frac{u_i}{R_1C\Delta U}\quad(T_r\ll T_1).
+\]
+\paragraph{第三步：若题目要求计入复原时间}2018 题给晶体管支路平均复原电流的近似。用\textbf{净复原电流的幅值} $I_{\rm reset,net}$ 写最清楚：
+\[
+T_r\approx\frac{C\Delta U}{I_{\rm reset,net}}.
+\]
+若复原支路电流远大于输入电流，可忽略输入在该段的作用，并按原题给定的平均支路电流幅值估计。课程近似为 $|I_{\rm reset}|\approx|U_H+U_L|/[2(R_3+r_{ce})]$；因此 $T_r\approx2(R_3+r_{ce})C\Delta U/|U_H+U_L|$。门限和电流必须使用一致极性，时间结果一定为正。
+\paragraph{检查与变化}若 $u_i$ 加倍而复原时间不变，慢积分时间减半；高输入时 $T_r$ 占比增加，实际频率低于简单线性式。这就是该结构高频端非线性的来源。电源、门限和复原支路应保证振荡能正常往返；不能仅凭算出正频率就忽略复原路径是否有效。
+
+\needspace{12\baselineskip}
+\firsttopictrue
+\topic{07-05}{电荷平衡 V/F：全周期输入，定时补电荷}{重点题型｜2019、2021}
+\src{E：2021 第5题，第15页；2019 第7题，第8页。}
+\paragraph{题前必要知识}周期稳定时电容一周期净电荷为零。输入电流一直存在，恒流源只在单稳暂态 $t_0$ 内接入。\textbf{关键不是复原必须很快，而是每次补偿电荷足够恒定。}
+\subsection*{例 7-5：2021 电荷平衡原题}
+说明工作原理，画 $u_C,u_o$ 波形，求输出脉冲频率，并与积分复原式比较。
+\fig{assets/exam_p08_i1.png}{0.60}{采用 E 第8页同一电荷平衡结构及波形原图，2021 题的电路见 E 第15页。}
+\paragraph{分状态看斜率}设 $i=u_i/R>0$、$I_s>i$。恒流开关断开时积分电压下降，$du_C/dt=-i/C$；下降到零，比较器触发单稳，开关接通 $t_0$，此时 $du_C/dt=(I_s-i)/C>0$。定时结束断开，继续下降。
+\paragraph{求频率：一行守恒比两个时间更稳}
+\[
+i(t_0+t_1)=I_st_0
+\quad\Rightarrow\quad
+T=\frac{I_st_0}{i},\qquad f=\frac{i}{I_st_0}=\frac{u_i}{RI_st_0}.
+\]
+也可写 $i t_1=(I_s-i)t_0$，两种写法完全等价。若写成 $it_1=I_st_0$，就漏掉了开关导通时输入仍在作用的事实。
+\paragraph{波形怎样画}标出三个连续时刻：$t=0$ 时 $u_C=0$ 且单稳开始；$t=t_0$ 时 $u_C$ 达到 $\Delta U=(I_s-i)t_0/C$；$t=T$ 回到零。$u_C$ 是快升慢降的三角锯齿，$u_o$ 在 $0<t<t_0$ 为正脉冲，其余为低。具体外部输出极性若改变，应以题图为准，电荷平衡式不变。
+\paragraph{数值检查（补充练习）}$R=10\,\mathrm{k\Omega}$、$u_i=2\,\mathrm V$、$I_s=1\,\mathrm{mA}$、$t_0=20\,\mathrm{\mu s}$、$C=10\,\mathrm{nF}$。有 $i=0.2\,\mathrm{mA}$、$f=10\,\mathrm{kHz}$、$T=100\,\mathrm{\mu s}$，占空比 $0.2$；导通 $20\,\mathrm{\mu s}$ 上升 $1.6\,\mathrm V$，断开 $80\,\mathrm{\mu s}$ 恰好下降 $1.6\,\mathrm V$。
+\paragraph{比较题怎样答}积分复原依赖快速复位，复位时间会进入周期并造成非线性；电荷平衡把每次校正量固定为 $I_st_0$，理想频率与输入线性，便于集成。它仍依赖恒流值、定时精度和有效工作区 $ft_0=i/I_s<1$，不能说没有任何误差。
+
+\needspace{12\baselineskip}
+\firsttopictrue
+\topic{07-06}{集成 V/F 与 F/V：同一电荷包，反向求解}{重点题型｜2017、2020、2024}
+\src{E：2024 第6题，第27页；2020 第7题，第12页。更早同类：2017 第6题，009.jpg。}
+\paragraph{题前必要知识}定时电容从零经 $R_t$ 向电源 $U$ 充电，$u_t=U[1-e^{-t/(R_tC_t)}]$。到达 $2U/3$ 时触发结束，由此求脉宽；随后用每周期供给与消耗电荷相等求平均量。
+\subsection*{例 7-6A：2024 集成 V/F（原题）}
+分析 $u_i>u_6$ 时各单元状态与输出；说明定时翻转条件；求电流源每周期供电荷及脉宽；求输出频率。图中 $I_s=1.9\,\mathrm V/R_s$，$u_6$ 小幅波动时近似等于输入 $u_i$。
+\fig{assets/exam_p27_i1.png}{0.80}{2024 原图：$C_t$ 决定定时，$C_L$ 储能；$R_L$ 全周期消耗电荷。}
+\paragraph{第一步：按时序写状态}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+阶段 & 电流与电容 & 外部输出 \\\midrule
+$u_i>u_6$，触发单稳 & $S$ 接通，$I_s$ 给 $C_L,R_L$ 供电；$C_t$ 经 $R_t$ 充电 & $V$ 导通，$u_o\approx0$ \\
+$u_5=2U/3$，暂态结束 & $S$ 断开，$C_L$ 经 $R_L$ 放电；$C_t$ 快速复零 & $V$ 截止，外部上拉令 $u_o\approx+E$ \\
+$u_6$ 再降至阈值 & 开始下一次暂态 & 周期重复 \\\bottomrule
+\end{tabularx}
+\paragraph{第二步：解充电方程求脉宽}
+\[
+\frac23U=U(1-e^{-t_0/(R_tC_t)})
+\ \Rightarrow\ e^{-t_0/(R_tC_t)}=\frac13
+\ \Rightarrow\ t_0=R_tC_t\ln3\approx1.1R_tC_t.
+\]
+\paragraph{第三步：周期电荷平衡}
+\[
+Q_s=I_st_0,\qquad Q_R=\frac{\overline{u_6}}{R_L}T\approx\frac{u_i}{R_L}T.
+\]
+令二者相等，可得
+\[
+f\approx\frac{u_i}{R_LI_st_0}
+=\frac{R_su_i}{(1.9\,\mathrm V)R_LR_tC_t\ln3}.
+\]
+若把 $\ln3$ 近似成 $1.1$，分母系数为 $2.09\,\mathrm V$；写数值系数时保留电压量纲，不把 2.09 当成凭空出现的无量纲常数。
+\paragraph{检查}输入增大，$R_L$ 放电所需平均电流变大，频率应增大；增大 $R_tC_t$ 使每包电荷增大，所需频率应减小。公式不含 $C_L$，因为它主要控制纹波与动态，理想平均平衡中相消；不能据此把 $C_L$ 删除。
+
+\subsection*{例 7-6B：2020 LM131 构成 F/V（原题）}
+题图由输入边沿触发单稳，$I_s=1.9\,\mathrm V/R_s$。求电流源一个周期给 $C_L$ 与负载的总电荷，求 $R_L$ 一个周期消耗电荷，并求平均输出电压。
+\fig{assets/exam_p12_i2.png}{0.84}{2020 原图：输入每周期触发一次固定宽度的电流脉冲，经 $R_LC_L$ 平均。}
+\paragraph{第一步：沿用固定电荷包}相同定时关系给出 $t_0=R_tC_t\ln3$，每次供电荷 $Q_s=I_st_0$。这里 $Q_s$ 是供给储能和负载的\textbf{总电荷}，不是周期末电容净存下的电荷。
+\paragraph{第二步：求平均输出}周期稳定时电容净电荷变化为零，流经 $R_L$ 的电荷为 $Q_R=U_oT/R_L$。因此
+\[
+I_st_0=\frac{U_oT}{R_L},\qquad
+U_o=R_LI_st_0 f=(1.9\,\mathrm V)\frac{R_L}{R_s}R_tC_t\ln3\,f.
+\]
+原题没有要求编造元件数值，保留参数式即可。此式成立于每个输入周期恰触发一次、单稳能恢复、输出未超范围。
+\paragraph{与定宽电压脉冲式区分}若另一电路输出高低电平 $U_H,U_L$、高电平宽 $T_w$，平均式是 $U_o=U_L+(U_H-U_L)T_wf$。两式均由“每周期固定面积”得到，但前者面积单位为库仑，后者为伏秒；不能混用 $R_L$ 或漏掉低电平。
+
+\needspace{11\baselineskip}
+\subsection*{第7章非重点补充：采样保持与转换基础}
+\src{《信号转换I 模拟开关 采样保持电路学生 2026(1).pdf》；《信号转换III 模数转换电路2026 - 学生(1).pdf》。现有已核考研题未找到独立对应的采样保持计算题。}
+采样时开关导通，保持电容跟随输入；保持时开关断开，由高输入阻抗缓冲器读取电压。三种基本误差可用
+\[
+|\Delta U|_{\rm hold}\approx I_{\rm leak}T_H/C_H,\quad
+|\Delta U|_{\rm inj}\approx Q_{\rm inj}/C_H,\quad
+|\Delta U|_{\rm aperture}\approx|du/dt|\,|\Delta t|
+\]
+估计。电容越大，下垂与注入误差越小，但获取时间约随 $RC_H\ln(1/\varepsilon)$ 增长。采样频率必须满足信号带宽和抗混叠滤波要求；数字处理不能恢复已混叠的信息。SAR 速度与位数、比较建立时间有关；双积分慢而易通过积分窗口抑制周期干扰；并行比较 ADC 快但硬件规模随位数迅速增大。
+
+\subsection*{第7章小测：遮住全书末尾解析再做}
+\begin{enumerate}[label=\textbf{7-T\arabic*.}]
+\item \textbf{DAC 与 SAR（补充练习）。}本章 R-2R 原图 $n=6,R_f=2R,U_R=4\,\mathrm V$，码 $101011$，求输出、1 LSB、满码输出。另有 6 位 SAR，$q=0.05\,\mathrm V,U_i=1.87\,\mathrm V$，按不超过输入则保留的规则列试码表。
+\item \textbf{双积分迁移（补充练习）。}$f_{\rm clk}=100\,\mathrm{kHz},N_0=10000,U_R=5\,\mathrm V$，输入 $3.2\,\mathrm V$。求输出计数、两段积分时间及总时间；固定窗口能否平均消去理想 50 Hz 与 60 Hz 正弦干扰？
+\item \textbf{电荷平衡（补充练习）。}$R=20\,\mathrm{k\Omega},u_i=2\,\mathrm V,I_s=0.5\,\mathrm{mA},t_0=40\,\mathrm{\mu s},C=20\,\mathrm{nF}$，求频率、占空比、上升和下降斜率、纹波幅值。若同样电荷包改作 F/V，$R_L=100\,\mathrm{k\Omega},f=2\,\mathrm{kHz}$，求平均输出。
+\end{enumerate}
+
+\chaptertitle{8}{信号细分与辨向电路}
+\topic{08-01}{单稳四细分：按状态表定位每个脉冲}{重点题型｜2016双沿、2021四沿；按实际边沿数区分}
+\src{E：2021 第6题，PDF 第15页；2016 第7题旧图 006.jpg 是较少边沿的结构，细分数应按实际门路统计。}
+\paragraph{题前必要知识}两路正交方波的先后次序给方向，上下沿的出现次数给细分数。单稳只把边沿变成窄脉冲，后级门电路再用另一路电平决定脉冲送往正向还是反向计数端。
+\subsection*{例 8-1：2021 四细分辨向（原题整理）}
+$A,B$ 相差 $90^\circ$，正向运动时 $A$ 领先 $B$。说明正向原理，画 $A,B$、边沿脉冲和两个计数输出。汇编第（2）、（3）问都写“正向”，本解答另补反向对照，标为讲解补充。
+\fig{assets/exam_p15_i1.png}{0.64}{2021 原图。四个单稳边沿脉冲经与或非门 $D_{G5},D_{G10}$ 分到两路，末级输出有反相圆点。}
+\paragraph{第一步：把一个周期分成四个跳变}从 $AB=00$ 开始，正向为 $00\to10\to11\to01\to00$。依次发生 $A\uparrow,B\uparrow,A\downarrow,B\downarrow$。每个跳变只允许对应单稳产生一枚短脉冲，脉宽应远小于相邻跳变间隔。
+\paragraph{第二步：为每个边沿写门控条件}用 $e_{A+},e_{A-},e_{B+},e_{B-}$ 表示正的内部边沿脉冲，正向与反向的内部有效脉冲为
+\begin{align*}
+P_+&=e_{A+}\overline B+e_{B+}A+e_{A-}B+e_{B-}\overline A,\\
+P_-&=e_{A+}B+e_{B+}\overline A+e_{A-}\overline B+e_{B-}A.
+\end{align*}
+加号表示逻辑或。按原图末级极性，$u_{o1}=\overline{P_+}$、$u_{o2}=\overline{P_-}$；因此被选中的输出产生向下窄脉冲，另一输出保持高。
+\begin{center}\begin{tabular}{@{}ccccc@{}}\toprule
+正向时刻 & 边沿 & 另一路 & 有效内部项 & 原图输出 \\\midrule
+$t_1$ & $A\uparrow$ & $B=0$ & $e_{A+}\overline B$ & $u_{o1}$ 低脉冲 \\
+$t_2$ & $B\uparrow$ & $A=1$ & $e_{B+}A$ & $u_{o1}$ 低脉冲 \\
+$t_3$ & $A\downarrow$ & $B=1$ & $e_{A-}B$ & $u_{o1}$ 低脉冲 \\
+$t_4$ & $B\downarrow$ & $A=0$ & $e_{B-}\overline A$ & $u_{o1}$ 低脉冲 \\\bottomrule
+\end{tabular}\end{center}
+\paragraph{画波形的可复用方法}先画四条竖虚线 $t_1\ldots t_4$；$A$ 在 $t_1$ 升、$t_3$ 降，$B$ 在 $t_2$ 升、$t_4$ 降；四个内部脉冲分别只出现在自己的虚线右侧。$u_{o1}$ 在四处各出现一次向下短脉冲，$u_{o2}$ 全程高。
+\fig{assets/quad_wave_78.pdf}{0.90}{依据原图计算重绘的正向时序；$eA+,eA-,eB+,eB-$ 为四个内部边沿脉冲，宽度为示意。}
+\paragraph{反向补充}反向从 $00$ 出发为 $00\to01\to11\to10\to00$。边沿依次为 $B\uparrow$、$A\uparrow$、$B\downarrow$、$A\downarrow$；有效项依次为 $e_{B+}\overline A$、$e_{A+}B$、$e_{B-}A$、$e_{A-}\overline B$，均送入 $P_-$。于是 $u_{o2}$ 四个低脉冲，$u_{o1}$ 保持高。
+\paragraph{检查与变化}每原始周期每方向都应恰好四个计数。若旧题只取一路的两个边沿，便只有二细分；不能看到“单稳”就一律写四细分。$W=20\,\mathrm{\mu m}$ 时四细分每计数 $5\,\mathrm{\mu m}$，正向 17 个、反向 6 个的净位移为 $(17-6)\times5=55\,\mathrm{\mu m}$。
+
+\topic{08-02}{电阻链二倍频：先列四路，再做异或}{重点题型｜2019、2024}
+\src{E：2024 第8题，第28页；2019 第8题，第8页。}
+\paragraph{题前必要知识}线性组合 $a\sin\theta+b\cos\theta$ 仍是正弦，但相位改变。等电阻中点产生两个输入的平均值；比较器把符号变成方波，异或把相差 $90^\circ$ 的方波组合为二倍频波。
+\subsection*{例 8-2：2024 电阻链二倍频（原题）}
+说明滞回比较器的优点；把图中 $N_1\ldots N_4$ 按过零比较器处理，画 1、2、3、4 的波形；$A,B$ 再接单稳四细分时求总细分数。
+\fig{assets/exam_p28_i1.png}{0.85}{2024 原图。第（2）问按过零比较，取 $U_R=0$ 并忽略滞回带，分析波形的理想零点。}
+\paragraph{第一步：写四个负端模拟信号}等阻链中点分别形成两端平均，故四路可写为
+\begin{align*}
+v_1&=E\sin\theta,&v_2&=\tfrac E2(\sin\theta+\cos\theta),\\
+v_3&=E\cos\theta,&v_4&=\tfrac E2(\cos\theta-\sin\theta).
+\end{align*}
+其相位分别为 $0^\circ,45^\circ,90^\circ,135^\circ$；中点幅值为 $E/\sqrt2$，过零比较只需它们的符号。
+\paragraph{第二步：读比较器极性}信号接负端、零参考接正端，所以 $v_j<0$ 时输出 $j=1$。在零交叉瞬间不强指定电平；每个开区间内的波形由下表唯一确定。
+\begin{center}\begin{tabular}{@{}ccc@{}}\toprule
+$\theta$ 区间 & 1234 & $AB=(1\oplus3)(2\oplus4)$ \\\midrule
+$0^\circ$--$45^\circ$ & 0000 & 00 \\
+$45^\circ$--$90^\circ$ & 0001 & 01 \\
+$90^\circ$--$135^\circ$ & 0011 & 11 \\
+$135^\circ$--$180^\circ$ & 0111 & 10 \\
+$180^\circ$--$225^\circ$ & 1111 & 00 \\
+$225^\circ$--$270^\circ$ & 1110 & 01 \\
+$270^\circ$--$315^\circ$ & 1100 & 11 \\
+$315^\circ$--$360^\circ$ & 1000 & 10 \\\bottomrule
+\end{tabular}\end{center}
+\fig{assets/chain_wave_78.pdf}{0.94}{依据上表计算重绘的六路波形。横轴为相位角（度），零交叉瞬间以左右区间的跳变连接。}
+\paragraph{第三步：数周期和边沿}$AB$ 的四状态序列在 $0^\circ$--$180^\circ$ 出现一次，在 $180^\circ$--$360^\circ$ 再出现一次，因此 $A,B$ 各完成两周期，仍相差四分之一新周期。后级每个新周期四计数，原周期合计 $2\times4=8$。
+\paragraph{滞回的回答}正反馈形成两门限，输入在同一门限附近的小噪声不易造成反复翻转，能减少抖动和伪计数；但过大的滞回与失调会改变过零相位，不能笼统说“消除所有干扰”。本问把它理想化为过零比较器，只用于求标称波形。
+\paragraph{同类变化}2019 同一题型先按图核对比较端和异或连接，再沿用状态表方法；若前级改五倍频，后接四细分即二十细分。此图 $AB$ 先变为 $01$，与 08-01 中人为规定的“$A$ 先升为正向”不同，是极性与方向命名差别，不影响总细分数。
+
+\topic{08-03}{微机量化细分：小角表号与全周期号分开}{重点题型｜2015、2018、2020、2023}
+\src{E：2023 第7题，第24页；2020 第8题，第12页；2018 第6题，第3页。旧图：2015 第7题，003.jpg。}
+\paragraph{题前必要知识}两路正余弦确定\textbf{周期内位置}，可逆计数器给\textbf{完整原始周期数}。必须先判象限/卦限，再反三角，最后量化；只用 $\arctan(u_1/u_2)$ 会丢掉半周甚至整象限。
+\fig{assets/exam_p12_i1.png}{0.69}{E 第12页原图：上支路计整周期与方向，下支路采样两路信号，计算周期内位置。}
+\subsection*{例 8-3：2023 400 细分（采用 E 版本原题）}
+光栅节距 $W=20\,\mathrm{\mu m}$，$u_1=-2.65\,\mathrm V$、$u_2=-1.33\,\mathrm V$，$M=400$，完整周期计数器读数 $N=8$。求卦限、角度与细分编号、光栅读数和最终位移。沿课程约定 $u_1=A\sin\theta$、$u_2=A\cos\theta$。
+\paragraph{第一步：符号定象限，绝对值定卦限}两者都负，处于第三象限；$|u_1|>|u_2|$，说明正弦绝对值大于余弦，位于 $225^\circ$--$270^\circ$，即第6卦限。
+\paragraph{第二步：用小比值算锐角}为使查表比值处于 $0$ 到 $1$，取
+\[
+r=\left|\frac{u_2}{u_1}\right|=\frac{1.33}{2.65}=0.5018868,
+\quad\psi=\arctan r=26.65147^\circ,
+\quad\theta_{\rm full}=270^\circ-\psi=243.34853^\circ.
+\]
+$\psi$ 是查小角表使用的角，不是第三象限的全相位。也可用 $\operatorname{atan2}(u_1,u_2)$ 并归一到 $[0,360^\circ)$，但考试仍应写出卦限依据。
+\needspace{13\baselineskip}
+\begin{samepage}
+\paragraph{第三步：明确两种编号，避免同叫 $k$}
+\begin{itemize}
+\item 全周期连续细分号 $\nu=M\theta_{\rm full}/360^\circ=270.387255$。本册取全周期向下量化 $k_{\rm full}=270$；本例最近整数也是 270。
+\item 按课程小角查表，表号 $k_{\rm tab}\approx M\psi/360^\circ=29.612745$，取最近表项为 30；第6卦限需还原为 $3M/4-k_{\rm tab}=300-30=270$。
+\end{itemize}
+若题目沿用课件将小角表号记为 $k$，应答 $k=30$，另给完整周期细分号 270；如果把 $k$ 定义成全周期号，则写 $k=270$。\textbf{必须写清所用定义，不能只报一个孤立数字。}
+\end{samepage}
+\paragraph{第四步：合成位移}
+每细分码步距 $W/M=0.05\,\mathrm{\mu m}$。光栅读数可写为完整周期数 $8$ 加周期内第270格，即 $8.675$ 个栅距；量化显示
+\[
+x_q=W\left(N+\frac{k_{\rm full}}M\right)
+=20\left(8+\frac{270}{400}\right)=173.50\,\mathrm{\mu m}.
+\]
+未量化的相位估计为
+\[
+x=20\left(8+\frac{243.34853}{360}\right)=173.51936\,\mathrm{\mu m}.
+\]
+这两个数分别回答量化显示与连续相位估计，不是相互矛盾的答案。
+\paragraph{版本说明}扫描汇编中的 2023 回忆版存在两路数值交换及细分数不同的版本。本例只使用 E 的 $(-2.65,-1.33),400,N=8$ 条件，不把另一版的角度或显示值混入。
+\subsection*{同类变化与快速检查}
+\begin{itemize}
+\item 2018 第6题：$(-0.57,-1)$、$M=200,N=10,W=20\,\mathrm{\mu m}$，位于第5卦限。全相位 $209.68314^\circ$，连续细分号 $116.49063$；向下或最近量化均为116，显示 $211.60\,\mathrm{\mu m}$。
+\item 2020 第8题：$(-1,0.5)$、$M=400,N=5$，第7卦限，全相位 $296.56505^\circ$。全周期连续号 $329.51672$；向下量化为329，显示 $5.8225$ 个周期；最近量化为330，显示 $5.825$ 个周期。原题未给节距，不能自行换成微米。
+\item 若计数器已经按\emph{细分脉冲}累计，位移直接为 $nW/M$；不能把它再当完整周期数放进 $NW$，否则倍数重复。
+\end{itemize}
+\subsection*{本章非重点补充：ROM 与跟踪细分}
+\src{《第八章第一部分2026学生.pdf》第13--17页；《第八章第二部分2026.pdf》。已核考研题未找到独立对应题，保留基础定位。}
+ROM 将两路 ADC 码组成地址，存储对应细分号。若约定高8位为余弦通道 $X$、低8位为正弦 $Y$，零偏均128，则先算 $x=X-128,y=Y-128$，再求相位。比如地址 A000H 对应 $(32,-128)$，全相位 $284.03624^\circ$；256细分的连续号201.9813，最近整数为202，截断则201。通道次序或取整规则不同，答案即不同。
+平衡补偿与相位跟踪用误差驱动反馈相位或反馈量，趋于平衡后从计数读出输入。要点是误差趋零、反馈比例及跟踪速度，不必在首轮背完整理论推导。细分数提高只缩小码步距；幅值不平衡、偏置、相位误差和噪声仍限制真实精度。
+\clearpage
+\subsection*{第8章小测：把计数与相位联系起来}
+\begin{enumerate}[label=\textbf{8-T\arabic*.}]
+\item \textbf{边沿辨向（补充练习）。}规定 $A$ 领先 $B$ 为正向。若从 $00$ 开始观测 $00\to01\to11\to10\to00$，写出四个边沿及另一通道电平，确定计数方向。$W=20\,\mathrm{\mu m}$，正向脉冲23个、反向7个，四细分后的净位移多少？
+\item \textbf{倍频与分辨率（补充练习）。}电阻链输出在一个原始周期内各完成5个正交周期，后接单稳四细分。求总细分数、$W=20\,\mathrm{\mu m}$ 时每计数步距、计数负37脉冲的位移。说明滞回太大可能造成什么问题。
+\item \textbf{量化细分（补充练习）。}$u_1=-1\,\mathrm V,u_2=1\,\mathrm V$，约定 $u_1=A\sin\theta,u_2=A\cos\theta$，$M=400,W=20\,\mathrm{\mu m},N=6$。求相位、全周期细分号、量化位移，并说明为何不能直接取 $\arctan(-1)=-45^\circ$ 代入不含归一化的显示公式。
+\end{enumerate}

@@ -1,0 +1,643 @@
+
+\documentclass[UTF8,a4paper,fontset=fandol]{ctexart}
+\usepackage{exam2024}
+\usepackage{graphicx}
+\usepackage[hidelinks,unicode,pdfencoding=auto]{hyperref}
+\usepackage{bookmark}
+\hypersetup{pdftitle={测控电路 806B 分章答案},pdfauthor={测控电路课程资料}}
+\graphicspath{{figures/}}
+\input{answer_macros.tex}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\raggedbottom
+\ExplSyntaxOn
+% Retain the template's item layout. Replace its scored section caption.
+\cs_set_protected:Npn \exam_section_heading:nnn #1#2#3 { #3\par\nobreak\vspace{3mm} }
+\ExplSyntaxOff
+\newcommand{\ChapterMark}[2]{%
+  \par\noindent\pdfbookmark[0]{第#1章\quad #2}{chapter.#1}%
+  {\heiti\bfseries 第#1章\quad #2}\par\nobreak}
+\newcommand{\BandwidthCross}[1]{%
+  \ChapterMark{2}{运算放大器}\noindent 带宽考查见第三章\hyperref[item.#1]{【#1】}第（3）问。\par\nobreak\vspace{4mm}}
+\newcommand{\Sub}[2]{\ExamSubquestion{#1}{#2}}
+\newcommand{\SetItem}[2]{\def\ItemAsset{#1}\phantomsection\label{item.#2}\ignorespaces}
+\newcommand{\Fig}[2]{%
+  \par\nobreak\smallskip\noindent\hbox to \linewidth{\hfil
+  \includegraphics[width=#2\linewidth,height=.50\textheight,keepaspectratio]{\ItemAsset-#1.png}\hfil}\par\smallskip}
+\newcommand{\Pair}[4]{%
+  \par\nobreak\smallskip\noindent\hbox to \linewidth{\hfil
+  \includegraphics[width=#2\linewidth]{\ItemAsset-#1.png}\hskip.025\linewidth
+  \includegraphics[width=#4\linewidth]{\ItemAsset-#3.png}\hfil}\par\smallskip}
+\newcommand{\CheckHead}[1]{%
+  \par\smallskip\noindent\rule{\linewidth}{0.35pt}\par\nobreak
+  {\heiti #1}\par\nobreak}
+\newcommand{\CheckText}[1]{\par{\small #1\par}}
+\newcommand{\IndexHead}[1]{%
+  \thispagestyle{fancy}\noindent{\heiti\bfseries\large #1}\par\vspace{3mm}}
+
+\begin{document}
+\begin{Exam}[title={测控电路 806B 分章答案},subtitle={2018--2023 年},header={天津大学 806B 测控电路 · 分章答案},show-summary=false,color=mono]
+\begin{ExamSection}[points=0,gap=6mm]{}{\BandwidthCross{6}\ChapterMark{3}{信号放大电路}}
+\ExamQuestion{\SetItem{a-2018-1}{1}原参考答案。\par\nobreak
+
+\DiffAnswer{R_2/R_1}{\dfrac{R_4}{R_3+R_4}\left(1+\dfrac{R_2}{R_1}\right)}{U_{i1}}{U_{i2}}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{补充：差模电压的方向按原答案取 uid=ui2-ui1。CMRR作为抑制能力通常取绝对值；分贝值为20lg|Kd/Kc|。}
+}
+\ExamQuestion{\SetItem{a-2018-2}{2}原参考答案。\par\nobreak
+
+\Sub{1}{各级输出及输入电流为}
+\Bootstrap
+\Sub{2}{当 $R_1=R_2$ 时，$R_i=\infty$。}
+}
+\ExamQuestion{\SetItem{a-2019-1}{3}原参考答案。\par\nobreak
+
+\Sub{1}{自举组合电路。}
+\Sub{2}{利用反馈抬升支路电位，减少从输入信号源索取的电流，从而提高输入阻抗。原解列式如下。}
+\Bootstrap
+取 $R_1=R_2$ 时，$R_i=\infty$。
+}
+\ExamQuestion{\SetItem{a-2019-3}{4}原参考答案。\par\nobreak
+
+\Sub{1}{输入级为两路同相放大器组成的双端输入、双端输出差动同相放大电路，输出级为基本差动放大电路。原解要求 $N_1$、$N_2$ 的共模抑制比相等。}
+\Sub{2}{两路输入级输出为}
+\[\begin{aligned}u_{o1}&=\left(1+\frac{R_1}{R_0}\right)u_{i1}-\frac{R_1}{R_0}u_{i2},\\
+u_{o2}&=\left(1+\frac{R_2}{R_0}\right)u_{i2}-\frac{R_2}{R_0}u_{i1}.\end{aligned}\]
+\Sub{3}{输出级与总输出的关系为}
+\[u_o=\frac{R_5}{R_3}(u_{o2}-u_{o1})=\left(1+\frac{R_1+R_2}{R_0}\right)\frac{R_5}{R_3}(u_{i2}-u_{i1}).\]
+\Sub{4}{总差模增益 $A_{D,\mathrm{IA}}=A_{D,\mathrm{DN}}A_{D,\mathrm{DA}}=\left(1+\dfrac{R_1+R_2}{R_0}\right)\dfrac{R_5}{R_3}$。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{补充：N1、N2宜有高输入阻抗、低失调与漂移，且共模误差特性匹配；原答案仅写“共模抑制比相等”不够完整。输出级负责差动转单端和进一步抑制共模。}
+}
+\ExamQuestion{\SetItem{a-2020-1}{5}原参考答案。\par\nobreak
+
+\Sub{1}{分别写出两级输出。}
+\[\begin{aligned}
+u_{o1}&=\left(1+\frac{R_2}{R_1}\right)u_{i1},\\
+u_o&=-\frac{R_4}{R_3}u_{o1}+\left(1+\frac{R_4}{R_3}\right)u_{i2}\\
+&=\left(1+\frac{R_4}{R_3}\right)u_{i2}-\frac{R_4}{R_3}\left(1+\frac{R_2}{R_1}\right)u_{i1}.
+\end{aligned}\]
+\Sub{2}{令 $u_{i1}=u_{\mathrm{CM}}-u_{\mathrm{DM}}/2$，$u_{i2}=u_{\mathrm{CM}}+u_{\mathrm{DM}}/2$，代入得到}
+\[u_o=\left(1-\frac{R_2R_4}{R_1R_3}\right)u_{\mathrm{CM}}
++\frac12\left(1+\frac{2R_4}{R_3}+\frac{R_2R_4}{R_1R_3}\right)u_{\mathrm{DM}}.\]
+取 $R_1/R_2=R_4/R_3$，则 $A_{\mathrm{CM}}=0$，$A_D=1+R_4/R_3$，且
+$u_o=(1+R_4/R_3)(u_{i2}-u_{i1})$。
+}
+\ExamQuestion{\SetItem{a-2020-2}{6}原参考答案。\par\nobreak
+
+\Sub{1}{原解给出 $R_{id}=2R_1$、$R_{ic}=(R_1+R_3)/2$。}
+\Sub{2}{对输入节点列式。}
+\[u_a=\frac{R_2}{R_1+R_2}u+\frac{R_1}{R_1+R_2}u_o,\qquad u_b=\frac{R_3}{R_1+R_3}u.\]
+由 $u_a=u_b$ 得 $u_o=(R_3-R_2)u/(R_1+R_3)$。当 $R_3=R$、$R_2=R(1+\delta)$ 时，
+\[u_o=-\frac{Ru}{R_1+R}\delta,\qquad \frac{u_o}{\delta}=-\frac{Ru}{R_1+R}.\]
+\Sub{3}{原解以 $f=f_t/A$ 和 $A=R\delta/(R_1+R)$ 求带宽。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：带宽必须由反馈系数求。输入电压源置零后\ensuremath{\beta}=R1/(R1+R2)，R1=R3=R、R2=R(1+\ensuremath{\delta})，因此fB\ensuremath{\approx}ft/(2+\ensuremath{\delta})，\ensuremath{\delta}很小时约ft/2。不能用桥路信号增益-\ensuremath{\delta}/2代替噪声增益。}
+\CheckText{原题第(1)问“共模/差模输入阻抗”的输入端定义不够明确。原答案采用常规差动放大器两输入端的定义给出Rid=2R1、Ric=(R1+R3)/2。若问图中激励源u端看到的阻抗，理想虚短可得Rin=(R1+R3)/2；应在作答时明确端口，避免把桥路激励端与运放双输入端混为一谈。}
+}
+\ExamQuestion{\SetItem{a-2021-1}{7}原参考答案。\par\nobreak
+
+\DiffAnswer{R_2/R_1}{\dfrac{R_4}{R_3+R_4}\left(1+\dfrac{R_2}{R_1}\right)}{U_{i1}}{U_{i2}}
+}
+\ExamQuestion{\SetItem{a-2021-2}{8}原参考答案。\par\nobreak
+
+\Sub{1}{时钟为高电平时，$S_{a1}$、$S_{a2}$ 导通，$S_{b1}$、$S_{b2}$ 断开。}
+\[\begin{aligned}
+U_{o2}&=a_2U_{os2}+a_{\mathrm{CM2}}U_{\mathrm{CM}}-a'_2U_{o2},\\
+U_{o2}=U_{C2}&=\frac{a_2U_{os2}+a_{\mathrm{CM2}}U_{\mathrm{CM}}}{1+a'_2}
+\approx\frac{a_2U_{os2}+a_{\mathrm{CM2}}U_{\mathrm{CM}}}{a'_2}.
+\end{aligned}\]
+\Sub{2}{时钟为低电平时，$S_{a1}$、$S_{a2}$ 断开，$S_{b1}$、$S_{b2}$ 导通。}
+\[\begin{aligned}
+U_{o2}&=a_2(U_i+U_{os2})+a_{\mathrm{CM2}}U_{\mathrm{CM}}-a'_2U_{C2}\approx a_2U_i,\\
+U_{o1}&=a_1(U_i+U_{os1})+a_{\mathrm{CM1}}U_{\mathrm{CM}}+a'_1U_{o2}\\
+&\approx(a_1+a'_1a_2)U_i+a_1U_{os1}+a_{\mathrm{CM1}}U_{\mathrm{CM}}.
+\end{aligned}\]
+按原解取 $a_1\approx a'_1$ 且 $a_2\gg1$，得
+\[U_{o1}\approx a_1a_2U_i+a_1U_{os1}+a_{\mathrm{CM1}}U_{\mathrm{CM}}.\]
+\Sub{3}{等效输入失调电压为 $U_{os}=U_{os1}/a_2$。增大 $a_2$ 可降低失调电压。}
+\[U_{\mathrm{OS,CM}}=\frac{a_{\mathrm{CM1}}U_{\mathrm{CM}}}{a_1a_2}
+=\frac{U_{\mathrm{CM}}}{a_2\mathrm{CMRR}_1}.\]
+增大 $a_2$ 或 $\mathrm{CMRR}_1$ 可降低等效输入共模失调误差。
+\Sub{4}{增益约为 $a_1a_2$，可提高 $a_1$ 或 $a_2$。共模抑制比约为 $a_2\mathrm{CMRR}_1$，可提高 $a_2$ 或 $\mathrm{CMRR}_1$。}
+}
+\ExamQuestion{\SetItem{a-2022-1}{9}原参考答案。\par\nobreak
+
+\Sub{1}{电桥的开路差压为}
+\[u_{ab}=\left(\frac{Z_4}{Z_2+Z_4}-\frac{Z_3}{Z_1+Z_3}\right)u=u_a-u_b=-u_b.\]
+\Sub{2}{按原解 $u_b=-u_{ab}$，代入参数得}
+\[u_o=\left(1+\frac{R_2}{R_1}\right)u_b=-\left(1+\frac{R_2}{R_1}\right)u_{ab}
+=\left(1+\frac{R_2}{R_1}\right)\frac{u}{4}\frac{\delta}{1+\delta/2}.\]
+}
+\ExamQuestion{\SetItem{a-2022-7}{10}原参考答案。\par\nobreak
+
+\Sub{1}{电路输出为 $u_o=(R_6R_2/R_4R_1)u_{i1}-(R_6/R_5)u_{i2}$。当 $R_2/R_1=R_4/R_5$ 时，$u_o=(R_6/R_5)(u_{i1}-u_{i2})$，故 $K_d=R_6/R_5=100$。}
+\Sub{2}{代入 $u_{i1}=u_{ic}+u_{id}/2$、$u_{i2}=u_{ic}-u_{id}/2$ 得}
+\[\begin{aligned}
+u_o&=\left(\frac{R_6R_2}{R_4R_1}-\frac{R_6}{R_5}\right)u_{ic}+\frac12\left(\frac{R_6R_2}{R_4R_1}+\frac{R_6}{R_5}\right)u_{id}\\
+&=\left[\frac{100(1+\varepsilon)}{(1-\varepsilon)^2}-\frac{100}{1+\varepsilon}\right]u_{ic}
++\frac12\left[\frac{100(1+\varepsilon)}{(1-\varepsilon)^2}+\frac{100}{1+\varepsilon}\right]u_{id}.
+\end{aligned}\]
+原解中共模输出和增益写为
+\[K_c=\frac{400\varepsilon}{(1-\varepsilon)^2(1+\varepsilon)}\approx0.4,\qquad
+u_{o,\mathrm{cm}}=K_cu_{ic}\approx0.4\,\mathrm V.\]
+\[\mathrm{CMRR}=\frac{K_d}{K_c}=\frac{1+\varepsilon^2}{4\varepsilon}\approx250.\]
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{题给 $\varepsilon=0.01$。原解的 $0.4\,\mathrm V$、$0.4$ 和 $250$ 相当于代入 $\varepsilon\approx0.001$。按题给值计算得}
+\CheckText{\[\begin{aligned}K_c&=\frac{400\varepsilon}{(1-\varepsilon)^2(1+\varepsilon)}=4.040808,\\u_{o,\mathrm{cm}}&=K_cu_{ic}=4.040808\,\mathrm V,\qquad K_d=101.030305,\\\mathrm{CMRR}&=\frac{1+\varepsilon^2}{4\varepsilon}=25.0025\quad (27.96\,\mathrm{dB}).\end{aligned}\]$\varepsilon=0$ 时 $K_d=100$。}
+}
+\ExamQuestion{\SetItem{a-2023-1}{11}原参考答案。\par\nobreak
+
+\par\noindent （1）、（2）原解将两段关于第一级的说明分别列在（1）、（2）。$R_1$、$R_2$ 对第一级共模抑制比无影响，第一级的共模抑制比由 $N_1$、$N_2$ 决定。
+\[\mathrm{CMRR}_{\mathrm{DN}}=\frac{\mathrm{CMRR}_{\mathrm{OA1}}\,\mathrm{CMRR}_{\mathrm{OA2}}}
+{\left|\mathrm{CMRR}_{\mathrm{OA1}}-\mathrm{CMRR}_{\mathrm{OA2}}\right|}.\]
+\Sub{3}{原解中仅因电阻失配而产生的第二级共模误差推导如下。}
+\DiffAnswer{R_5/R_3}{\dfrac{R_6}{R_4+R_6}\left(1+\dfrac{R_5}{R_3}\right)}{U_{o1}}{U_{o2}}
+此处 $\mathrm{CMRR}_R=K_d/K_c$。
+\Sub{4}{原解在此同时考虑失配和运放本身的共模抑制比，写为}
+\[\mathrm{CMRR}_{\mathrm{DA}}=\frac{\mathrm{CMRR}_R\,\mathrm{CMRR}_{\mathrm{OA3}}}
+{\mathrm{CMRR}_R+\mathrm{CMRR}_{\mathrm{OA3}}}.\]
+\Sub{5}{原解把总共模抑制比列为 $\mathrm{CMRR}_{\mathrm{IA}}=A_{D,\mathrm{DN}}\,\mathrm{CMRR}_{\mathrm{DA}}$，并认为与第一级共模抑制比无关。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案将四个小问错排成五项，并遗漏输入级有限共模抑制比对总CMRR的贡献。按课件3A第16～17页的等效误差模型，1/CMRR总\ensuremath{\approx}1/CMRR12+1/(Ad1·CMRR输出级)。}
+\CheckText{因此总CMRR与输入级CMRR及第二级电阻失配均有关。只有当输入级CMRR足够大、其误差可忽略时，才能近似CMRR总\ensuremath{\approx}Ad1·CMRR输出级。若各误差带符号，应代数求和后取绝对值；保守估计取误差幅值之和。原答案中仅电阻失配的第二级表达式对应题(2)，与运放误差合成对应题(3)。}
+}
+\ExamQuestion{\SetItem{a-2023-2}{12}原参考答案。\par\nobreak
+
+\Fig{1}{.61}
+\Sub{1}{取 $\Delta R=R\delta$。桥路差压与输出为}
+\[\begin{aligned}
+u_{ab}&=\left(\frac{R+\Delta R}{2R+\Delta R}-\frac12\right)u
+=\left(\frac{1+\delta}{2+\delta}-\frac12\right)u=u_a,\\
+u_o&=\left(1+\frac{R_2}{R_1}\right)u_a
+=\left(1+\frac{R_2}{R_1}\right)\frac{\delta u}{4+2\delta}.
+\end{aligned}\]
+\Sub{2}{原解认为增益与桥路电阻无关。}
+\Sub{3}{输出与桥臂电阻相对变化率 $\delta$ 为非线性关系。$|\delta|\ll1$ 时可近似为线性。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{补充：uo=(1+R2/R1)·[\ensuremath{\delta}/(4+2\ensuremath{\delta})]·u。固定\ensuremath{\delta}时，桥臂公共标称电阻R约去；固定绝对变化\ensuremath{\Delta}R时，\ensuremath{\delta}=\ensuremath{\Delta}R/R，R仍会影响输出。只有|\ensuremath{\delta}|\ensuremath{\ll}1时才近似线性。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{4}{调制解调}}
+\ExamQuestion{\SetItem{a-2018-3}{13}原参考答案。\par\nobreak
+
+\Sub{1}{当 $U_c=1$ 时，$\overline U_c=0$，$V_1$ 导通、$V_2$ 截止，}
+\[ U_o=-\frac{R_6}{R_2+R_3}u_s=-u_s. \]
+当 $\overline U_c=1$、$U_c=0$ 时，$V_1$ 截止、$V_2$ 导通，输出为
+\[ U_o=\frac{R_5}{R_1+R_4+R_5}\left(1+\frac{R_6}{R_3}\right)u_s=u_s. \]
+$u_s$ 与 $U_c$ 同相时 $U_o=-|u_s|$，反相时 $U_o=|u_s|$。
+\Fig{1}{.66}
+\Sub{2}{开关式全波相敏检波电路，用于相敏检波。}
+\CheckHead{本次复核}
+\CheckText{原PDF第30页第二个状态印有 $\overline U_c$ 的反相横线，故两种控制状态分别为 $U_c=1$ 和 $U_c=0$。第二状态的输出表达式在系数后补乘 $u_s$。同相参考得到负全波。}
+}
+\ExamQuestion{\SetItem{a-2018-4}{14}原参考答案。\par\nobreak
+
+原参考答案的时间常数条件和电容范围如下。
+\Fig{1}{.30}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案把频率、时间常数倒数和电容范围混排，量纲不一致。正确的时间常数条件为1/\ensuremath{\omega}c\ensuremath{\ll}RL·C2\ensuremath{\ll}1/\ensuremath{\Omega}。}
+\CheckText{代入fc=100 kHz、fm=1 kHz：1.59\ensuremath{\times}$10^{-6}$/RL\ensuremath{\ll}C2\ensuremath{\ll}1.59\ensuremath{\times}$10^{-4}$/RL（RL以\ensuremath{\Omega}计，C以F计）。若采用教材的周期近似，则为$10^{-5}$/RL\ensuremath{\ll}C2\ensuremath{\ll}$10^{-3}$/RL；两种写法均是宽松设计条件，不能当精确边界。题干未给出RL数值，不能唯一求出电容数值范围。}
+}
+\ExamQuestion{\SetItem{a-2019-4}{15}原参考答案。\par\nobreak
+
+\Sub{1}{高输入阻抗线性全波整流电路，实现全波检波。取 $R_1=R_2=R_3=R_4/2$。}
+当 $u_s>0$ 时，$\mathrm{VD}_1$ 导通、$\mathrm{VD}_2$ 截止，
+\[u_o=\left(1+\frac{R_4}{R_2+R_3}\right)u_s-\frac{R_4}{R_2+R_3}u_s=u_s.\]
+当 $u_s<0$ 时，$\mathrm{VD}_1$ 截止、$\mathrm{VD}_2$ 导通，
+\[u_A=\left(1+\frac{R_2}{R_1}\right)u_s=2u_s,\qquad
+u_o=\left(1+\frac{R_4}{R_3}\right)u_s-\frac{R_4}{R_3}u_A=-u_s.\]
+所以 $u_o=|u_s|$。
+\Sub{2}{两种状态的原等效电路图。}
+\Fig{1}{.67}
+\Sub{3}{原解中的输出波形。}
+\Fig{2}{.40}
+}
+\ExamQuestion{\SetItem{a-2020-3}{16}原参考答案。\par\nobreak
+
+\Sub{1}{前者为全波精密检波电路，后者为精密整流型相敏检波电路。}
+\Sub{2}{全波精密检波电路。}
+当 $u_s<0$，$\mathrm{VD}_2$ 导通、$\mathrm{VD}_1$ 截止：
+\[u_A=-\frac{R_2}{R_1}u_s,\qquad
+u_o=\left(\frac{R_4R_2}{R_3R_1}-\frac{R_4}{R'_3}\right)u_s=\frac{R_4}{2R_3}u_s.\]
+当 $u_s>0$，$\mathrm{VD}_1$ 导通、$\mathrm{VD}_2$ 截止：
+\[u_A=0,\qquad u_o=-\frac{R_4}{R'_3}u_s=-\frac{R_4}{2R_3}u_s.\]
+所以 $u_o=-\dfrac{R_4}{2R_3}|u_s|$。对精密整流型相敏检波电路，
+\PSD
+\Sub{3}{精密整流型相敏检波电路能检频、鉴相，抗干扰能力更强。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{补充：原答案中的绝对值符号在原稿较细，读式时应结合分段式判断：第一图为负全波整流；第二图受参考控制，输出正负不能只由us极性决定。}
+}
+\ExamQuestion{\SetItem{a-2021-3}{17}原参考答案。\par\nobreak
+
+\Sub{1}{包络检波电路。}
+\Sub{2}{当 $u_s>0$ 时，$\mathrm{VD}_1$、$\mathrm{VD}_4$ 导通，$\mathrm{VD}_2$、$\mathrm{VD}_3$ 截止，$u_o=u_s$。当 $u_s<0$ 时，$\mathrm{VD}_2$、$\mathrm{VD}_3$ 导通，$\mathrm{VD}_1$、$\mathrm{VD}_4$ 截止，$u_o=-R_4u_s/R_1=-u_s$。}
+\Sub{3}{$N_1$ 构成反相放大器，$N_2$ 构成电压跟随器。}
+\Sub{4}{原解绘出了 $u_s$ 和 $u_o$。}
+\Fig{1}{.42}
+\CheckHead{本次复核}
+\CheckText{原解仅画 $u_s$ 和 $u_o$。题图未标出 $u_1$、$u_2$ 两个测点，对应波形需先约定测点及二极管模型。}
+}
+\ExamQuestion{\SetItem{a-2022-4}{18}原参考答案。\par\nobreak
+
+\Sub{1}{开关式全波相敏检波电路。}
+\Sub{2}{图 a 中 $U_C=1$ 时，$V$ 导通，$u_o=(1+R/R)u_s-(R/R)u_s=u_s$。$U_C=0$ 时，$V$ 截止，$u_o=-(R/R)u_s=-u_s$。}
+图 b 中 $U_C=1$、$\overline U_C=0$ 时，$V_1$ 导通、$V_2$ 截止，
+\[u_o=-\frac{R_6}{R_2+R_3}u_s=-u_s.\]
+$U_C=0$、$\overline U_C=1$ 时，$V_1$ 截止、$V_2$ 导通，
+\[u_o=\left(1+\frac{R_6}{R_3}\right)\frac{R_5}{R_1+R_4+R_5}u_s=u_s.\]
+原解末句写 $U_C$ 与 $u_s$ 同相时 $u_o=|u_s|$、反相时 $u_o=-|u_s|$。
+\Sub{3}{原解波形。}
+\Fig{1}{.72}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案把两电路同相参考时的输出极性合并叙述，容易造成错误。图a：Uc=1时uo=us，Uc=0时uo=-us；图b恰相反，Uc=1时uo=-us，Uc=0时uo=us。故同相参考下图a输出+|us|，图b输出-|us|；相反参考时各自反号。}
+}
+\ExamQuestion{\SetItem{a-2023-5}{19}原参考答案。\par\nobreak
+
+\Sub{1}{精密整流型相敏检波电路。}
+\Sub{2}{按两种开关状态求电压。}
+\PSD
+\Sub{3}{原解含两种情况下的 $u_s$ 与 $u_o$ 波形。}
+\Fig{1}{.74}
+\Sub{4}{全波精密检波电路，原解指出它无法进行相敏检波，缺少相应的检频、鉴相能力。}
+\CheckHead{本次复核}
+\CheckText{原题末问重复编号（3），本册依原解顺序排作（4）。第（3）问原解未画 $u_A$，可据第（2）问分段关系补画：当 $V_2$ 导通时 $u_A=-(R_2/R_1)u_s$，当 $V_1$ 导通时 $u_A=0$。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{5}{信号分离电路}}
+\ExamQuestion{\SetItem{a-2018-5}{20}原参考答案。\par\nobreak
+
+\Sub{1}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$，列式并求传递函数。}
+\SKEquations
+\Sub{2}{固有频率 $f_0=\omega_0/(2\pi)$，品质因数 $Q=1/\alpha$。}
+\SKQ
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案中“UP=UN=R/(R+R0)”漏乘输出电压Uo，正确为UP=UN=Uo·R/(R+R0)。其后给出的标准二阶传递函数可由正确节点式得到。}
+}
+\ExamQuestion{\SetItem{a-2019-5}{21}原参考答案。\par\nobreak
+
+\Sub{1}{压控电压源型低通滤波器。}
+\Sub{2}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$，列式并求传递函数。}
+\SKEquations
+\Sub{3}{$f_0=\omega_0/(2\pi)$，阻尼系数 $\alpha=1/Q$。}
+\SKQ
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：节点式UP=UN=R/(R+R0)漏乘Uo，应为UP=UN=Uo·R/(R+R0)。本题R1=R2=R、C1=C2=C时，\ensuremath{\omega}0=1/(RC)、Kp=1+R0/R、Q=1/(3-Kp)，稳定条件为Kp\ensuremath{<}3。}
+}
+\ExamQuestion{\SetItem{a-2020-4}{22}原参考答案。\par\nobreak
+
+\Sub{1}{压控电压源型。}
+\Sub{2}{低通滤波器。}
+\Sub{3}{$Y_1$、$Y_2$ 选 $R$，$Y_4$ 开路，$Y_3$、$Y_5$ 选 $C$。}
+}
+\ExamQuestion{\SetItem{a-2021-4}{23}原参考答案。\par\nobreak
+
+\Sub{1}{压控电压源型低通滤波器。}
+\Sub{2}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$，列式并求解。}
+\SKEquations
+\SKQ
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案节点式UP=UN=R/(R+R0)漏乘输出Uo，应为UP=UN=Uo·R/(R+R0)。后续标准二阶式仍按正确节点方程理解。}
+}
+\ExamQuestion{\SetItem{a-2022-3}{24}原参考答案。\par\nobreak
+
+\Sub{1}{压控电压源型低通滤波器。}
+\Sub{2}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$。原解列通式如下。}
+\SKEquations
+\SKQ
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{原解的节点式漏乘 $U_o$，应为 $U_P=U_N=U_o R/(R+R_0)$。代入题给参数，有}
+\CheckText{\[\begin{gathered}K_p=1.59,\quad RC=0.0159\,\mathrm s,\quad Q=0.709220,\\\omega_0=62.8931\,\mathrm{rad/s},\quad f_0=10.0097\,\mathrm{Hz},\\H(s)=\frac{1.59}{0.00025281s^2+0.022419s+1}.\end{gathered}\]$f_0$ 为固有频率，精确的 $-3\,\mathrm{dB}$ 截止频率须按幅频特性计算。}
+}
+\ExamQuestion{\SetItem{a-2023-3}{25}原参考答案。\par\nobreak
+
+\Sub{1}{无限增益多路反馈型二阶低通滤波器。}
+\Sub{2}{原解列出节点关系如下。}
+\[\begin{cases}
+\dfrac{u_i-u_1}{R_1}=sC_1u_i+\dfrac{u_1-u_N}{R_2}+\dfrac{u_1-u_o}{R_3},\\[5pt]
+u_P=u_N=0,\qquad \dfrac{u_1}{R_2}=-sC_2u_o.
+\end{cases}\]
+\[H(s)=\frac{u_o}{u_i}=\frac{K_p\omega_0^2}{s^2+\alpha\omega_0s+\omega_0^2},\qquad K_p=-\frac{R_3}{R_1}.\]
+\[\omega_0=\frac{1}{\sqrt{R_2R_3C_1C_2}},\qquad
+\alpha\omega_0=\frac1{C_1}\left(\frac1{R_1}+\frac1{R_2}+\frac1{R_3}\right).\]
+\Sub{3}{原解写 $f_0=1/(2\pi C_fR_f)$，且 $Q=1/\alpha=\omega_0/(\alpha\omega_0)$。}
+\[Q=\frac{\sqrt{C_1/C_2}}{\dfrac{\sqrt{R_2R_3}}{R_1}+\sqrt{R_3/R_2}+\sqrt{R_2/R_3}}.\]
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：一般固有频率应为f0=1/[2\ensuremath{\pi}\ensuremath{\sqrt{\vphantom x}}(R2R3C1C2)]。原答案直接写1/(2\ensuremath{\pi}CfRf)只在相应电阻、电容取等值时成立，而题干未给这个条件。Q=\ensuremath{\sqrt{\vphantom x}}(R2R3C1C2)/[C2(R2+R3+R2R3/R1)]，与标准式系数对应。}
+\CheckHead{本次复核}
+\CheckText{原解首行把 $C_1$ 支路电压写作 $u_i$。图中电容接于节点 1 与地之间，该支路电流应为 $sC_1u_1$。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{6}{信号运算电路}}
+\ExamQuestion{\SetItem{a-2018-8}{26}原参考答案。\par\nobreak
+
+\PIOriginal
+\Fig{1}{.40}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{补充：采用原图前半周期ui=+2 V。令t以秒计，0\ensuremath{\le}t\ensuremath{<}0.01：uo=-2-200t V；0.01\ensuremath{\le}t\ensuremath{<}0.02：uo=200t-2 V。故输出由-2降至-4 V，在10 ms处跃至0 V，再升至+2 V；20 ms处跃回-2 V，周期重复。比例项可跳变，电容电压连续。}
+}
+\ExamQuestion{\SetItem{a-2019-6}{27}原参考答案。\par\nobreak
+
+\[u_{o1}=-R_1 I_C=-R_1\frac{\mathrm dQ_C}{\mathrm dt}
+=-R_1C_1\frac{\mathrm du_i(t)}{\mathrm dt},\qquad
+u_o=-u_{C2}=-\frac{1}{R_2C_2}\int_0^t u_{o1}(\tau)\,\mathrm d\tau.\]
+\Pair{1}{.48}{2}{.44}
+}
+\ExamQuestion{\SetItem{a-2020-5}{28}原参考答案。\par\nobreak
+
+原解取 $R_1=R_3=10\,\mathrm{k}\Omega$，$R_2=R_4=20\,\mathrm{k}\Omega$。原电路图如下。
+\Fig{1}{.53}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案给出的单运放差动电路若取两组输入电阻10 k\ensuremath{\Omega}、反馈及同相下臂电阻20 k\ensuremath{\Omega}，按原图输入位置会得到2(ui2-ui1)，幅值和方向均不满足题定单位减法。可把四个对应电阻均取10 k\ensuremath{\Omega}（或均取20 k\ensuremath{\Omega}），将ui1接同相分压输入、ui2接反相输入，即uo=ui1-ui2。}
+}
+\ExamQuestion{\SetItem{a-2021-8}{29}原参考答案。\par\nobreak
+
+原解给出的阻值关系为
+\[\begin{gathered}
+R_1=2R_F,\qquad R_2=\frac{R_F}{4},\qquad R_p=R_1\parallel R_2\parallel R_F=\frac{R_F}{7},\\
+\frac{R_5}{R_4}=\frac{29}{25},\qquad R_6=R_4\parallel R_5.
+\end{gathered}\]
+\[\begin{aligned}
+u_{o1}&=\left(1+\frac{R_5}{R_4}\right)u_{i3},\\
+u_o&=-\frac{R_F}{R_1}u_{i1}-\frac{R_F}{R_2}u_{i2}+\left(1+\frac{R_F}{R_1\parallel R_2}\right)u_{o1}.
+\end{aligned}\]
+原解写出的结果为 $u_o=-0.5u_{i1}-4u_{i2}+6u_{i3}$。
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：题目要求uo=-4ui1-0.5ui2+6ui3，原答案将ui1、ui2的系数对调，且其中同相增益配置也不满足目标。}
+\CheckText{一种正确两运放实现：首级将ui3同相放大12/11倍（接地电阻110 k\ensuremath{\Omega}、反馈10 k\ensuremath{\Omega}）；次级ui1经10 k\ensuremath{\Omega}、ui2经80 k\ensuremath{\Omega}接反相端，反馈Rf=40 k\ensuremath{\Omega}，同相端接首级输出。次级噪声增益为1+40/10+40/80=5.5，故正项5.5\ensuremath{\times}12/11=6，负项分别-4和-0.5。}
+\CheckHead{本次复核}
+\CheckText{原解给出 $R_p=R_F/7$。若使用其所列的 $R_1=2R_F$、$R_2=R_F/4$，三者的并联值应为 $2R_F/11$。}
+}
+\ExamQuestion{\SetItem{a-2022-2}{30}原参考答案。\par\nobreak
+
+\PIOriginal
+\Fig{1}{.40}
+\CheckHead{本次复核}
+\CheckText{更正旧合订本的数值说明。原题周期为 $10\,\mathrm{ms}$，$R_1=R_2=5\,\mathrm{k}\Omega$，故 $R_1C=5\,\mathrm{ms}$。}
+\CheckText{按原图以 $+2\,\mathrm V$ 开始，令 $t$ 以秒计，第一周期有\[u_o(t)=\begin{cases}-2-400t,&0\le t<0.005,\\400t-2,&0.005\le t<0.010.\end{cases}\]输出在 $5\,\mathrm{ms}$ 处从 $-4$ 跳至 $0\,\mathrm V$，在 $10\,\mathrm{ms}$ 处从 $+2$ 跳回 $-2\,\mathrm V$。原解的波形幅度正确，横轴按本题周期标注。}
+}
+\ExamQuestion{\SetItem{a-2022-8}{31}原参考答案。\par\nobreak
+
+原解选择参数满足
+\[\begin{gathered}
+\frac{R_F}{R_1}=3,\qquad\frac{R_F}{R_2}=0.5,\qquad
+\frac{R}{R_3+R}\left(1+\frac{R_F}{R_1\parallel R_2}\right)=4,\\
+R_3\parallel R=R_1\parallel R_2\parallel R_F.
+\end{gathered}\]
+令 $R_F=120\,\mathrm{k}\Omega$，则 $R_1=40\,\mathrm{k}\Omega$、$R_2=240\,\mathrm{k}\Omega$、$R_3=30\,\mathrm{k}\Omega$、$R=240\,\mathrm{k}\Omega$。
+\Fig{1}{.48}
+}
+\ExamQuestion{\SetItem{a-2023-4}{32}原参考答案。\par\nobreak
+
+\Sub{1}{两种传递函数为}
+\[H_a(s)=-RCs,\qquad H_b(s)=-\frac{RCs}{(1+R_1Cs)(1+RC_1s)}.\]
+\Sub{2}{原解认为纯微分不能克服静差，因此实用中需加入比例运算构成比例微分电路。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{补充解析：原答案“微分不能克服静差”是控制环节层面的说明，未充分回答a为什么不实用。理想微分器增益随频率无限增大，放大高频噪声；输入容抗趋零，且实际运放相位滞后使稳定性恶化。图b通过R1、C1限制高频增益，在指定低频范围近似微分，改善噪声和稳定性。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{7}{信号转换电路}}
+\ExamQuestion{\SetItem{a-2018-7}{33}原参考答案。\par\nobreak
+
+\Sub{1}{该电路为积分复原式 $V/f$ 转换电路，由积分器、比较器和积分复原开关组成。}
+\VFThreshold
+\VFProcess
+\Sub{2}{积分、复位时间及输出频率。}
+\VFTimes
+\CheckHead{本次复核}
+\CheckText{复核说明：原PDF第33页的平均放电电流与复位时间都印有绝对值，计算时取正值。旧合订本此处关于符号的勘误不适用。}
+}
+\ExamQuestion{\SetItem{a-2019-2}{34}原参考答案。\par\nobreak
+
+\DACCurrent
+\[U_o=-I_oR_1=-20\left(\frac12+\frac{1}{2^2}+\frac{1}{2^5}+\frac{1}{2^6}\right)\,\mathrm V
+\approx-15.94\,\mathrm V.\]
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{校核：110011\ensuremath{{}_2}=51，uo=-(R1/R)UR·51/64=-20\ensuremath{\times}51/64=-15.9375 V，原答案四舍五入为-15.94 V。此为理想运放结果；题目未给供电与摆幅，不能另行假定饱和电压。}
+}
+\ExamQuestion{\SetItem{a-2019-7}{35}原参考答案。\par\nobreak
+
+\Sub{1}{工作过程。}
+\ChargeProcess
+\Sub{2}{主要由积分器 $N_1$、过零比较器 $N_2$、单稳定时器和恒流源组成。电荷平衡消除了积分复原时间引起的非线性误差，提高了转换线性度。}
+\Sub{3}{输出频率。}
+\ChargeEquations
+}
+\ExamQuestion{\SetItem{a-2020-6}{36}原参考答案。\par\nobreak
+
+\Sub{1}{最大转换时间 $T_{\max}=2(3000+1)T_{CP}=2(3000+1)/f_{CP}=300.1\,\mathrm{ms}$。}
+\Sub{2}{输入电压 $U_{i,\mathrm{av}}=(N_2/N_1)U_R\approx2.5\,\mathrm V$。}
+\Sub{3}{输出计数 $N_2=(N_1/U_R)U_{i,\mathrm{av}}\approx1260$。}
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{计数约定说明：若定时积分为N1=3000个时钟周期，则T1=150 ms、Tmax=300 ms；N2=750对应Ui=2.5 V，Ui=4.2 V对应N2=1260。}
+\CheckText{原答案按0～3000共3001个状态计时，给Tmax=300.1 ms。若严格采用N1=3001，则750计数对应2.49917 V，4.2 V对应1260.42个周期，最终按计数逻辑取整数。两种口径须统一，题目未明确溢出计数规则。}
+}
+\ExamQuestion{\SetItem{a-2020-7}{37}原参考答案。\par\nobreak
+
+\Sub{1}{每输入一个负脉冲，$I_s$ 对 $C_L$ 充电一次。充电时间等于 $u_{C_t}$ 从零升到 $2U/3$ 的时间。RS 触发器复位期间，$C_L$ 向 $R_L$ 放电。}
+\[t_1=R_tC_t\ln3\approx1.1R_tC_t,\qquad Q_s=I_s t_1=\frac{1.9t_1}{R_s}.\]
+\Sub{2}{$R_L$ 一个周期消耗的电量为 $Q_R=i_LT_i=(u_o/R_L)T_i$。}
+\Sub{3}{由 $Q_s=Q_R$ 得输出平均电压}
+\[u_o=\frac{1.9t_1R_L}{T_iR_s}\approx2.09\frac{R_L}{R_s}R_tC_tf_i.\]
+}
+\ExamQuestion{\SetItem{a-2021-5}{38}原参考答案。\par\nobreak
+
+\Sub{1}{电路的工作原理。}
+\ChargeProcess
+\Sub{2}{原解波形。}
+\Fig{1}{.62}
+\Sub{3}{由电荷平衡计算频率。}
+\ChargeEquations
+\Sub{4}{电荷平衡式电路消除了由积分复原时间引起的非线性误差，提高了转换线性度。}
+}
+\ExamQuestion{\SetItem{a-2021-7}{39}原参考答案。\par\nobreak
+
+\DACCurrent
+\[U_o=-I_oR_1=-10\left(\frac12+\frac{1}{2^2}+\frac{1}{2^4}+\frac{1}{2^6}+\frac{1}{2^8}\right)\,\mathrm V
+\approx-8.32\,\mathrm V.\]
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{条件缺失：题干及题图只给UR符号，没有给参考电压数值。11010101\ensuremath{{}_2}=213，因此uo=-2UR\ensuremath{\times}213/256=-1.6640625UR。原答案-8.32 V隐含UR=5 V；仅在补充该条件后才能写此数值。}
+}
+\ExamQuestion{\SetItem{a-2022-5}{40}原参考答案。\par\nobreak
+
+\Sub{1}{$N_2$ 组成的滞回比较器的门限电平如下。}
+\VFThreshold
+\Sub{2}{工作过程与输出频率。}
+\VFProcess
+\VFTimes
+\CheckHead{本次复核}
+\CheckText{复核说明：原PDF第55页的放电电流与复位时间印有绝对值。计算周期时取 $T_2=C(U_1-U_2)/|I|$，快速复位近似为 $f\approx u_i/[R_1C(U_1-U_2)]$。}
+}
+\ExamQuestion{\SetItem{a-2022-6}{41}原参考答案。\par\nobreak
+
+各支路电流为 $I_1=U_Rd_1/R$、$I_2=U_Rd_2/(2R)$、$I_3=U_Rd_3/(4R)$，依此类推。
+\[I_o=\frac{2U_R}{R}\sum_{i=1}^{n}d_i2^{-i},\qquad
+U_o=-I_oR_1=-\frac{2U_RR_1}{R}\sum_{i=1}^{n}d_i2^{-i}=-3.125\,\mathrm V.\]
+}
+\ExamQuestion{\SetItem{a-2023-6}{42}原参考答案。\par\nobreak
+
+原解给出的逐次比较记录如下（勘误见下）。
+\begin{center}
+\begin{tabular}{llll}
+\hline
+试探码 & 原解计算式 & 原解记录的关系 & 判定 \\
+\hline
+100000 & $0.05\times2^6=3.2$ & $U_s<U_i$ & $D_5=0$ \\
+010000 & $0.05\times2^5=1.6$ & $U_s>U_i$ & $D_4=1$ \\
+011000 & $0.05(2^5+2^4)=2.4$ & $U_s<U_i$ & $D_3=0$ \\
+010100 & $0.05(2^5+2^3)=2.0$ & $U_s<U_i$ & $D_2=1$ \\
+010110 & $0.05(2^5+2^3+2^2)=2.2$ & $U_s<U_i$ & $D_1=1$ \\
+010111 & $0.05(2^5+2^3+2^2+2)=2.3$ & $U_s=U_i$ & $D_0=1$ \\
+\hline
+\end{tabular}
+\end{center}
+原解给出的结果为 $010111$。
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：原答案把六位DAC最高位写成0.05\ensuremath{\times}$2^{6}$，位权整体错移一位，且多处比较号与数值矛盾。正确最高位是0.05\ensuremath{\times}$2^{5}$=1.6 V。}
+\CheckText{逐次比较：100000\ensuremath{\to}1.60 V\ensuremath{\le}2.30，保留；110000\ensuremath{\to}2.40 V\ensuremath{>}2.30，清除本位；101000\ensuremath{\to}2.00 V\ensuremath{\le}2.30，保留；101100\ensuremath{\to}2.20 V\ensuremath{\le}2.30，保留；101110\ensuremath{\to}2.30 V，保留；101111\ensuremath{\to}2.35 V\ensuremath{>}2.30，清除本位。最终101110\ensuremath{{}_2}=46，46\ensuremath{\times}0.05=2.30 V。}
+}
+\ExamQuestion{\SetItem{a-2023-8}{43}原参考答案。\par\nobreak
+
+\Fig{1}{.74}
+原解按图示的比较器和 JFET 状态计算。当 $u_1<u_2$，$u_N<u_P$，$Q$ 截止，$V$ 导通，有 $u_o=-(R_3/R_1)u_i=-2u_i$。
+当 $u_1>u_2$，$u_N>u_P$，$Q$ 导通，$V$ 截止，有
+\[u_o=-\frac{R_3}{R_1}u_i+\left(1+\frac{R_3}{R_1\parallel R_2}\right)u_i=2u_i.\]
+取 $R_2=R_3=2R_1$。
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{型号与条件说明：原答案画的是311，题目指定339，不能照搬311的输出发射极接线。339须采用其开集电极输出并配置上拉，按电源与输入范围安排V1、V2。}
+\CheckText{可沿用“反相端三电阻+同相端受JFET控制”的增益网络：令反馈R3=2R1、反相端接地R2=2R1，则JFET导通把同相端拉至零时uo=-2ui；截止时同相端近似ui，uo=-2ui+(1+2+1)ui=2ui。需使V1\ensuremath{>}V2时输出下拉产生足够负的栅源电压而关断n-JFET；V1\ensuremath{<}V2时上拉/钳位使其导通。}
+\CheckText{题干未给JFET夹断电压、信号幅度及供电，无法唯一指定上拉与栅极保护电阻；设计时要保证关断态VGS低于夹断门限，并避免导通时栅结正向导通。原答案的理想开关增益关系可用，接口不能直接视为完整339实现。}
+}
+\end{ExamSection}
+\begin{ExamSection}[points=0,gap=6mm]{}{\ChapterMark{8}{信号细分与辨向电路}}
+\ExamQuestion{\SetItem{a-2018-6}{44}原参考答案。\par\nobreak
+
+由 $u_2<u_1<0$ 知处于第五卦限。原解计算为
+\[\tan\theta=\left|\frac{u_1}{u_2}\right|=0.57,\qquad
+\theta=\arctan(0.57)=29.98^\circ.\]
+由 $k/200=\theta/360^\circ$ 得 $k=16.66$，取 $k=17$，光栅读数 $x=k+100=117$。
+\[L=(117+10\times200)\frac{0.02}{200}\,\mathrm{mm}=0.2117\,\mathrm{mm}.\]
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：atan(0.57)=29.6831\ensuremath{{}^\circ}，不是原答案的29.98\ensuremath{{}^\circ}。按课件最近值量化，k=round(200\ensuremath{\times}29.6831/360)=16；第5卦限读数x=100+16=116。总计数=2116，测量值=2116\ensuremath{\times}20/200 \ensuremath{\mu}m=211.6 \ensuremath{\mu}m=0.2116 mm。}
+\CheckText{原答案117及0.2117 mm由反正切计算误差引起。此处采用最近整数；若输入电压只是粗略测量值，实际量化可能受测量误差影响。}
+}
+\ExamQuestion{\SetItem{a-2019-8}{45}原参考答案。\par\nobreak
+
+\Sub{1}{抗噪声干扰、消除抖动，避免振铃。}
+\Sub{2}{各路输出波形如原图所示。}
+\Fig{1}{.52}
+\Sub{3}{实现 8 细分。}
+}
+\ExamQuestion{\SetItem{a-2020-8}{46}原参考答案。\par\nobreak
+
+\Sub{1}{一个周期分为八个卦限，每个卦限 50 细分。原解按卦限给出 $x$ 为}
+\[\begin{array}{c|cccc} \text{卦限}&1&2&3&4\\ \hline
+x&k&100-k&100+k&200-k\\[3pt]
+\text{卦限}&5&6&7&8\\ \hline x&200+k&300-k&300+k&400-k\end{array}\]
+\Sub{2}{由 $u_{i1}<0<u_{i2}$ 得当前位于第七卦限。原解计算为}
+\[\tan\theta=\left|\frac{u_1}{u_2}\right|=0.5,\qquad
+\theta=\arctan(0.5)=26.57^\circ,\qquad k=\frac{400\theta}{360^\circ}=29.52.\]
+取 $k=30$，得 $x=300+30=330$。显示读数 $5\times400+330=2330$。
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：第7卦限计算应使用cot局部角，或直接使用小/大绝对值比0.5。原答案写|u1/u2|=0.5与给定u1=-1、u2=0.5不符；应写|u2/u1|=0.5。局部角26.565\ensuremath{{}^\circ}，k\ensuremath{\approx}30，x=300+30=330，总读数2330仍正确。}
+}
+\ExamQuestion{\SetItem{a-2021-6}{47}原参考答案。\par\nobreak
+
+\Sub{1}{原解根据 A、B 每周期的四个边沿分析正向运动。}
+\begin{center}
+\begin{tabular}{lll}
+\hline
+触发边沿 & 单稳态与门输出 & $\mathrm{DG}_5$ 的选通条件 \\
+\hline
+A 正跳变 & $\mathrm{DG}_3$ 输出 $A'$ & $\overline B$ 为高电平 \\
+B 正跳变 & $\mathrm{DG}_8$ 输出 $B'$ & $A$ 为高电平 \\
+A 负跳变 & $\mathrm{DG}_4$ 输出 $\overline{A'}$ & $B$ 为高电平 \\
+B 负跳变 & $\mathrm{DG}_9$ 输出 $\overline{B'}$ & $\overline A$ 为高电平 \\
+\hline
+\end{tabular}
+\end{center}
+在正向运动时，上述四个选通信号依次使 $\mathrm{DG}_5$ 输出计数脉冲，$\mathrm{DG}_{10}$ 无计数脉冲输出，每个周期实现四细分。
+\par\noindent （2）、（3）原解分别给出正向和反向波形。
+\Fig{1}{.98}
+\CheckHead{本次复核}
+\CheckText{原题第（2）、（3）问均印作“正向移动”。原解第49页分别画了两个方向的波形，因此第（3）问可按反向移动练习。}
+}
+\ExamQuestion{\SetItem{a-2023-7}{48}原参考答案。\par\nobreak
+
+由 $u_1<u_2<0$ 知处于第六卦限。原解求得
+\[\cot\theta=\left|\frac{u_2}{u_1}\right|\approx0.50,\qquad
+\theta\approx63.4^\circ,\qquad k=\frac{400\theta}{360^\circ}\approx70.4.\]
+原解取 $k=70$ 后得 $x=300-k=230$，进而给出
+\[L=(230+8\times400)\frac{0.02}{400}\,\mathrm{mm}=0.1715\,\mathrm{mm}.\]
+\CheckHead{校核与勘误（据原合订本）}
+\CheckText{勘误：u1=-2.65、u2=-1.33位于第6卦限。取局部锐角\ensuremath{\theta}=atan(1.33/2.65)=26.6515\ensuremath{{}^\circ}，k=round(400\ensuremath{\theta}/360)=30；x=300-k=270。总计数N=8\ensuremath{\times}400+270=3470；L=3470\ensuremath{\times}20/400 \ensuremath{\mu}m=173.5 \ensuremath{\mu}m=0.1735 mm。}
+\CheckText{若使用原答案的63.3485\ensuremath{{}^\circ}作为另一种角定义，则k\ensuremath{\approx}70，但须用x=200+k=270；原答案把余角与300-k公式混用，导致230及0.1715 mm错误。全周期相位243.3485\ensuremath{{}^\circ}可用于交叉验证。}
+}
+\end{ExamSection}
+\end{Exam}
+\fancyhead[L]{\heiti\fontsize{9pt}{11pt}\selectfont 天津大学 806B 测控电路 · 分章答案}
+\fontsize{10.55pt}{17.5pt}\selectfont
+\clearpage
+\pdfbookmark[0]{题号与来源索引}{index}
+\IndexHead{题号与来源索引}
+{\small 原题及原解页码按《806B历年真题.pdf》的实际页码计算。\par}\smallskip
+\noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\hline 题号 & 原题（年-号） & 原题页 & 原解页 & 真题册 & 答案册 \\ \hline
+\hyperref[item.1]{1} & 2018-1 & 1 & 29 & 1 & 1 \\
+\hyperref[item.2]{2} & 2018-2 & 1 & 29 & 1 & 1 \\
+\hyperref[item.3]{3} & 2019-1 & 5 & 34 & 2 & 2 \\
+\hyperref[item.4]{4} & 2019-3 & 6 & 34 & 2 & 2 \\
+\hyperref[item.5]{5} & 2020-1 & 9 & 39 & 3 & 3 \\
+\hyperref[item.6]{6} & 2020-2 & 9 & 40 & 3 & 3 \\
+\hyperref[item.7]{7} & 2021-1 & 13 & 44 & 4 & 4 \\
+\hyperref[item.8]{8} & 2021-2 & 13 & 45 & 4 & 4 \\
+\hyperref[item.9]{9} & 2022-1 & 17 & 51 & 5 & 5 \\
+\hyperref[item.10]{10} & 2022-7 & 20 & 56 & 5 & 5 \\
+\hyperref[item.11]{11} & 2023-1 & 21 & 58 & 6 & 6 \\
+\hyperref[item.12]{12} & 2023-2 & 21 & 59 & 6 & 7 \\
+\hyperref[item.13]{13} & 2018-3 & 2 & 30 & 7 & 8 \\
+\hyperref[item.14]{14} & 2018-4 & 2 & 30 & 7 & 9 \\
+\hyperref[item.15]{15} & 2019-4 & 6 & 35 & 8 & 10 \\
+\hyperref[item.16]{16} & 2020-3 & 10 & 40、41 & 9 & 11 \\
+\hyperref[item.17]{17} & 2021-3 & 14 & 46 & 10 & 12 \\
+\hyperref[item.18]{18} & 2022-4 & 18 & 53 & 11 & 13 \\
+\hyperref[item.19]{19} & 2023-5 & 23 & 61 & 12 & 14 \\
+\hyperref[item.20]{20} & 2018-5 & 3 & 31 & 13 & 15 \\
+\hyperref[item.21]{21} & 2019-5 & 7 & 36 & 13 & 16 \\
+\hyperref[item.22]{22} & 2020-4 & 10 & 41 & 14 & 16 \\
+\hyperref[item.23]{23} & 2021-4 & 14 & 47 & 14 & 17 \\
+\hyperref[item.24]{24} & 2022-3 & 18 & 52 & 15 & 18 \\
+\hline\end{tabular*}
+\clearpage
+\IndexHead{题号与来源索引（续）}
+{\small 原题及原解页码按《806B历年真题.pdf》的实际页码计算。\par}\smallskip
+\noindent\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\hline 题号 & 原题（年-号） & 原题页 & 原解页 & 真题册 & 答案册 \\ \hline
+\hyperref[item.25]{25} & 2023-3 & 22 & 60 & 15 & 19 \\
+\hyperref[item.26]{26} & 2018-8 & 4 & 33 & 16 & 20 \\
+\hyperref[item.27]{27} & 2019-6 & 7 & 37 & 16 & 21 \\
+\hyperref[item.28]{28} & 2020-5 & 11 & 41 & 16 & 21 \\
+\hyperref[item.29]{29} & 2021-8 & 16 & 50 & 16 & 22 \\
+\hyperref[item.30]{30} & 2022-2 & 17 & 51 & 16 & 23 \\
+\hyperref[item.31]{31} & 2022-8 & 20 & 57 & 17 & 24 \\
+\hyperref[item.32]{32} & 2023-4 & 22 & 60 & 17 & 24 \\
+\hyperref[item.33]{33} & 2018-7 & 4 & 32、33 & 17 & 25 \\
+\hyperref[item.34]{34} & 2019-2 & 5 & 34 & 18 & 26 \\
+\hyperref[item.35]{35} & 2019-7 & 8 & 37 & 18 & 26 \\
+\hyperref[item.36]{36} & 2020-6 & 11 & 41、42 & 19 & 27 \\
+\hyperref[item.37]{37} & 2020-7 & 12 & 43 & 19 & 27 \\
+\hyperref[item.38]{38} & 2021-5 & 15 & 48 & 20 & 28 \\
+\hyperref[item.39]{39} & 2021-7 & 16 & 50 & 20 & 28 \\
+\hyperref[item.40]{40} & 2022-5 & 19 & 54、55 & 21 & 29 \\
+\hyperref[item.41]{41} & 2022-6 & 19 & 55 & 21 & 29 \\
+\hyperref[item.42]{42} & 2023-6 & 24 & 61 & 22 & 30 \\
+\hyperref[item.43]{43} & 2023-8 & 24 & 62 & 22 & 31 \\
+\hyperref[item.44]{44} & 2018-6 & 3 & 32 & 22 & 32 \\
+\hyperref[item.45]{45} & 2019-8 & 8 & 38 & 22 & 32 \\
+\hyperref[item.46]{46} & 2020-8 & 12 & 43 & 23 & 33 \\
+\hyperref[item.47]{47} & 2021-6 & 15 & 49 & 23 & 34 \\
+\hyperref[item.48]{48} & 2023-7 & 24 & 62 & 24 & 35 \\
+\hline\end{tabular*}
+\end{document}

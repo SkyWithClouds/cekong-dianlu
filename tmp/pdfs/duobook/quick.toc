@@ -1,0 +1,91 @@
+\contentsline {section}{第1章\hskip 1em\relax 绪论}{3}{section*.3}%
+\contentsline {subsection}{01-01\hskip 1em\relax 用信号链找章节，用题型找方法}{3}{subsection*.5}%
+\contentsline {paragraph}{拿到任何题，先做四件事}{3}{paragraph*.6}%
+\contentsline {paragraph}{怎样使用两册}{3}{paragraph*.7}%
+\contentsline {paragraph}{本章非重点补充}{3}{paragraph*.8}%
+\contentsline {paragraph}{自查}{3}{paragraph*.9}%
+\contentsline {section}{第2章\hskip 1em\relax 运算放大器基础与限制}{4}{section*.11}%
+\contentsline {subsection}{02-01\hskip 1em\relax 先判工作状态，再用虚短虚断}{4}{subsection*.13}%
+\contentsline {paragraph}{微型示例}{4}{paragraph*.14}%
+\contentsline {paragraph}{步骤提示}{4}{paragraph*.15}%
+\contentsline {subsection}{02-02\hskip 1em\relax 非理想运放：误差、带宽与大信号速度}{5}{subsection*.17}%
+\contentsline {paragraph}{微型示例：两个频率限制分别检查}{5}{paragraph*.18}%
+\contentsline {paragraph}{步骤提示}{5}{paragraph*.19}%
+\contentsline {paragraph}{本章非重点补充}{5}{paragraph*.20}%
+\contentsline {section}{第3章\hskip 1em\relax 信号放大电路}{6}{section*.22}%
+\contentsline {subsection}{03-01\hskip 1em\relax 差模、共模：先求两个输入的系数}{6}{subsection*.24}%
+\contentsline {subsection}{03-02\hskip 1em\relax 三运放：分级放大与共模误差}{7}{subsection*.27}%
+\contentsline {subsection}{03-03\hskip 1em\relax 自举：输入电流相减}{8}{subsection*.30}%
+\contentsline {subsection}{03-04\hskip 1em\relax 稳零：先分调零相和放大相}{9}{subsection*.32}%
+\contentsline {subsection}{03-05\hskip 1em\relax 电桥与旧题补缺：先定参考点}{10}{subsection*.34}%
+\contentsline {subsection}{03-07\hskip 1em\relax 电流放大与本章补充}{11}{subsection*.38}%
+\contentsline {section}{第4章\hskip 1em\relax 信号调制解调电路}{12}{section*.41}%
+\contentsline {subsection}{04-01\hskip 1em\relax 精密整流：分半周，不把正端当作地}{12}{subsection*.43}%
+\contentsline {subsection}{04-02\hskip 1em\relax 相敏检波：先看参考，再画输入输出}{13}{subsection*.45}%
+\contentsline {subsection}{04-03\hskip 1em\relax 包络检波：用时间尺度选RC}{14}{subsection*.47}%
+\contentsline {section}{第5章\hskip 1em\relax 信号分离电路}{15}{section*.51}%
+\contentsline {subsection}{05-01 / 05-02\hskip 1em\relax 先识参数，再谈设计}{15}{subsection*.53}%
+\contentsline {paragraph}{考什么}{15}{paragraph*.54}%
+\contentsline {paragraph}{微型示例（补充训练）}{15}{paragraph*.55}%
+\contentsline {paragraph}{最易混的三个量}{15}{paragraph*.56}%
+\contentsline {subsection}{05-03\hskip 1em\relax 压控电压源低通：一张图、一组条件}{16}{subsection*.58}%
+\contentsline {paragraph}{等值法}{16}{paragraph*.59}%
+\contentsline {paragraph}{2022题速算}{16}{paragraph*.60}%
+\contentsline {paragraph}{设计入口}{16}{paragraph*.61}%
+\contentsline {subsection}{05-04 / 05-05\hskip 1em\relax 多路反馈低通与2024元件设计}{17}{subsection*.63}%
+\contentsline {paragraph}{全等电阻的设计模板}{17}{paragraph*.64}%
+\contentsline {paragraph}{2024原题条件}{17}{paragraph*.65}%
+\contentsline {paragraph}{三项回查}{17}{paragraph*.66}%
+\contentsline {subsection}{05-06\hskip 1em\relax 通用导纳识图、高通与本章补充}{18}{subsection*.68}%
+\contentsline {paragraph}{2020导纳选型的入口}{18}{paragraph*.69}%
+\contentsline {paragraph}{高通补充：对应课件电路}{18}{paragraph*.70}%
+\contentsline {paragraph}{题中出现“选择逼近方式”}{18}{paragraph*.71}%
+\contentsline {paragraph}{本章非重点补充}{18}{paragraph*.72}%
+\contentsline {section}{第6章\hskip 1em\relax 信号运算电路}{19}{section*.74}%
+\contentsline {subsection}{06-01\hskip 1em\relax 积分与PI：先识串联、并联，再画波形}{19}{subsection*.76}%
+\contentsline {paragraph}{2022题的关键点}{19}{paragraph*.77}%
+\contentsline {subsection}{06-02 / 06-03 / 06-04\hskip 1em\relax 微分限带与加减法设计}{20}{subsection*.79}%
+\contentsline {paragraph}{06-02 实用微分}{20}{paragraph*.80}%
+\contentsline {paragraph}{06-03 加减法设计}{20}{paragraph*.81}%
+\contentsline {paragraph}{06-04 一般题型：PID参数识别}{20}{paragraph*.82}%
+\contentsline {paragraph}{本章非重点补充}{20}{paragraph*.83}%
+\contentsline {section}{第7章\hskip 1em\relax 信号转换电路}{21}{section*.85}%
+\contentsline {subsection}{07-01\hskip 1em\relax 比较器：先写条件，再接电路}{21}{subsection*.87}%
+\contentsline {paragraph}{考什么}{21}{paragraph*.88}%
+\contentsline {paragraph}{必要知识}{21}{paragraph*.89}%
+\contentsline {paragraph}{微型例子}{21}{paragraph*.90}%
+\contentsline {paragraph}{设计题入口}{21}{paragraph*.91}%
+\contentsline {paragraph}{两项必查}{21}{paragraph*.92}%
+\contentsline {subsection}{07-02\hskip 1em\relax DAC：先认位权，再看反馈电阻}{22}{subsection*.94}%
+\contentsline {paragraph}{考什么}{22}{paragraph*.95}%
+\contentsline {paragraph}{必要知识与条件}{22}{paragraph*.96}%
+\contentsline {paragraph}{微型例子}{22}{paragraph*.97}%
+\contentsline {paragraph}{加权电阻网络}{22}{paragraph*.98}%
+\contentsline {subsection}{07-03\hskip 1em\relax ADC：SAR 列试码表，双积分列时间比}{23}{subsection*.100}%
+\contentsline {paragraph}{SAR 的四个动作}{23}{paragraph*.101}%
+\contentsline {paragraph}{双积分：同一 RC 才能相消}{23}{paragraph*.102}%
+\contentsline {paragraph}{易错点}{23}{paragraph*.103}%
+\contentsline {subsection}{07-04\hskip 1em\relax V/F：先辨积分复原与电荷平衡}{24}{subsection*.105}%
+\contentsline {paragraph}{07-04 积分复原}{24}{paragraph*.106}%
+\contentsline {paragraph}{本图门限}{24}{paragraph*.107}%
+\contentsline {paragraph}{07-05 电荷平衡}{24}{paragraph*.108}%
+\contentsline {subsection}{07-06\hskip 1em\relax 集成 V/F、F/V 与转换误差速记}{25}{subsection*.110}%
+\contentsline {paragraph}{一个固定电荷包，两个计算方向}{25}{paragraph*.111}%
+\contentsline {paragraph}{时序口诀}{25}{paragraph*.112}%
+\contentsline {paragraph}{微型例子}{25}{paragraph*.113}%
+\contentsline {paragraph}{本章非重点补充：现有考研题未找到独立对应题}{25}{paragraph*.114}%
+\contentsline {section}{第8章\hskip 1em\relax 信号细分与辨向电路}{26}{section*.116}%
+\contentsline {subsection}{08-01\hskip 1em\relax 从四个边沿到八细分}{26}{subsection*.118}%
+\contentsline {paragraph}{08-01 单稳四细分}{26}{paragraph*.119}%
+\contentsline {paragraph}{08-02 电阻链二倍频}{26}{paragraph*.120}%
+\contentsline {subsection}{08-03\hskip 1em\relax 微机细分：象限、编号和计数单位}{27}{subsection*.122}%
+\contentsline {paragraph}{必要定义}{27}{paragraph*.123}%
+\contentsline {paragraph}{2023 微型例子}{27}{paragraph*.124}%
+\contentsline {paragraph}{本章非重点补充}{27}{paragraph*.125}%
+\contentsline {section}{资料范围与重点依据}{28}{section*.127}%
+\contentsline {paragraph}{年份按题内信息核实，重复资料只计一次}{28}{paragraph*.128}%
+\contentsline {paragraph}{年份权重怎样用}{28}{paragraph*.129}%
+\contentsline {paragraph}{重点标记的含义}{28}{paragraph*.130}%
+\contentsline {paragraph}{使用原图与重绘图的约定}{29}{paragraph*.132}%
+\contentsline {paragraph}{两册查阅}{29}{paragraph*.133}%
+\contentsline {paragraph}{做完题的五项检查}{29}{paragraph*.134}%

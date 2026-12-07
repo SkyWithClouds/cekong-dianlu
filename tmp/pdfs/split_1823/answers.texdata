@@ -1,0 +1,346 @@
+@@2018-1
+\DiffAnswer{R_2/R_1}{\dfrac{R_4}{R_3+R_4}\left(1+\dfrac{R_2}{R_1}\right)}{U_{i1}}{U_{i2}}
+@@2018-2
+\Sub{1}{各级输出及输入电流为}
+\Bootstrap
+\Sub{2}{当 $R_1=R_2$ 时，$R_i=\infty$。}
+@@2018-3
+\Sub{1}{当 $U_c=1$ 时，$\overline U_c=0$，$V_1$ 导通、$V_2$ 截止，}
+\[ U_o=-\frac{R_6}{R_2+R_3}u_s=-u_s. \]
+当 $\overline U_c=1$、$U_c=0$ 时，$V_1$ 截止、$V_2$ 导通，输出为
+\[ U_o=\frac{R_5}{R_1+R_4+R_5}\left(1+\frac{R_6}{R_3}\right)u_s=u_s. \]
+$u_s$ 与 $U_c$ 同相时 $U_o=-|u_s|$，反相时 $U_o=|u_s|$。
+\Fig{1}{.66}
+\Sub{2}{开关式全波相敏检波电路，用于相敏检波。}
+@@2018-4
+原参考答案的时间常数条件和电容范围如下。
+\Fig{1}{.30}
+@@2018-5
+\Sub{1}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$，列式并求传递函数。}
+\SKEquations
+\Sub{2}{固有频率 $f_0=\omega_0/(2\pi)$，品质因数 $Q=1/\alpha$。}
+\SKQ
+@@2018-6
+由 $u_2<u_1<0$ 知处于第五卦限。原解计算为
+\[\tan\theta=\left|\frac{u_1}{u_2}\right|=0.57,\qquad
+\theta=\arctan(0.57)=29.98^\circ.\]
+由 $k/200=\theta/360^\circ$ 得 $k=16.66$，取 $k=17$，光栅读数 $x=k+100=117$。
+\[L=(117+10\times200)\frac{0.02}{200}\,\mathrm{mm}=0.2117\,\mathrm{mm}.\]
+@@2018-7
+\Sub{1}{该电路为积分复原式 $V/f$ 转换电路，由积分器、比较器和积分复原开关组成。}
+\VFThreshold
+\VFProcess
+\Sub{2}{积分、复位时间及输出频率。}
+\VFTimes
+@@2018-8
+\PIOriginal
+\Fig{1}{.40}
+@@2019-1
+\Sub{1}{自举组合电路。}
+\Sub{2}{利用反馈抬升支路电位，减少从输入信号源索取的电流，从而提高输入阻抗。原解列式如下。}
+\Bootstrap
+取 $R_1=R_2$ 时，$R_i=\infty$。
+@@2019-2
+\DACCurrent
+\[U_o=-I_oR_1=-20\left(\frac12+\frac{1}{2^2}+\frac{1}{2^5}+\frac{1}{2^6}\right)\,\mathrm V
+\approx-15.94\,\mathrm V.\]
+@@2019-3
+\Sub{1}{输入级为两路同相放大器组成的双端输入、双端输出差动同相放大电路，输出级为基本差动放大电路。原解要求 $N_1$、$N_2$ 的共模抑制比相等。}
+\Sub{2}{两路输入级输出为}
+\[\begin{aligned}u_{o1}&=\left(1+\frac{R_1}{R_0}\right)u_{i1}-\frac{R_1}{R_0}u_{i2},\\
+u_{o2}&=\left(1+\frac{R_2}{R_0}\right)u_{i2}-\frac{R_2}{R_0}u_{i1}.\end{aligned}\]
+\Sub{3}{输出级与总输出的关系为}
+\[u_o=\frac{R_5}{R_3}(u_{o2}-u_{o1})=\left(1+\frac{R_1+R_2}{R_0}\right)\frac{R_5}{R_3}(u_{i2}-u_{i1}).\]
+\Sub{4}{总差模增益 $A_{D,\mathrm{IA}}=A_{D,\mathrm{DN}}A_{D,\mathrm{DA}}=\left(1+\dfrac{R_1+R_2}{R_0}\right)\dfrac{R_5}{R_3}$。}
+@@2019-4
+\Sub{1}{高输入阻抗线性全波整流电路，实现全波检波。取 $R_1=R_2=R_3=R_4/2$。}
+当 $u_s>0$ 时，$\mathrm{VD}_1$ 导通、$\mathrm{VD}_2$ 截止，
+\[u_o=\left(1+\frac{R_4}{R_2+R_3}\right)u_s-\frac{R_4}{R_2+R_3}u_s=u_s.\]
+当 $u_s<0$ 时，$\mathrm{VD}_1$ 截止、$\mathrm{VD}_2$ 导通，
+\[u_A=\left(1+\frac{R_2}{R_1}\right)u_s=2u_s,\qquad
+u_o=\left(1+\frac{R_4}{R_3}\right)u_s-\frac{R_4}{R_3}u_A=-u_s.\]
+所以 $u_o=|u_s|$。
+\Sub{2}{两种状态的原等效电路图。}
+\Fig{1}{.67}
+\Sub{3}{原解中的输出波形。}
+\Fig{2}{.40}
+@@2019-5
+\Sub{1}{压控电压源型低通滤波器。}
+\Sub{2}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$，列式并求传递函数。}
+\SKEquations
+\Sub{3}{$f_0=\omega_0/(2\pi)$，阻尼系数 $\alpha=1/Q$。}
+\SKQ
+@@2019-6
+\[u_{o1}=-R_1 I_C=-R_1\frac{\mathrm dQ_C}{\mathrm dt}
+=-R_1C_1\frac{\mathrm du_i(t)}{\mathrm dt},\qquad
+u_o=-u_{C2}=-\frac{1}{R_2C_2}\int_0^t u_{o1}(\tau)\,\mathrm d\tau.\]
+\Pair{1}{.48}{2}{.44}
+@@2019-7
+\Sub{1}{工作过程。}
+\ChargeProcess
+\Sub{2}{主要由积分器 $N_1$、过零比较器 $N_2$、单稳定时器和恒流源组成。电荷平衡消除了积分复原时间引起的非线性误差，提高了转换线性度。}
+\Sub{3}{输出频率。}
+\ChargeEquations
+@@2019-8
+\Sub{1}{抗噪声干扰、消除抖动，避免振铃。}
+\Sub{2}{各路输出波形如原图所示。}
+\Fig{1}{.52}
+\Sub{3}{实现 8 细分。}
+@@2020-1
+\Sub{1}{分别写出两级输出。}
+\[\begin{aligned}
+u_{o1}&=\left(1+\frac{R_2}{R_1}\right)u_{i1},\\
+u_o&=-\frac{R_4}{R_3}u_{o1}+\left(1+\frac{R_4}{R_3}\right)u_{i2}\\
+&=\left(1+\frac{R_4}{R_3}\right)u_{i2}-\frac{R_4}{R_3}\left(1+\frac{R_2}{R_1}\right)u_{i1}.
+\end{aligned}\]
+\Sub{2}{令 $u_{i1}=u_{\mathrm{CM}}-u_{\mathrm{DM}}/2$，$u_{i2}=u_{\mathrm{CM}}+u_{\mathrm{DM}}/2$，代入得到}
+\[u_o=\left(1-\frac{R_2R_4}{R_1R_3}\right)u_{\mathrm{CM}}
++\frac12\left(1+\frac{2R_4}{R_3}+\frac{R_2R_4}{R_1R_3}\right)u_{\mathrm{DM}}.\]
+取 $R_1/R_2=R_4/R_3$，则 $A_{\mathrm{CM}}=0$，$A_D=1+R_4/R_3$，且
+$u_o=(1+R_4/R_3)(u_{i2}-u_{i1})$。
+@@2020-2
+\Sub{1}{原解给出 $R_{id}=2R_1$、$R_{ic}=(R_1+R_3)/2$。}
+\Sub{2}{对输入节点列式。}
+\[u_a=\frac{R_2}{R_1+R_2}u+\frac{R_1}{R_1+R_2}u_o,\qquad u_b=\frac{R_3}{R_1+R_3}u.\]
+由 $u_a=u_b$ 得 $u_o=(R_3-R_2)u/(R_1+R_3)$。当 $R_3=R$、$R_2=R(1+\delta)$ 时，
+\[u_o=-\frac{Ru}{R_1+R}\delta,\qquad \frac{u_o}{\delta}=-\frac{Ru}{R_1+R}.\]
+\Sub{3}{原解以 $f=f_t/A$ 和 $A=R\delta/(R_1+R)$ 求带宽。}
+@@2020-3
+\Sub{1}{前者为全波精密检波电路，后者为精密整流型相敏检波电路。}
+\Sub{2}{全波精密检波电路。}
+当 $u_s<0$，$\mathrm{VD}_2$ 导通、$\mathrm{VD}_1$ 截止：
+\[u_A=-\frac{R_2}{R_1}u_s,\qquad
+u_o=\left(\frac{R_4R_2}{R_3R_1}-\frac{R_4}{R'_3}\right)u_s=\frac{R_4}{2R_3}u_s.\]
+当 $u_s>0$，$\mathrm{VD}_1$ 导通、$\mathrm{VD}_2$ 截止：
+\[u_A=0,\qquad u_o=-\frac{R_4}{R'_3}u_s=-\frac{R_4}{2R_3}u_s.\]
+所以 $u_o=-\dfrac{R_4}{2R_3}|u_s|$。对精密整流型相敏检波电路，
+\PSD
+\Sub{3}{精密整流型相敏检波电路能检频、鉴相，抗干扰能力更强。}
+@@2020-4
+\Sub{1}{压控电压源型。}
+\Sub{2}{低通滤波器。}
+\Sub{3}{$Y_1$、$Y_2$ 选 $R$，$Y_4$ 开路，$Y_3$、$Y_5$ 选 $C$。}
+@@2020-5
+原解取 $R_1=R_3=10\,\mathrm{k}\Omega$，$R_2=R_4=20\,\mathrm{k}\Omega$。原电路图如下。
+\Fig{1}{.53}
+@@2020-6
+\Sub{1}{最大转换时间 $T_{\max}=2(3000+1)T_{CP}=2(3000+1)/f_{CP}=300.1\,\mathrm{ms}$。}
+\Sub{2}{输入电压 $U_{i,\mathrm{av}}=(N_2/N_1)U_R\approx2.5\,\mathrm V$。}
+\Sub{3}{输出计数 $N_2=(N_1/U_R)U_{i,\mathrm{av}}\approx1260$。}
+@@2020-7
+\Sub{1}{每输入一个负脉冲，$I_s$ 对 $C_L$ 充电一次。充电时间等于 $u_{C_t}$ 从零升到 $2U/3$ 的时间。RS 触发器复位期间，$C_L$ 向 $R_L$ 放电。}
+\[t_1=R_tC_t\ln3\approx1.1R_tC_t,\qquad Q_s=I_s t_1=\frac{1.9t_1}{R_s}.\]
+\Sub{2}{$R_L$ 一个周期消耗的电量为 $Q_R=i_LT_i=(u_o/R_L)T_i$。}
+\Sub{3}{由 $Q_s=Q_R$ 得输出平均电压}
+\[u_o=\frac{1.9t_1R_L}{T_iR_s}\approx2.09\frac{R_L}{R_s}R_tC_tf_i.\]
+@@2020-8
+\Sub{1}{一个周期分为八个卦限，每个卦限 50 细分。原解按卦限给出 $x$ 为}
+\[\begin{array}{c|cccc} \text{卦限}&1&2&3&4\\ \hline
+x&k&100-k&100+k&200-k\\[3pt]
+\text{卦限}&5&6&7&8\\ \hline x&200+k&300-k&300+k&400-k\end{array}\]
+\Sub{2}{由 $u_{i1}<0<u_{i2}$ 得当前位于第七卦限。原解计算为}
+\[\tan\theta=\left|\frac{u_1}{u_2}\right|=0.5,\qquad
+\theta=\arctan(0.5)=26.57^\circ,\qquad k=\frac{400\theta}{360^\circ}=29.52.\]
+取 $k=30$，得 $x=300+30=330$。显示读数 $5\times400+330=2330$。
+@@2021-1
+\DiffAnswer{R_2/R_1}{\dfrac{R_4}{R_3+R_4}\left(1+\dfrac{R_2}{R_1}\right)}{U_{i1}}{U_{i2}}
+@@2021-2
+\Sub{1}{时钟为高电平时，$S_{a1}$、$S_{a2}$ 导通，$S_{b1}$、$S_{b2}$ 断开。}
+\[\begin{aligned}
+U_{o2}&=a_2U_{os2}+a_{\mathrm{CM2}}U_{\mathrm{CM}}-a'_2U_{o2},\\
+U_{o2}=U_{C2}&=\frac{a_2U_{os2}+a_{\mathrm{CM2}}U_{\mathrm{CM}}}{1+a'_2}
+\approx\frac{a_2U_{os2}+a_{\mathrm{CM2}}U_{\mathrm{CM}}}{a'_2}.
+\end{aligned}\]
+\Sub{2}{时钟为低电平时，$S_{a1}$、$S_{a2}$ 断开，$S_{b1}$、$S_{b2}$ 导通。}
+\[\begin{aligned}
+U_{o2}&=a_2(U_i+U_{os2})+a_{\mathrm{CM2}}U_{\mathrm{CM}}-a'_2U_{C2}\approx a_2U_i,\\
+U_{o1}&=a_1(U_i+U_{os1})+a_{\mathrm{CM1}}U_{\mathrm{CM}}+a'_1U_{o2}\\
+&\approx(a_1+a'_1a_2)U_i+a_1U_{os1}+a_{\mathrm{CM1}}U_{\mathrm{CM}}.
+\end{aligned}\]
+按原解取 $a_1\approx a'_1$ 且 $a_2\gg1$，得
+\[U_{o1}\approx a_1a_2U_i+a_1U_{os1}+a_{\mathrm{CM1}}U_{\mathrm{CM}}.\]
+\Sub{3}{等效输入失调电压为 $U_{os}=U_{os1}/a_2$。增大 $a_2$ 可降低失调电压。}
+\[U_{\mathrm{OS,CM}}=\frac{a_{\mathrm{CM1}}U_{\mathrm{CM}}}{a_1a_2}
+=\frac{U_{\mathrm{CM}}}{a_2\mathrm{CMRR}_1}.\]
+增大 $a_2$ 或 $\mathrm{CMRR}_1$ 可降低等效输入共模失调误差。
+\Sub{4}{增益约为 $a_1a_2$，可提高 $a_1$ 或 $a_2$。共模抑制比约为 $a_2\mathrm{CMRR}_1$，可提高 $a_2$ 或 $\mathrm{CMRR}_1$。}
+@@2021-3
+\Sub{1}{包络检波电路。}
+\Sub{2}{当 $u_s>0$ 时，$\mathrm{VD}_1$、$\mathrm{VD}_4$ 导通，$\mathrm{VD}_2$、$\mathrm{VD}_3$ 截止，$u_o=u_s$。当 $u_s<0$ 时，$\mathrm{VD}_2$、$\mathrm{VD}_3$ 导通，$\mathrm{VD}_1$、$\mathrm{VD}_4$ 截止，$u_o=-R_4u_s/R_1=-u_s$。}
+\Sub{3}{$N_1$ 构成反相放大器，$N_2$ 构成电压跟随器。}
+\Sub{4}{原解绘出了 $u_s$ 和 $u_o$。}
+\Fig{1}{.42}
+@@2021-4
+\Sub{1}{压控电压源型低通滤波器。}
+\Sub{2}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$，列式并求解。}
+\SKEquations
+\SKQ
+@@2021-5
+\Sub{1}{电路的工作原理。}
+\ChargeProcess
+\Sub{2}{原解波形。}
+\Fig{1}{.62}
+\Sub{3}{由电荷平衡计算频率。}
+\ChargeEquations
+\Sub{4}{电荷平衡式电路消除了由积分复原时间引起的非线性误差，提高了转换线性度。}
+@@2021-6
+\Sub{1}{原解根据 A、B 每周期的四个边沿分析正向运动。}
+\begin{center}
+\begin{tabular}{lll}
+\hline
+触发边沿 & 单稳态与门输出 & $\mathrm{DG}_5$ 的选通条件 \\
+\hline
+A 正跳变 & $\mathrm{DG}_3$ 输出 $A'$ & $\overline B$ 为高电平 \\
+B 正跳变 & $\mathrm{DG}_8$ 输出 $B'$ & $A$ 为高电平 \\
+A 负跳变 & $\mathrm{DG}_4$ 输出 $\overline{A'}$ & $B$ 为高电平 \\
+B 负跳变 & $\mathrm{DG}_9$ 输出 $\overline{B'}$ & $\overline A$ 为高电平 \\
+\hline
+\end{tabular}
+\end{center}
+在正向运动时，上述四个选通信号依次使 $\mathrm{DG}_5$ 输出计数脉冲，$\mathrm{DG}_{10}$ 无计数脉冲输出，每个周期实现四细分。
+\par\noindent （2）、（3）原解分别给出正向和反向波形。
+\Fig{1}{.98}
+@@2021-7
+\DACCurrent
+\[U_o=-I_oR_1=-10\left(\frac12+\frac{1}{2^2}+\frac{1}{2^4}+\frac{1}{2^6}+\frac{1}{2^8}\right)\,\mathrm V
+\approx-8.32\,\mathrm V.\]
+@@2021-8
+原解给出的阻值关系为
+\[\begin{gathered}
+R_1=2R_F,\qquad R_2=\frac{R_F}{4},\qquad R_p=R_1\parallel R_2\parallel R_F=\frac{R_F}{7},\\
+\frac{R_5}{R_4}=\frac{29}{25},\qquad R_6=R_4\parallel R_5.
+\end{gathered}\]
+\[\begin{aligned}
+u_{o1}&=\left(1+\frac{R_5}{R_4}\right)u_{i3},\\
+u_o&=-\frac{R_F}{R_1}u_{i1}-\frac{R_F}{R_2}u_{i2}+\left(1+\frac{R_F}{R_1\parallel R_2}\right)u_{o1}.
+\end{aligned}\]
+原解写出的结果为 $u_o=-0.5u_{i1}-4u_{i2}+6u_{i3}$。
+@@2022-1
+\Sub{1}{电桥的开路差压为}
+\[u_{ab}=\left(\frac{Z_4}{Z_2+Z_4}-\frac{Z_3}{Z_1+Z_3}\right)u=u_a-u_b=-u_b.\]
+\Sub{2}{按原解 $u_b=-u_{ab}$，代入参数得}
+\[u_o=\left(1+\frac{R_2}{R_1}\right)u_b=-\left(1+\frac{R_2}{R_1}\right)u_{ab}
+=\left(1+\frac{R_2}{R_1}\right)\frac{u}{4}\frac{\delta}{1+\delta/2}.\]
+@@2022-2
+\PIOriginal
+\Fig{1}{.40}
+@@2022-3
+\Sub{1}{压控电压源型低通滤波器。}
+\Sub{2}{记 $R_1$、$R_2$ 之间节点电压为 $U_1$。原解列通式如下。}
+\SKEquations
+\SKQ
+@@2022-4
+\Sub{1}{开关式全波相敏检波电路。}
+\Sub{2}{图 a 中 $U_C=1$ 时，$V$ 导通，$u_o=(1+R/R)u_s-(R/R)u_s=u_s$。$U_C=0$ 时，$V$ 截止，$u_o=-(R/R)u_s=-u_s$。}
+图 b 中 $U_C=1$、$\overline U_C=0$ 时，$V_1$ 导通、$V_2$ 截止，
+\[u_o=-\frac{R_6}{R_2+R_3}u_s=-u_s.\]
+$U_C=0$、$\overline U_C=1$ 时，$V_1$ 截止、$V_2$ 导通，
+\[u_o=\left(1+\frac{R_6}{R_3}\right)\frac{R_5}{R_1+R_4+R_5}u_s=u_s.\]
+原解末句写 $U_C$ 与 $u_s$ 同相时 $u_o=|u_s|$、反相时 $u_o=-|u_s|$。
+\Sub{3}{原解波形。}
+\Fig{1}{.72}
+@@2022-5
+\Sub{1}{$N_2$ 组成的滞回比较器的门限电平如下。}
+\VFThreshold
+\Sub{2}{工作过程与输出频率。}
+\VFProcess
+\VFTimes
+@@2022-6
+各支路电流为 $I_1=U_Rd_1/R$、$I_2=U_Rd_2/(2R)$、$I_3=U_Rd_3/(4R)$，依此类推。
+\[I_o=\frac{2U_R}{R}\sum_{i=1}^{n}d_i2^{-i},\qquad
+U_o=-I_oR_1=-\frac{2U_RR_1}{R}\sum_{i=1}^{n}d_i2^{-i}=-3.125\,\mathrm V.\]
+@@2022-7
+\Sub{1}{电路输出为 $u_o=(R_6R_2/R_4R_1)u_{i1}-(R_6/R_5)u_{i2}$。当 $R_2/R_1=R_4/R_5$ 时，$u_o=(R_6/R_5)(u_{i1}-u_{i2})$，故 $K_d=R_6/R_5=100$。}
+\Sub{2}{代入 $u_{i1}=u_{ic}+u_{id}/2$、$u_{i2}=u_{ic}-u_{id}/2$ 得}
+\[\begin{aligned}
+u_o&=\left(\frac{R_6R_2}{R_4R_1}-\frac{R_6}{R_5}\right)u_{ic}+\frac12\left(\frac{R_6R_2}{R_4R_1}+\frac{R_6}{R_5}\right)u_{id}\\
+&=\left[\frac{100(1+\varepsilon)}{(1-\varepsilon)^2}-\frac{100}{1+\varepsilon}\right]u_{ic}
++\frac12\left[\frac{100(1+\varepsilon)}{(1-\varepsilon)^2}+\frac{100}{1+\varepsilon}\right]u_{id}.
+\end{aligned}\]
+原解中共模输出和增益写为
+\[K_c=\frac{400\varepsilon}{(1-\varepsilon)^2(1+\varepsilon)}\approx0.4,\qquad
+u_{o,\mathrm{cm}}=K_cu_{ic}\approx0.4\,\mathrm V.\]
+\[\mathrm{CMRR}=\frac{K_d}{K_c}=\frac{1+\varepsilon^2}{4\varepsilon}\approx250.\]
+@@2022-8
+原解选择参数满足
+\[\begin{gathered}
+\frac{R_F}{R_1}=3,\qquad\frac{R_F}{R_2}=0.5,\qquad
+\frac{R}{R_3+R}\left(1+\frac{R_F}{R_1\parallel R_2}\right)=4,\\
+R_3\parallel R=R_1\parallel R_2\parallel R_F.
+\end{gathered}\]
+令 $R_F=120\,\mathrm{k}\Omega$，则 $R_1=40\,\mathrm{k}\Omega$、$R_2=240\,\mathrm{k}\Omega$、$R_3=30\,\mathrm{k}\Omega$、$R=240\,\mathrm{k}\Omega$。
+\Fig{1}{.48}
+@@2023-1
+\par\noindent （1）、（2）原解将两段关于第一级的说明分别列在（1）、（2）。$R_1$、$R_2$ 对第一级共模抑制比无影响，第一级的共模抑制比由 $N_1$、$N_2$ 决定。
+\[\mathrm{CMRR}_{\mathrm{DN}}=\frac{\mathrm{CMRR}_{\mathrm{OA1}}\,\mathrm{CMRR}_{\mathrm{OA2}}}
+{\left|\mathrm{CMRR}_{\mathrm{OA1}}-\mathrm{CMRR}_{\mathrm{OA2}}\right|}.\]
+\Sub{3}{原解中仅因电阻失配而产生的第二级共模误差推导如下。}
+\DiffAnswer{R_5/R_3}{\dfrac{R_6}{R_4+R_6}\left(1+\dfrac{R_5}{R_3}\right)}{U_{o1}}{U_{o2}}
+此处 $\mathrm{CMRR}_R=K_d/K_c$。
+\Sub{4}{原解在此同时考虑失配和运放本身的共模抑制比，写为}
+\[\mathrm{CMRR}_{\mathrm{DA}}=\frac{\mathrm{CMRR}_R\,\mathrm{CMRR}_{\mathrm{OA3}}}
+{\mathrm{CMRR}_R+\mathrm{CMRR}_{\mathrm{OA3}}}.\]
+\Sub{5}{原解把总共模抑制比列为 $\mathrm{CMRR}_{\mathrm{IA}}=A_{D,\mathrm{DN}}\,\mathrm{CMRR}_{\mathrm{DA}}$，并认为与第一级共模抑制比无关。}
+@@2023-2
+\Fig{1}{.61}
+\Sub{1}{取 $\Delta R=R\delta$。桥路差压与输出为}
+\[\begin{aligned}
+u_{ab}&=\left(\frac{R+\Delta R}{2R+\Delta R}-\frac12\right)u
+=\left(\frac{1+\delta}{2+\delta}-\frac12\right)u=u_a,\\
+u_o&=\left(1+\frac{R_2}{R_1}\right)u_a
+=\left(1+\frac{R_2}{R_1}\right)\frac{\delta u}{4+2\delta}.
+\end{aligned}\]
+\Sub{2}{原解认为增益与桥路电阻无关。}
+\Sub{3}{输出与桥臂电阻相对变化率 $\delta$ 为非线性关系。$|\delta|\ll1$ 时可近似为线性。}
+@@2023-3
+\Sub{1}{无限增益多路反馈型二阶低通滤波器。}
+\Sub{2}{原解列出节点关系如下。}
+\[\begin{cases}
+\dfrac{u_i-u_1}{R_1}=sC_1u_i+\dfrac{u_1-u_N}{R_2}+\dfrac{u_1-u_o}{R_3},\\[5pt]
+u_P=u_N=0,\qquad \dfrac{u_1}{R_2}=-sC_2u_o.
+\end{cases}\]
+\[H(s)=\frac{u_o}{u_i}=\frac{K_p\omega_0^2}{s^2+\alpha\omega_0s+\omega_0^2},\qquad K_p=-\frac{R_3}{R_1}.\]
+\[\omega_0=\frac{1}{\sqrt{R_2R_3C_1C_2}},\qquad
+\alpha\omega_0=\frac1{C_1}\left(\frac1{R_1}+\frac1{R_2}+\frac1{R_3}\right).\]
+\Sub{3}{原解写 $f_0=1/(2\pi C_fR_f)$，且 $Q=1/\alpha=\omega_0/(\alpha\omega_0)$。}
+\[Q=\frac{\sqrt{C_1/C_2}}{\dfrac{\sqrt{R_2R_3}}{R_1}+\sqrt{R_3/R_2}+\sqrt{R_2/R_3}}.\]
+@@2023-4
+\Sub{1}{两种传递函数为}
+\[H_a(s)=-RCs,\qquad H_b(s)=-\frac{RCs}{(1+R_1Cs)(1+RC_1s)}.\]
+\Sub{2}{原解认为纯微分不能克服静差，因此实用中需加入比例运算构成比例微分电路。}
+@@2023-5
+\Sub{1}{精密整流型相敏检波电路。}
+\Sub{2}{按两种开关状态求电压。}
+\PSD
+\Sub{3}{原解含两种情况下的 $u_s$ 与 $u_o$ 波形。}
+\Fig{1}{.74}
+\Sub{4}{全波精密检波电路，原解指出它无法进行相敏检波，缺少相应的检频、鉴相能力。}
+@@2023-6
+原解给出的逐次比较记录如下（勘误见下）。
+\begin{center}
+\begin{tabular}{llll}
+\hline
+试探码 & 原解计算式 & 原解记录的关系 & 判定 \\
+\hline
+100000 & $0.05\times2^6=3.2$ & $U_s<U_i$ & $D_5=0$ \\
+010000 & $0.05\times2^5=1.6$ & $U_s>U_i$ & $D_4=1$ \\
+011000 & $0.05(2^5+2^4)=2.4$ & $U_s<U_i$ & $D_3=0$ \\
+010100 & $0.05(2^5+2^3)=2.0$ & $U_s<U_i$ & $D_2=1$ \\
+010110 & $0.05(2^5+2^3+2^2)=2.2$ & $U_s<U_i$ & $D_1=1$ \\
+010111 & $0.05(2^5+2^3+2^2+2)=2.3$ & $U_s=U_i$ & $D_0=1$ \\
+\hline
+\end{tabular}
+\end{center}
+原解给出的结果为 $010111$。
+@@2023-7
+由 $u_1<u_2<0$ 知处于第六卦限。原解求得
+\[\cot\theta=\left|\frac{u_2}{u_1}\right|\approx0.50,\qquad
+\theta\approx63.4^\circ,\qquad k=\frac{400\theta}{360^\circ}\approx70.4.\]
+原解取 $k=70$ 后得 $x=300-k=230$，进而给出
+\[L=(230+8\times400)\frac{0.02}{400}\,\mathrm{mm}=0.1715\,\mathrm{mm}.\]
+@@2023-8
+\Fig{1}{.74}
+原解按图示的比较器和 JFET 状态计算。当 $u_1<u_2$，$u_N<u_P$，$Q$ 截止，$V$ 导通，有 $u_o=-(R_3/R_1)u_i=-2u_i$。
+当 $u_1>u_2$，$u_N>u_P$，$Q$ 导通，$V$ 截止，有
+\[u_o=-\frac{R_3}{R_1}u_i+\left(1+\frac{R_3}{R_1\parallel R_2}\right)u_i=2u_i.\]
+取 $R_2=R_3=2R_1$。

@@ -1,0 +1,140 @@
+
+2026-1
+PASS common
+PASS differential
+PASS mismatch common
+PASS mismatch differential
+PASS 100 dB endpoint
+delta: 2.0000300004500068e-05
+PASS 100 dB endpoint
+delta: -1.999970000449993e-05
+
+2026-2
+PASS input impedance
+PASS fig2 feedback KCL
+PASS fig1 at C2 absent and R2 short
+
+2026-3
+PASS phasor magnitude squared
+PASS equal amplitude branch
+PASS phasor magnitude squared
+PASS equal amplitude branch
+PASS equal amplitude output
+PASS phase test
+PASS phase test
+PASS phase test
+PASS quadrature sensitivity
+
+2026-4
+PASS lowpass
+PASS half power frequency squared
+PASS Butterworth half power
+
+2026-5
+PASS impedance transfer
+PASS impedance transfer
+PASS impedance transfer
+PASS PI step
+
+2026-6
+PASS threshold
+PASS log argument
+PASS exponential at return
+PASS charging derivative
+correct / original Tw/(RC): [0.4744579795951158, 0.5218366457276479]
+PASS hysteresis ratio
+PASS pulse area per period
+
+2026-7
+PASS on
+PASS off
+on gain at 30 ohm / 100 kohm: -0.9991002699190243
+PASS reference resistance, kohm
+
+2026-8
+PASS first midpoint
+PASS second midpoint
+PASS six rows
+PASS five periods times four edges
+
+2025-1
+PASS nominal output
+PASS mismatch CMRR signed
+
+2025-2
+PASS low-phase auxiliary
+PASS total signal gain
+PASS total common gain
+PASS output offset
+
+2025-3
+PASS fig a low
+PASS fig a high
+PASS fig c transfer
+PASS fig c transfer
+PASS b direct current
+PASS d direct current
+PASS filtered waveform differential equation
+PASS continuous periodic endpoint
+
+2025-4
+PASS timer crossing
+PASS charge balance average
+exact coefficient: 2.0873633484694083
+
+2025-5
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS pair of active-low outputs at edge
+PASS RC falling gate threshold
+
+2025-6
+PASS highpass
+PASS design damping
+PASS design frequency squared
+
+2025-7
+PASS positive coefficient
+PASS positive coefficient
+PASS equivalent bias resistance
+
+2025-8
+ideal R2 and R3, kohm: [20/19, 987/19]
+PASS ideal lower
+PASS ideal upper
+nominal standard-resistance thresholds: (14.332579185520363, 15.8375)
+1% extrema of lower and upper: [(14.098270686797186, 14.571621189268248), (15.573391089108911, 16.106944444444444)]
+WH, red branch headroom, high sense @15.75V: (15.4, 0.35, 7.7)
+upper bound sink near 15.75V, mA: 3.1477443609022555
+LED / reference at 15 V [VOL=0.2V], mA: (1.9548872180451127, 1.0080645161290323)
+PASS inside/outside states
+
+Supplementary checks
+PASS 100 decibels
+PASS Zin fig3 output follower
+PASS LP original normalized coefficient
+PASS LP zero damping at gain limit
+PASS resonant peak threshold
+PASS PI voltage jump at sign reversal
+PASS charging curvature
+PASS discharge time constant
+PASS loaded divider without trigger impedance, low
+PASS numerical timer thresholds
+PASS nonzero baseline duty average
+PASS JFET reverse headroom at both ends at Vg=-14.6 V
+PASS JFET on-state maximum node voltage in design example
+PASS 2 vs 4 way phase shift
+PASS 2025 zero mismatch differential
+PASS common referred residual term in autozero
+PASS high-pass asymptotes
+PASS high-pass high-frequency gain
+PASS wrong decisions near nominal window
+PASS undersized divider lights both LEDs
+bad 100k pullup, 10k+10k divider: W and Ired[mA]: (10.14832022873481, 0.45889921372408865)
+
+92 assertions passed

@@ -1,0 +1,540 @@
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex)
+ restricted \write18 enabled.
+entering extended mode
+(./book.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctexart.cls
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-xetex.def))
+Document Class: ctexart 2022/07/14 v2.5.10 Chinese adapter for class article (C
+TEX)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctexhook.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctexpatch.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctexopts.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/size12.clo))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/engine/ctex-engine-xetex.de
+f (d:/Software/texlive/2025/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.s
+ty) (d:/Software/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(d:/Software/texlive/2025/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/zhnumber/zhnumber.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese-
+article.def
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg))
+ (d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctex-cs4size.clo)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-fandol
+.def)) (d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctex.cfg)
+(./exam2024.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-xetex.
+sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
+)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.
+tex))) (d:/Software/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics-def/xetex.def)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/circuitikz/circuitikz.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.t
+ex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.de
+f)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.te
+x
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfi
+ltered.code.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.d
+ef
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfm
+x.def
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-
+pdf.def))))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol
+.code.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.te
+x (d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.te
+x)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code
+.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basi
+c.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trig
+onometric.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rand
+om.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comp
+arison.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.roun
+d.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.inte
+gerarithmetics.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+)) (d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathcons
+truct.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusag
+e.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphics
+tate.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransfor
+mations.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.
+code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproc
+essing.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspar
+ency.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code
+.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code
+.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
+n-0-65.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
+n-1-18.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+)) (d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex)
+)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.co
+de.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotha
+ndlers.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibrarytopaths.code.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibrarycalc.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows
+.meta.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibrarybending.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulebending.c
+ode.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulenonlinear
+transformations.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibrarycurvil
+inear.code.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibraryfpu.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.co
+de.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirc.defines.tex
+) (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircutils.tex)
+ (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircpath.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircshapes.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircmonopoles.te
+x)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircbipoles.tex)
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirctripoles.tex
+)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircquadpoles.te
+x)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircmultipoles.t
+ex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirclabel.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircvoltage.tex)
+ (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirccurrent.tex
+) (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircflow.tex))
+ (d:/Software/texlive/2025/texmf-dist/tex/latex/needspace/needspace.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+ (d:/Software/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.
+sty (d:/Software/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/hxetex.def
+(d:/Software/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.st
+y (d:/Software/texlive/2025/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.st
+y))) (d:/Software/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-dvipdfm.def))
+(../figures.tex) (../waves.tex) (../complex.tex) (../logic.tex) (../psa.tex)
+(./q26.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(./run.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/stringenc/se-ascii-print.def)
+(../q26.tex
+
+LaTeX Font Warning: Font shape `TU/STIXTwoMath(1)/b/n' undefined
+(Font)              using `TU/STIXTwoMath(1)/m/n' instead on input line 6.
+
+
+LaTeX Font Warning: Font shape `TU/STIXTwoMath(2)/b/n' undefined
+(Font)              using `TU/STIXTwoMath(2)/m/n' instead on input line 6.
+
+
+LaTeX Font Warning: Font shape `TU/STIXTwoMath(3)/b/n' undefined
+(Font)              using `TU/STIXTwoMath(3)/m/n' instead on input line 6.
+
+
+[1]
+[2]
+[3]))
+[4] (./q26.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+Output written on q26.pdf (4 pages).
+Transcript written on q26.log.
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex)
+ restricted \write18 enabled.
+entering extended mode
+(./book.tex
+LaTeX2e <2024-11-01> patch level 2
+L3 programming layer <2025-01-18>
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctexart.cls
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctexbackend.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3kernel/expl3.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3backend/l3backend-xetex.def))
+Document Class: ctexart 2022/07/14 v2.5.10 Chinese adapter for class article (C
+TEX)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctexhook.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctexpatch.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/fix-cm.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/ts1enc.def))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctexopts.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/article.cls
+Document Class: article 2024/06/29 v1.4n Standard LaTeX document class
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/size12.clo))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/engine/ctex-engine-xetex.de
+f (d:/Software/texlive/2025/texmf-dist/tex/xelatex/xecjk/xeCJK.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3packages/xtemplate/xtemplate.s
+ty) (d:/Software/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3packages/xparse/xparse.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec-xetex.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/fontspec/fontspec.cfg)))
+(d:/Software/texlive/2025/texmf-dist/tex/xelatex/xecjk/xeCJK.cfg)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/zhnumber/zhnumber.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/zhnumber/zhnumber-utf8.cfg))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/scheme/ctex-scheme-chinese-
+article.def
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctex-name-utf8.cfg))
+ (d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/ctex-cs4size.clo)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/fontset/ctex-fontset-fandol
+.def)) (d:/Software/texlive/2025/texmf-dist/tex/latex/ctex/config/ctex.cfg)
+(./exam2024.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/geometry/geometry.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/keyval.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/iftex/ifvtex.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/iftex/iftex.sty)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsmath.sty
+For additional information on amsmath, use the `?' option.
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amstext.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsgen.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsbsy.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/amsmath/amsopn.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-xetex.
+sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
+)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/unicode-math/unicode-math-table.
+tex))) (d:/Software/texlive/2025/texmf-dist/tex/latex/tools/array.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/xcolor/xcolor.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics-cfg/color.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics-def/xetex.def)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/mathcolor.ltx))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/fancyhdr/fancyhdr.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/circuitikz/circuitikz.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.t
+ex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.de
+f)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/pgf.revision.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/graphicx.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/graphics.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics/trig.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.te
+x
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfi
+ltered.code.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-xetex.d
+ef
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-dvipdfm
+x.def
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-
+pdf.def))))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol
+.code.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.te
+x (d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex)
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.te
+x)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code
+.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basi
+c.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trig
+onometric.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.rand
+om.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comp
+arison.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.roun
+d.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.inte
+gerarithmetics.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex)
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+)) (d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfint.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathcons
+truct.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusag
+e.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphics
+tate.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransfor
+mations.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.
+code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathproc
+essing.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.c
+ode.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretranspar
+ency.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns
+.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code
+.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code
+.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
+n-0-65.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-versio
+n-1-18.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+)) (d:/Software/texlive/2025/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex)
+)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.co
+de.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryplotha
+ndlers.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.co
+de.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibrarytopaths.code.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibrarycalc.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows
+.meta.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibrarybending.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulebending.c
+ode.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/modules/pgfmodulenonlinear
+transformations.code.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibrarycurvil
+inear.code.tex)))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/frontendlayer/tikz/librari
+es/tikzlibraryfpu.code.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pgf/libraries/pgflibraryfpu.co
+de.tex))
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirc.defines.tex
+) (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircutils.tex)
+ (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircpath.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircshapes.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircmonopoles.te
+x)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircbipoles.tex)
+
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirctripoles.tex
+)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircquadpoles.te
+x)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircmultipoles.t
+ex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirclabel.tex)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircvoltage.tex)
+ (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcirccurrent.tex
+) (d:/Software/texlive/2025/texmf-dist/tex/generic/circuitikz/pgfcircflow.tex))
+ (d:/Software/texlive/2025/texmf-dist/tex/latex/needspace/needspace.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/hyperref.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/kvsetkeys/kvsetkeys.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/kvdefinekeys/kvdefinekeys.sty)
+ (d:/Software/texlive/2025/texmf-dist/tex/generic/pdfescape/pdfescape.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/infwarerr/infwarerr.sty)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hycolor/hycolor.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/nameref.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/refcount/refcount.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/gettitlestring/gettitlestring.
+sty (d:/Software/texlive/2025/texmf-dist/tex/latex/kvoptions/kvoptions.sty)))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/etoolbox/etoolbox.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/stringenc/stringenc.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/pd1enc.def)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/intcalc/intcalc.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/puenc.def)
+(d:/Software/texlive/2025/texmf-dist/tex/latex/url/url.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/bitset/bitset.sty
+(d:/Software/texlive/2025/texmf-dist/tex/generic/bigintcalc/bigintcalc.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/base/atbegshi-ltx.sty))
+(d:/Software/texlive/2025/texmf-dist/tex/latex/hyperref/hxetex.def
+(d:/Software/texlive/2025/texmf-dist/tex/latex/rerunfilecheck/rerunfilecheck.st
+y (d:/Software/texlive/2025/texmf-dist/tex/latex/base/atveryend-ltx.sty)
+(d:/Software/texlive/2025/texmf-dist/tex/generic/uniquecounter/uniquecounter.st
+y))) (d:/Software/texlive/2025/texmf-dist/tex/latex/bookmark/bookmark.sty
+(d:/Software/texlive/2025/texmf-dist/tex/latex/bookmark/bkm-dvipdfm.def))
+(../figures.tex) (../waves.tex) (../complex.tex) (../logic.tex) (../psa.tex)
+(./q26.aux)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(./run.tex
+(d:/Software/texlive/2025/texmf-dist/tex/generic/stringenc/se-ascii-print.def)
+(../q26.tex
+
+LaTeX Font Warning: Font shape `TU/STIXTwoMath(1)/b/n' undefined
+(Font)              using `TU/STIXTwoMath(1)/m/n' instead on input line 6.
+
+
+LaTeX Font Warning: Font shape `TU/STIXTwoMath(2)/b/n' undefined
+(Font)              using `TU/STIXTwoMath(2)/m/n' instead on input line 6.
+
+
+LaTeX Font Warning: Font shape `TU/STIXTwoMath(3)/b/n' undefined
+(Font)              using `TU/STIXTwoMath(3)/m/n' instead on input line 6.
+
+
+[1]
+[2]
+[3]))
+[4] (./q26.aux)
+
+LaTeX Font Warning: Some font shapes were not available, defaults substituted.
+
+ )
+Output written on q26.pdf (4 pages).
+Transcript written on q26.log.

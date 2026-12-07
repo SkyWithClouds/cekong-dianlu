@@ -1,0 +1,136 @@
+{
+  "passed": 26,
+  "phase_rows_passed": 8,
+  "checks": [
+    {
+      "check": "2024 dual CMRR",
+      "value": 25.002500000000015,
+      "expected": 25.0025
+    },
+    {
+      "check": "2026 dual CMRR",
+      "value": 1188.5,
+      "expected": 1188.5
+    },
+    {
+      "check": "2023 angle",
+      "value": 243.34852991483046,
+      "expected": 243.34852991483046
+    },
+    {
+      "check": "ROM address",
+      "value": 201.98132868830325,
+      "expected": 201.9813
+    },
+    {
+      "check": "SR",
+      "value": 15915.494309189535,
+      "expected": 15915.4943
+    },
+    {
+      "check": "MFB2024 C1",
+      "value": 13.504744742356591,
+      "expected": 13.5047447
+    },
+    {
+      "check": "MFB2024 C2",
+      "value": 3.001054387190354,
+      "expected": 3.00105439
+    },
+    {
+      "check": "filter coeff",
+      "value": 6289.308176100629,
+      "expected": 6289.3081761
+    },
+    {
+      "check": "charge balance f",
+      "value": 10000.0,
+      "expected": 10000
+    },
+    {
+      "check": "LM131 f",
+      "value": 910.2392266268374,
+      "expected": 910.2392266
+    },
+    {
+      "check": "PI midpoint",
+      "value": -4.0,
+      "expected": -4
+    },
+    {
+      "check": "dual slope input",
+      "value": 2.5,
+      "expected": 2.5
+    },
+    {
+      "check": "dual slope count",
+      "value": 1260.0,
+      "expected": 1260
+    },
+    {
+      "check": "mock differential output",
+      "value": 0.010816513761467889,
+      "expected": 0.01081651376146789
+    },
+    {
+      "check": "mock total score",
+      "value": 100,
+      "expected": 100
+    },
+    {
+      "check": "SK KCL 3",
+      "value": 1.170549811910047e-20,
+      "expected": 0
+    },
+    {
+      "check": "MFB KCL 3",
+      "value": 4.705018513355433e-21,
+      "expected": 0
+    },
+    {
+      "check": "SK KCL 53",
+      "value": 8.536247427581424e-22,
+      "expected": 0
+    },
+    {
+      "check": "MFB KCL 53",
+      "value": 1.2238201765944419e-20,
+      "expected": 0
+    },
+    {
+      "check": "SK KCL 701",
+      "value": 1.3552527156068805e-20,
+      "expected": 0
+    },
+    {
+      "check": "MFB KCL 701",
+      "value": 1.4474105347496177e-20,
+      "expected": 0
+    },
+    {
+      "check": "SK KCL 5000",
+      "value": 3.3881317890172014e-21,
+      "expected": 0
+    },
+    {
+      "check": "MFB KCL 5000",
+      "value": 1.3969625239630852e-20,
+      "expected": 0
+    },
+    {
+      "check": "SAR 6",
+      "value": 46,
+      "expected": 46
+    },
+    {
+      "check": "SAR 4",
+      "value": 10,
+      "expected": 10
+    },
+    {
+      "check": "SAR 5",
+      "value": 23,
+      "expected": 23
+    }
+  ]
+}

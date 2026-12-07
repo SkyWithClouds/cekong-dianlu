@@ -1,0 +1,134 @@
+\Q{1}
+\Sub{1}{由虚短、虚断可得}
+\[
+\begin{aligned}
+u_{o1}&=\left(1+\frac{R_2}{R_1}\right)u_{i1},
+&\frac{u_{o1}-u_{i2}}{R_3}&=\frac{u_{i2}-u_o}{R_4},\\
+u_o&=\left(1+\frac{R_4}{R_3}\right)u_{i2}
+-\left(1+\frac{R_2}{R_1}\right)\frac{R_4}{R_3}u_{i1}.
+\end{aligned}
+\]
+\Sub{2}{将输出表示为 $u_o=K_cu_{ic}+K_du_{id}$，原解得}
+\[
+K_c=1-\frac{R_2R_4}{R_1R_3},\qquad
+K_d=\frac12\left(1+\frac{2R_4}{R_3}+\frac{R_2R_4}{R_1R_3}\right).
+\]
+\Sub{3}{原解写为}
+\[
+\mathrm{CMRR}=\left|\frac{K_d}{K_c}\right|
+=\frac{12(4+3\delta)}{|\delta|}
+=\frac{4+3\delta}{2|\delta|},\qquad
+\frac{4+3\delta}{2|\delta|}\ge100\,\mathrm{dB}.
+\]
+\[
+\frac{4}{2\delta}\ge10^5\ \Longrightarrow\ \delta\le2\times10^{-5}.
+\]
+\Review
+取 $u_{ic}=(u_{i1}+u_{i2})/2$、$u_{id}=u_{i2}-u_{i1}$，前两问成立。第（3）问的 $12$ 应为 $\tfrac12$。代入 $K_c=-\delta$、$K_d=(4+3\delta)/2$。在物理范围 $\delta>-1$ 内，要求线性比 $(4+3\delta)/(2|\delta|)\ge 10^{100/20}=10^5$。
+\[
+-\frac{4}{200003}\le\delta\le\frac{4}{199997}.
+\]
+其中 $\delta=0$ 对应理想无限共模抑制比。近似为 $|\delta|\lesssim2\times10^{-5}$。
+\Q{2}
+\Circuit{bootone}
+\Sub{1}{$Z_{\mathrm{in}}=R_1+1/(sC_1)$。}
+\Sub{2}{对于交流，在不接入 $C_2$ 之前，输入阻抗为 $R_1+R_2$。接入 $C_2$ 后，由于运放的虚短特性，$R_1$ 两端电压很小，$R_1$ 吸取的电流很小，交流输入阻抗趋于无穷大。}
+\Sub{3}{$R_3=R_1+R_2$。}
+\Review
+令 $v_p$ 为同相端电压、$v_x$ 为 $R_1,R_2$ 的中点。图 2 中 $C_2$ 将反相端交流电位反馈到 $v_x$，图 3 中取自输出端，而该输出由跟随反馈保持为 $v_p$。在理想线性区，两图均有 $v_x/v_p=(1/R_1+sC_2)/(1/R_1+1/R_2+sC_2)$，故
+\[
+Z_{\rm in}=\frac1{sC_1}+R_1+R_2+sC_2R_1R_2.
+\]
+理想无穷大是交流自举极限。直流下 $C_1,C_2$ 开路，图 2、3 取 $R_3=R_1+R_2$ 可在两输入偏置电流相等时抵消其压降，图 1 取 $R_3=R_1$。输入失调电压本身需另作调零。
+\Q{3}
+\Sub{1}{$u_{ad}=u_c+u_{s1}$，$u_{bd}=u_c-u_{s2}$。}
+\Sub{2}{$C_1,C_2$ 起滤波作用。$r_1,r_2$ 为 $\mathrm{VD}_1,\mathrm{VD}_2$ 的内阻，$R'_1,R'_2$ 为电位器 $R_P$ 上、下半部的等效电阻。不接 $C_1,C_2$ 且支路导通时，}
+\[
+u_{cd}=\frac{R_1+R'_1}{r_1+R_1+R'_1}(u_c+u_{s1}),\qquad
+u_{ed}=\frac{R_2+R'_2}{r_2+R_2+R'_2}(u_c-u_{s2}).
+\]
+两分压系数同取 $k$，得 $u_o=u_{cd}-u_{ed}=k(u_{s1}+u_{s2})$。输出只与 $u_c$ 左端为正时的 $u_s$ 有关，同相时为正，反相时为负。
+\Review
+取 $u_c=U_{cm}\cos\theta$、$u_s=U_{sm}\cos(\theta+\varphi)$，并以 $u_c$ 表示参考次级电压。两支路的幅值为
+\[
+U_{ad,m}=\sqrt{U_{cm}^2+U_{sm}^2+2U_{cm}U_{sm}\cos\varphi},\qquad
+U_{bd,m}=\sqrt{U_{cm}^2+U_{sm}^2-2U_{cm}U_{sm}\cos\varphi}.
+\]
+按理想二极管、两路相同分压与滤波取平均，令 $[x]_+=\max(x,0)$，则瞬时输出为 $k([u_{ad}]_+-[u_{bd}]_+)$。
+
+其直流分量为 $k(U_{ad,m}-U_{bd,m})/\pi$。参考幅值取 $U_{cm}\gg U_{sm}$ 时，后者近似为 $2kU_{sm}\cos\varphi/\pi$。余弦型单调鉴相区间可取 $0\le\varphi\le\pi$。判同相一侧用 $\cos\varphi>0$，判反相一侧用 $\cos\varphi<0$，单路输出无法区分 $+\varphi$ 与 $-\varphi$。
+\Q{4}
+\Sub{1}{巴特沃斯逼近。}
+\Sub{2}{增益 $K$ 易于调节，同时会改变阻尼系数和品质因数 $Q$。电路有正反馈，增益过大可能出现峰化甚至自激。}
+\Sub{3}{压控电压源型。}
+\Sub{4}{原解列节点方程}
+\[
+\begin{cases}
+(1/R_1+1/R_2+sC_1)U_e-U_1/R_2-sC_1U_o-U_i/R_1=0,\\
+(1/R_2+sC_2)U_1-U_e/R_2=0,\\
+U_o=(1+R_0/R)U_1=K_f U_1.
+\end{cases}
+\]
+\[
+H(s)=\frac{K_f/(R_1R_2C_1C_2)}
+{s^2+\big[\tfrac1{C_1}(\tfrac1{R_1}+\tfrac1{R_2})+
+\tfrac{1-K_f}{R_2C_2}\big]s+\tfrac1{R_1R_2C_1C_2}},
+\qquad \omega_0=\frac{1}{C\sqrt{R_1R_2}}.
+\]
+\Review
+从节点式消去 $U_e,U_1$，得 $H=K_f/(1+as+bs^2)$，其中
+\[
+a=(R_1+R_2)C_2+(1-K_f)R_1C_1,\qquad b=R_1R_2C_1C_2.
+\]
+因此 $\omega_0=1/\sqrt b$，原解形式需 $C_1=C_2=C$。稳定条件为 $a>0$，且 $Q=\sqrt b/a$。巴特沃斯条件下 $a=\sqrt{2b}$，此时 $\omega_{-3\,\mathrm{dB}}=\omega_0$。
+\Q{5}
+\Sub{1}{$H(s)=-1/(RCs)$，实现积分运算，$u_o(t)=-(1/RC)\int_0^t u_i(\tau)\,\mathrm d\tau$。}
+\Sub{2}{$H(s)=-RCs$，实现微分运算，$u_o(t)=-RC\,\mathrm du_i(t)/\mathrm dt$。}
+\Sub{3}{增加比例环节，构成比例积分（PI）电路，$H(s)=-R_2/R_1-1/(R_1Cs)$。}
+\Circuit{pi}
+\Circuit{piwave}
+\Review
+用理想反相结构的 $H=-Z_f/Z_i$ 可逐式复得。积分时若电容存在初值，应再加 $u_o(0^+)$。PI 电路对输入阶跃 $\Delta u_i$ 产生即时跳变量 $-(R_2/R_1)\Delta u_i$，积分斜率仍由 $R_1C$ 决定。
+\clearpage
+\Q{6}
+\Sub{1}{$N_1$ 将输入信号变为同频方波。$N_3$ 为跟随器，与 $R_{12},C_2$ 构成低通滤波环节。}
+\Sub{2}{$\mathrm{VD}_1,\mathrm{VD}_2$ 用于输入限幅保护。}
+\Sub{3}{$N_1$ 的方波经 $C_1,\mathrm{VD}_3$ 将上升脉冲送至 $N_2$。常态时 $N_2$ 反相端为负电位，输出高，$V_1,V_2$ 导通，$u_2$ 低。正触发脉冲使 $N_2$ 输出变低，$V_1$ 截止，$u_2$ 升至稳压值 $U_m$，$u_N$ 保持在 $U_H$。同时 $V_2$ 截止，$C$ 通过 $R$ 充电。经 $T_w$ 后 $u_P$ 上升到阈值，$N_2$ 复位。$u_2$ 为定宽、定幅脉冲，其频率随输入频率增大。}
+\Sub{4}{原解波形及计算如下。}
+\Circuit{fvwave}
+\[
+\begin{aligned}
+U_H&=\frac{R_1U_m-R_2E}{R_1+R_2},\\
+u_P(t)&=u_P(\infty)+[u_P(0^+)-u_P(\infty)]e^{-t/\tau},\\
+u_P(\infty)&=E,\qquad u_P(0^+)=\frac{ER_6}{R+R_6},\quad u_P(T_w)=U_H,\\
+T_w&=RC\ln\left(\frac{E-u_P(0^+)}{E-U_H}\right)\\
+&=RC\ln\left(
+\frac{(R_1+R_2)E}{(R_1+R_2)E-(R_1U_m-R_2E)}\frac{R}{R+R_6}
+\right),\\
+u_o&=T_wU_mf_i.
+\end{aligned}
+\]
+\Review
+由 $u_2=U_m$ 时的分压式和充电方程复得 $T_w$，适用条件为 $u_P(0^+)<U_H<E$。$T_w$ 与输入频率独立的近似要求前一个周期已充分复位。$u_o=T_wU_m f_i$ 为低电平近似为零时的平均值，实际 RC 输出还有纹波。$N_1$ 为反相滞回比较器，$u_i$ 下穿负门限才产生触发用的 $u_1$ 上升沿。
+\clearpage
+\Q{7}
+原参考答案的题头写为 $u_c>2.5\,\mathrm V$ 时 $u_o=2u_i$、$u_c<2.5\,\mathrm V$ 时 $u_o=-2u_i$，并附旧题的 $+1/-1$ 设计说明。
+\Circuit{q7original}
+当 $v_1>v_2$，n-JFET 截止，前级输出 $u_{o1}=u_i$。当 $v_1<v_2$，n-JFET 导通，前级输出 $u_{o1}=-(R_{f1}/R_1)u_i=-u_i$。原解取
+\[
+R_1=R_4=R_{f1}=R_{f2}=10\,\mathrm{k}\Omega,\qquad
+R_2=R_3=100\,\mathrm{k}\Omega.
+\]
+后级增益 $1+R_{f2}/R_4=2$，输出分别为 $2u_i$ 与 $-2u_i$。
+\Review
+按本年题面用一级 741。反相端经 $R_i$ 接输入、经 $R_g$ 接地，并经 $R_f$ 反馈。令 $R_i=R_g=R_f=R$，节点电流式给出 $u_o=3v_+-u_i$。同相端经 $R_a$ 接 $u_i$，由 n-JFET 切换是否接地。
+\par\smallskip\noindent\makebox[\linewidth][c]{\resizebox{.54\linewidth}{!}{\csname diagram-q7correct\endcsname}}\par\smallskip
+JFET 截止时 $v_+=u_i$，$u_o=2u_i$；导通且通态电阻远小于 $R_a$ 时 $v_+\approx0$，$u_o\approx-u_i$。LM385 由 $15\,\mathrm V$ 经 $12.5\,\mathrm{k}\Omega$ 偏置。LM339 同相端接 $2.5\,\mathrm V$，反相端接 $u_c$，比较器负电源取 $-15\,\mathrm V$，开集电极以电阻上拉至地。$u_c$ 较高时比较器下拉栅极使 JFET 截止，较低时栅极回到近地电位使其导通。该设计按模拟开关近似给出目标增益，实际还须限制信号幅度以满足 JFET 栅结电压和 741 摆幅要求。
+\clearpage
+\Q{8}
+原解用一张二倍频电路和波形图回答前两问。第（3）问给出 $20$ 细分。
+\Circuit{two}
+\Circuit{chainwave}
+\Review
+$U_R=0$ 且忽略滞回偏移时，比较器反相接入移相信号，所以端 $j$ 在 $\sin(\omega t+\varphi_j)<0$ 为高，$\varphi_j$ 依次取 $0^\circ,45^\circ,90^\circ,135^\circ$。四只 $18\,\mathrm{k}\Omega$ 电阻形成两个等分中点。$u_{o1}=1\oplus3$、$u_{o2}=2\oplus4$ 的高低翻转间隔各为 $90^\circ$ 输入电角度，两路相移 $45^\circ$ 输入电角度。异或结果每个原周期有两个周期，四细分输出因此为 $2\times4=8$。同理五倍频输出每原周期 $5$ 个周期，接四细分得到 $5\times4=20$。
+

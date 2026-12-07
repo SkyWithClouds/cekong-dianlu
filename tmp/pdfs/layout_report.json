@@ -1,0 +1,416 @@
+[
+  {
+    "page": 1,
+    "title": "测控电路考研复习辅导讲义",
+    "bottom_y": 124.3,
+    "font_size": 10.5
+  },
+  {
+    "page": 2,
+    "title": "目录",
+    "bottom_y": 139.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 3,
+    "title": "怎样恢复复习节奏",
+    "bottom_y": 341.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 4,
+    "title": "真题与期末重点如何取舍",
+    "bottom_y": 355.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 5,
+    "title": "先补回五个通用工具",
+    "bottom_y": 291.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 6,
+    "title": "运放：先判断状态，再用虚短",
+    "bottom_y": 250.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 7,
+    "title": "静态误差：哪些会被一起放大",
+    "bottom_y": 212.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 8,
+    "title": "动态限制：带宽和转换速率",
+    "bottom_y": 298.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 9,
+    "title": "读图到列式：一个完整示范",
+    "bottom_y": 251.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 10,
+    "title": "基本差动放大与共模抑制",
+    "bottom_y": 323.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 11,
+    "title": "双运放反相串联：2024 题型",
+    "bottom_y": 274.7,
+    "font_size": 10.5
+  },
+  {
+    "page": 12,
+    "title": "双运放同相输入：期末原题订正",
+    "bottom_y": 169.3,
+    "font_size": 10.5
+  },
+  {
+    "page": 13,
+    "title": "三运放仪用放大器怎样分级",
+    "bottom_y": 235.5,
+    "font_size": 10.5
+  },
+  {
+    "page": 14,
+    "title": "交流耦合与自举式高输入阻抗",
+    "bottom_y": 181.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 15,
+    "title": "斩波稳零与自动调零",
+    "bottom_y": 276.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 16,
+    "title": "自动调零：把两相方程写完整",
+    "bottom_y": 179.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 17,
+    "title": "电桥：普通桥与线性桥",
+    "bottom_y": 206.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 18,
+    "title": "微弱信号：噪声、电荷与隔离",
+    "bottom_y": 335.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 19,
+    "title": "调幅：先分清有没有载波分量",
+    "bottom_y": 229.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 20,
+    "title": "包络检波：时间常数两头受限",
+    "bottom_y": 347.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 21,
+    "title": "精密全波整流：分状态列式",
+    "bottom_y": 196.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 22,
+    "title": "精密相敏检波：参考决定符号",
+    "bottom_y": 174.5,
+    "font_size": 10.5
+  },
+  {
+    "page": 23,
+    "title": "相位、选频及其他调制方式",
+    "bottom_y": 308.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 24,
+    "title": "二阶滤波器的统一语言",
+    "bottom_y": 254.5,
+    "font_size": 10.5
+  },
+  {
+    "page": 25,
+    "title": "压控电压源低通：从节点推导",
+    "bottom_y": 171.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 26,
+    "title": "压控电压源高通与参数反求",
+    "bottom_y": 165.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 27,
+    "title": "多路反馈低通与 2024 年设计题",
+    "bottom_y": 185.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 28,
+    "title": "滤波结构比较与高阶设计",
+    "bottom_y": 257.3,
+    "font_size": 10.5
+  },
+  {
+    "page": 29,
+    "title": "加减运算：先算正端电位",
+    "bottom_y": 226.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 30,
+    "title": "积分与比例积分：跳变加斜坡",
+    "bottom_y": 169.4,
+    "font_size": 10.5
+  },
+  {
+    "page": 31,
+    "title": "微分器为什么需要限带",
+    "bottom_y": 287.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 32,
+    "title": "模拟开关与采样保持",
+    "bottom_y": 251.7,
+    "font_size": 10.5
+  },
+  {
+    "page": 33,
+    "title": "滞回比较器：门限取决于旧状态",
+    "bottom_y": 259.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 34,
+    "title": "窗口检测与可控正负增益",
+    "bottom_y": 332.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 35,
+    "title": "DAC：位权、满码与分辨率",
+    "bottom_y": 291.3,
+    "font_size": 10.5
+  },
+  {
+    "page": 36,
+    "title": "ADC 与逐次逼近的六次比较",
+    "bottom_y": 272.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 37,
+    "title": "双积分 ADC：用时间比消去 RC",
+    "bottom_y": 260.2,
+    "font_size": 10.5
+  },
+  {
+    "page": 38,
+    "title": "积分复原式 V/F：斜率决定周期",
+    "bottom_y": 280.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 39,
+    "title": "电荷平衡 V/F：输入始终在作用",
+    "bottom_y": 118.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 40,
+    "title": "集成 V/F 与 F/V 的共同公式",
+    "bottom_y": 246.2,
+    "font_size": 10.5
+  },
+  {
+    "page": 41,
+    "title": "单稳四细分：四个边沿都计数",
+    "bottom_y": 187.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 42,
+    "title": "电阻链二倍频：再接四细分",
+    "bottom_y": 82.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 43,
+    "title": "微机量化细分：象限不可省略",
+    "bottom_y": 241.3,
+    "font_size": 10.5
+  },
+  {
+    "page": 44,
+    "title": "ROM 细分与闭环跟踪补充",
+    "bottom_y": 249.1,
+    "font_size": 10.5
+  },
+  {
+    "page": 45,
+    "title": "分章练习 1：运放基础",
+    "bottom_y": 344.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 46,
+    "title": "分章练习 2：信号放大",
+    "bottom_y": 368.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 47,
+    "title": "分章练习 3：调制与解调",
+    "bottom_y": 368.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 48,
+    "title": "分章练习 4：滤波器",
+    "bottom_y": 400.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 49,
+    "title": "分章练习 5：模拟运算",
+    "bottom_y": 368.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 50,
+    "title": "分章练习 6：比较与 A/D、D/A",
+    "bottom_y": 400.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 51,
+    "title": "分章练习 7：V/F 与 F/V",
+    "bottom_y": 364.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 52,
+    "title": "分章练习 8：细分与辨向",
+    "bottom_y": 368.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 53,
+    "title": "综合自测卷：第 1-4 题",
+    "bottom_y": 209.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 54,
+    "title": "综合自测卷：第 5-8 题",
+    "bottom_y": 133.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 55,
+    "title": "练习解析 1：运放基础",
+    "bottom_y": 391.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 56,
+    "title": "练习解析 2：信号放大",
+    "bottom_y": 391.7,
+    "font_size": 10.5
+  },
+  {
+    "page": 57,
+    "title": "练习解析 3：调制与解调",
+    "bottom_y": 360.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 58,
+    "title": "练习解析 4：滤波器",
+    "bottom_y": 391.7,
+    "font_size": 10.5
+  },
+  {
+    "page": 59,
+    "title": "练习解析 5：模拟运算",
+    "bottom_y": 407.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 60,
+    "title": "练习解析 6：比较与数模转换",
+    "bottom_y": 423.8,
+    "font_size": 10.5
+  },
+  {
+    "page": 61,
+    "title": "练习解析 7：电压与频率转换",
+    "bottom_y": 347.9,
+    "font_size": 10.5
+  },
+  {
+    "page": 62,
+    "title": "练习解析 8：细分与辨向",
+    "bottom_y": 396.5,
+    "font_size": 10.5
+  },
+  {
+    "page": 63,
+    "title": "综合卷解析：第 1-4 题",
+    "bottom_y": 336.5,
+    "font_size": 10.5
+  },
+  {
+    "page": 64,
+    "title": "综合卷解析：第 5-8 题",
+    "bottom_y": 255.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 65,
+    "title": "公式速查 1：放大、解调与滤波",
+    "bottom_y": 163.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 66,
+    "title": "公式速查 2：运算、转换与细分",
+    "bottom_y": 177.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 67,
+    "title": "原笔记订正与常见失分点",
+    "bottom_y": 263.6,
+    "font_size": 10.5
+  },
+  {
+    "page": 68,
+    "title": "资料索引 1：基础与转换课件",
+    "bottom_y": 258.0,
+    "font_size": 10.5
+  },
+  {
+    "page": 69,
+    "title": "资料索引 2：真题与后续复习",
+    "bottom_y": 267.5,
+    "font_size": 10.5
+  }
+]

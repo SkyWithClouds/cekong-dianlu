@@ -1,0 +1,173 @@
+\documentclass[UTF8,a4paper,zihao=5,fontset=windows]{ctexart}
+\usepackage[left=18mm,right=18mm,top=20mm,bottom=18mm,headheight=15pt,headsep=5mm,footskip=9mm]{geometry}
+\usepackage{amsmath,amssymb,unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\setmathrm[BoldFont={Latin Modern Math}]{Latin Modern Math}
+
+\usepackage[table]{xcolor}
+\definecolor{Ink}{HTML}{193447}
+\definecolor{Accent}{HTML}{176D73}
+\definecolor{Pale}{HTML}{F0F4F5}
+\definecolor{Muted}{HTML}{56656D}
+\definecolor{RuleLine}{HTML}{C8D7DD}
+
+\usepackage{graphicx,fancyhdr,needspace,enumitem}
+\usepackage[most]{tcolorbox}
+\usepackage[unicode,colorlinks=true,linkcolor=Accent,urlcolor=Accent,bookmarksdepth=2]{hyperref}
+\usepackage{bookmark}
+\pdfstringdefDisableCommands{\def\quad{ }\def\enspace{ }}
+\usepackage{lastpage}
+
+\hypersetup{
+  pdftitle={天津大学 806B 测控电路 第五章 信号分离电路 历年真题专项试卷（2018—2024）},
+  pdfauthor={806B 测控电路整理},
+  pdfsubject={第五章信号分离电路历年真题专项试卷}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\linespread{1.16}
+\setlength{\emergencystretch}{2em}
+\setlist{nosep,leftmargin=1.7em,topsep=3pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{Muted}806B 测控电路\enspace /\enspace 第五章 信号分离电路}
+\fancyhead[R]{\small\color{Muted}历年真题专项试卷（2018—2024）}
+\fancyfoot[L]{\footnotesize\color{Muted}来源：1/806B历年真题.pdf（原题 P1--P28）}
+\fancyfoot[R]{\small 第 \thepage\,/\,\pageref*{LastPage}\ 页}
+\renewcommand{\headrulewidth}{0.6pt}
+
+\newcommand{\qcard}[3]{%
+  % #1: label suffix (year), #2: title, #3: source tag
+  \needspace{11\baselineskip}%
+  \phantomsection\label{q:#1}%
+  \addcontentsline{toc}{subsection}{#2}%
+  \noindent\begin{tcolorbox}[enhanced,colback=Pale,colframe=Accent,boxrule=0pt,leftrule=2.5pt,arc=0pt,left=8pt,right=8pt,top=4.5pt,bottom=4.5pt]
+    \textbf{\color{Ink}#2}\hfill{\footnotesize\color{Muted}#3}
+  \end{tcolorbox}%
+  \vspace{2pt}%
+}
+
+\newcommand{\tipbox}[1]{%
+  \begin{tcolorbox}[enhanced,breakable,colback=Pale,colframe=Accent,boxrule=0pt,leftrule=2pt,arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt]
+    #1
+  \end{tcolorbox}%
+}
+
+\newcommand{\qfig}[3]{%
+  \par\vspace{2pt}\noindent\begin{minipage}{\linewidth}\centering
+    \includegraphics[width=#2\linewidth,height=0.22\textheight,keepaspectratio]{#1}\par
+    \vspace{1.5pt}{\footnotesize\color{Muted}#3}
+  \end{minipage}\par\vspace{3pt}%
+}
+
+\begin{document}
+
+% ==================== 卷头（直接进入第 1 题） ====================
+\noindent\rule{\linewidth}{2pt}\par\vspace{4pt}
+{\footnotesize\color{Accent}\bfseries 天津大学 806B 测控电路 · 分章专项训练}\par\vspace{1pt}
+{\Large\bfseries\color{Ink} 第五章\enspace 信号分离电路\enspace 历年真题专项试卷（2018—2024）}\par\vspace{4pt}
+\begin{tcolorbox}[enhanced,colback=Pale,colframe=RuleLine,boxrule=0.5pt,arc=0pt,left=8pt,right=8pt,top=4pt,bottom=4pt]
+  \footnotesize\color{Ink}
+  \textbf{试卷说明：}完整收录 \texttt{1/806B历年真题.pdf} 第五章全部 7 道真题（每年 1 题），保留原题干与原始电路图。\quad
+  \textbf{建议用时：}90 分钟\quad\textbf{配套答案：}\texttt{第五章信号分离电路\_历年真题专项答案.pdf}
+\end{tcolorbox}
+\vspace{4pt}
+
+% --- Q1: 2018-5 ---
+\qcard{2018}{第 1 题（2018 年 · 原第五题）}{原文件：1/806B历年真题.pdf 第 3 页}
+五、如图为压控电压源低通滤波器
+
+（1）求其传递函数
+
+（2）求出固有频率和品质因数
+\qfig{assets/xref37_vcvs_lpf.png}{0.43}{图 1\enspace 2018 年第五题原图}
+
+\vspace{2pt}
+% --- Q2: 2019-5 ---
+\qcard{2019}{第 2 题（2019 年 · 原第五题）}{原文件：1/806B历年真题.pdf 第 7 页}
+五、$R_1 = R_2 = R$，$C_1 = C_2 = C$
+
+（1）电路名称
+
+（2）求传递函数
+
+（3）求固定频率 $f_0$ 和阻尼系数 $\alpha$ \quad{\footnotesize\color{Muted}（注：原卷文字为“固定频率”，按标准术语应为“固有频率”）}
+\qfig{assets/xref37_vcvs_lpf.png}{0.43}{图 2\enspace 2019 年第五题原图}
+
+\clearpage
+% --- Q3: 2020-4 ---
+\qcard{2020}{第 3 题（2020 年 · 原第四题）}{原文件：1/806B历年真题.pdf 第 10 页}
+四、如图所示电路与幅频特性曲线：
+\begin{center}
+  \begin{minipage}[c]{0.50\linewidth}\centering
+    \includegraphics[width=\linewidth,height=0.23\textheight,keepaspectratio]{assets/xref91_y_network.png}\par
+    {\footnotesize\color{Muted}（a）通用导纳网络电路图}
+  \end{minipage}\hfill
+  \begin{minipage}[c]{0.45\linewidth}\centering
+    \includegraphics[width=\linewidth,height=0.21\textheight,keepaspectratio]{assets/xref92_lpf_curve.png}\par
+    {\footnotesize\color{Muted}（b）幅频特性曲线}
+  \end{minipage}
+\end{center}
+（1）图示为压控电压源型滤波器还是多路反馈型滤波器
+
+（2）图示为低通滤波器还是高通滤波器
+
+（3）现给阻值为 $R$ 的电阻 3 个，阻值为 $R_0$ 的电阻一个，电容值为 $C$ 的电容两个，$Y_1\sim Y_5$ 应该选什么？
+
+\vspace{8pt}
+% --- Q4: 2021-4 ---
+\qcard{2021}{第 4 题（2021 年 · 原第四题）}{原文件：1/806B历年真题.pdf 第 14 页}
+四、如图所示滤波电路：
+\qfig{assets/xref37_vcvs_lpf.png}{0.45}{图 4\enspace 2021 年第四题原图}
+（1）如图所示滤波器的名称是什么
+
+（2）电路的传递函数、品质因数和固有频率
+
+\clearpage
+% --- Q5: 2022-3 ---
+\qcard{2022}{第 5 题（2022 年 · 原第三题）}{原文件：1/806B历年真题.pdf 第 18 页}
+三、如图所示的滤波电路，$R_1 = R_2 = 15.9\,\mathrm{k\Omega}$，$R = 10\,\mathrm{k\Omega}$，$R_0 = 5.9\,\mathrm{k\Omega}$，$C_1 = C_2 = 1\,\mathrm{\mu F}$
+\qfig{assets/xref37_vcvs_lpf.png}{0.45}{图 5\enspace 2022 年第三题原图}
+（1）该电路名称、阶数
+
+（2）传递函数、品质因数和固有频率
+
+\vspace{8pt}
+% --- Q6: 2023-3 ---
+\qcard{2023}{第 6 题（2023 年 · 原第三题）}{原文件：1/806B历年真题.pdf 第 22 页}
+三、如图所示滤波电路：
+\qfig{assets/xref133_mfb_lpf.png}{0.45}{图 6\enspace 2023 年第三题原图}
+（1）滤波器类型，阶数
+
+（2）求传递函数
+
+（3）求固有频率、品质因数与通带增益
+
+\clearpage
+% --- Q7: 2024-3 ---
+\qcard{2024}{第 7 题（2024 年 · 原第三题）}{原文件：1/806B历年真题.pdf 第 26 页}
+三、设计一个二阶低通滤波器，品质因数 $Q = 0.707$，固有频率 $f_c = f_0 = 500\,\mathrm{Hz}$
+
+（1）写出二阶低通滤波器一般形式的传递函数
+
+（2）画出电路图
+
+（3）电路中电阻都为 $50\,\mathrm{k\Omega}$，求电路中电容大小
+
+\vspace{8pt}
+\tipbox{%
+  \textbf{\color{Ink}做题自检提示：}做完第 7 题后，建议用你画出的电路图和求出的电容值\textbf{反向代回}传递函数公式，验算是否同时满足 $f_0=500\,\mathrm{Hz}$、$Q=0.707$ 以及“所有电阻均为 $50\,\mathrm{k\Omega}$”三个条件。
+}
+
+\vspace{6pt}
+\begin{tcolorbox}[enhanced,colback=white,colframe=RuleLine,boxrule=0.6pt,arc=2pt,height=11cm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+  {\footnotesize\color{Muted}\bfseries 作答与电路绘制区（供打印练习使用）}
+\end{tcolorbox}
+
+\end{document}

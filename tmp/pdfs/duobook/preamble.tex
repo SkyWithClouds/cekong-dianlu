@@ -1,0 +1,53 @@
+\documentclass[UTF8,a4paper,zihao=5,fontset=windows]{ctexart}
+\usepackage[left=18mm,right=18mm,top=21mm,bottom=19mm,headheight=15pt,headsep=6mm,footskip=9mm]{geometry}
+\usepackage{amsmath,amssymb,unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\setmathrm[BoldFont={Latin Modern Math}]{Latin Modern Math}
+\usepackage[table]{xcolor}
+\definecolor{Ink}{HTML}{193447}
+\definecolor{Accent}{HTML}{176D73}
+\definecolor{Pale}{HTML}{F0F4F5}
+\definecolor{Muted}{HTML}{56656D}
+\usepackage{graphicx,tabularx,longtable,array,booktabs,fancyhdr,needspace,enumitem,multicol}
+\usepackage[most]{tcolorbox}
+\usepackage[american]{circuitikz}
+\usepackage[unicode,colorlinks=true,linkcolor=Accent,urlcolor=Accent,bookmarksdepth=2]{hyperref}
+\usepackage{bookmark}
+\pdfstringdefDisableCommands{\def\quad{ }\def\enspace{ }}
+\usepackage{lastpage}
+\usepackage{etoolbox}
+\BeforeBeginEnvironment{tabularx}{\par\noindent}
+\AfterEndEnvironment{tabularx}{\par}
+\hypersetup{pdfauthor={测控电路复习资料整理},pdfsubject={806 考研，按章节与题型编排}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\linespread{1.17}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.27}
+\setlist{nosep,leftmargin=1.7em,topsep=4pt}
+\setcounter{tocdepth}{1}
+\ctexset{section={format=\Large\bfseries\color{Ink},beforeskip=0pt,afterskip=10pt},subsection={format=\large\bfseries\color{Ink},beforeskip=10pt,afterskip=5pt},subsubsection={format=\normalsize\bfseries\color{Accent}},paragraph={runin=false,format=\normalsize\bfseries\color{Accent},beforeskip=7pt,afterskip=2pt}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{Muted}测控电路\enspace /\enspace\bookname}
+\fancyhead[R]{\small\color{Muted}\currentchapter}
+\fancyfoot[L]{\footnotesize\color{Muted}806 考研\quad 2026.10 整理}
+\fancyfoot[R]{\small\thepage\,/\,\pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.7pt}
+\newcommand{\currentchapter}{阅读导航}
+\newif\iffirsttopic
+\firsttopicfalse
+\newcommand{\chaptertitle}[2]{\clearpage\renewcommand{\currentchapter}{第#1章\enspace #2}\phantomsection\section*{第#1章\quad #2}\addcontentsline{toc}{section}{第#1章\quad #2}\firsttopictrue}
+\newcommand{\topic}[3]{\iffirsttopic\firsttopicfalse\else\clearpage\fi\phantomsection\subsection*{#1\quad #2}\addcontentsline{toc}{subsection}{#1\quad #2}{\small\color{Accent}#3\par}\vspace{3pt}}
+\newcommand{\qpage}[2]{\iffirsttopic\firsttopicfalse\else\clearpage\fi\phantomsection\subsection*{#1\quad #2}\addcontentsline{toc}{subsection}{#1\quad #2}\quickpriority{#1}}
+\newcommand{\quickpriority}[1]{\ifcsdef{priority@#1}{{\footnotesize\color{Accent}\csuse{priority@#1}\par}}{}}
+\input{priority_tags.tex}
+\newcommand{\src}[1]{{\footnotesize\color{Muted}资料定位：#1\par}\vspace{3pt}}
+\newcommand{\fig}[3]{\par\vspace{4pt}\noindent\begin{minipage}{\linewidth}\centering\includegraphics[width=#2\linewidth,height=0.36\textheight,keepaspectratio]{#1}\par\vspace{2pt}{\footnotesize\color{Muted}#3}\end{minipage}\par\vspace{4pt}}
+\newcommand{\note}[1]{\begin{tcolorbox}[enhanced,breakable,colback=Pale,colframe=Accent,boxrule=0pt,leftrule=2pt,arc=0pt,left=8pt,right=8pt,top=6pt,bottom=6pt]#1\end{tcolorbox}}
+\newcommand{\sourceappendix}[1]{\clearpage\renewcommand{\currentchapter}{资料与题型索引}\phantomsection\section*{#1}\addcontentsline{toc}{section}{#1}}

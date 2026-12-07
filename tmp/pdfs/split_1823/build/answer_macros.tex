@@ -1,0 +1,83 @@
+\newcommand{\DiffAnswer}[4]{%
+令 $a={#1}$，$b={#2}$。原解将输出写为
+\[U_o=-a#3+b#4.\]
+记 $U_{\mathrm{CM}}=(#3+#4)/2$，$U_{\mathrm{DM}}=#4-#3$。代入后得到
+\[\begin{aligned}
+U_o&=-a\left(U_{\mathrm{CM}}-\frac{U_{\mathrm{DM}}}{2}\right)
++b\left(U_{\mathrm{CM}}+\frac{U_{\mathrm{DM}}}{2}\right)\\
+&=(b-a)U_{\mathrm{CM}}+\frac{a+b}{2}U_{\mathrm{DM}}.
+\end{aligned}\]
+故 $K_d=(a+b)/2$，$K_c=b-a$，$\mathrm{CMRR}=K_d/K_c$。}
+
+\newcommand{\Bootstrap}{%
+\[\begin{aligned}
+u_{o1}&=-\frac{R_3}{R_1}u_i, &u_{o2}&=\frac{2R_1}{R_3}\frac{R_3}{R_1}u_i=2u_i,\\
+i&=i_1-i_2=\frac{u_i}{R_1}-\frac{u_i}{R_2}
+=\frac{R_2-R_1}{R_1R_2}u_i, &R_i&=\frac{u_i}{i}=\frac{R_1R_2}{R_2-R_1}.
+\end{aligned}\]}
+
+\newcommand{\SKEquations}{%
+原解写出的节点关系为
+\[\begin{cases}
+\dfrac{U_i-U_1}{R_1}=\dfrac{U_1-U_P}{R_2}+sC_1(U_1-U_o),\\[5pt]
+U_P=U_N=\dfrac{R}{R+R_0},\qquad U_P=\dfrac{U_1}{1+sR_2C_2}.
+\end{cases}\]
+联立所得传递函数为
+\[H(s)=\frac{U_o}{U_i}=\frac{K_p\omega_0^2}{s^2+\alpha\omega_0s+\omega_0^2},\]
+其中
+\[\begin{gathered}
+K_p=1+\frac{R_0}{R},\qquad \omega_0=\frac{1}{\sqrt{R_1R_2C_1C_2}},\\
+\alpha\omega_0=\frac1{C_1}\left(\frac1{R_1}+\frac1{R_2}\right)-\frac{R_0}{RR_2C_2}.
+\end{gathered}\]}
+
+\newcommand{\SKQ}{%
+\[f_0=\frac{1}{2\pi\sqrt{R_1R_2C_1C_2}},\qquad
+Q=\frac{\omega_0}{\alpha\omega_0}=\frac1\alpha.\]
+\[\alpha=-\frac{R_0}{R}\sqrt{\frac{R_1C_1}{R_2C_2}}
++\sqrt{\frac{R_1C_2}{R_2C_1}}+\sqrt{\frac{R_2C_2}{R_1C_1}}.\]}
+
+\newcommand{\VFThreshold}{%
+稳压管 $\mathrm{VS}_2$、$\mathrm{VS}_3$ 决定限幅电压 $U_Z$，比较器正相端门限为
+\[U_1=-U\frac{R_7}{R_6+R_7}+U_Z\frac{R_6}{R_6+R_7},\qquad
+U_2=-U\frac{R_7}{R_6+R_7}-U_Z\frac{R_6}{R_6+R_7}.\]}
+
+\newcommand{\VFProcess}{%
+选取合适参数，使 $U_2<U_1<0$。当 $u_i=0$ 时，积分器 $N_1$ 的输出 $u_C=0$，比较器输出为 $-U_Z$，开关管 $V$ 截止，门限为 $U_2$。
+\par 当 $u_i>0$ 时，$u_C$ 向负方向变化。当 $u_C\le U_2$ 时，比较器翻转到 $+U_Z$，$V$ 导通，$C$ 经 $R_3$ 放电，$u_C$ 回升。正反馈将门限切换至 $U_1$。当 $u_C\ge U_1$ 时，比较器回到 $-U_Z$，$V$ 截止，门限回到 $U_2$，开始下一次积分。
+\par $u_i$ 越大，积分斜率越大，达到门限所需时间越短，输出脉冲频率越高。}
+
+\newcommand{\VFTimes}{%
+积分器输出从 $U_1$ 下降至 $U_2$，因此
+\[u_C(t)=U_1-\frac1{R_1C}\int_0^t u_i\,\mathrm dt,\qquad T_1=\frac{R_1C(U_1-U_2)}{u_i}.\]
+放电电流随电压变化，用平均值近似可得
+\[|I|\approx\left|\frac{U_1+U_2}{2(R_3+r_{ce})}\right|,\qquad
+T_2=C\left|\frac{U_2-U_1}{I}\right|.\]
+\[T=T_1+T_2=(U_1-U_2)C\left[\frac{R_1}{u_i}+\left|\frac{2(R_3+r_{ce})}{U_1+U_2}\right|\right].\]
+由 $T_1\gg T_2$ 得 $T\approx T_1$，故 $f_0\approx1/T=u_i/[R_1C(U_1-U_2)]$。}
+
+\newcommand{\PIOriginal}{%
+原解将输出写为比例项和积分项的叠加，并给出波形。
+\[u_o=-\frac{R_2}{R_1}u_i-\frac1{RC}\int_0^t u_i\,\mathrm dt.\]}
+
+\newcommand{\DACCurrent}{%
+各位支路电流按位权相加，原解以 $I_R=U_R/R$ 写为
+\[I_o=d_1\frac{I_R}{2}+d_2\frac{I_R}{2^2}+\cdots+d_n\frac{I_R}{2^n}
+=\frac{U_R}{R}\sum_{i=1}^{n}\frac{d_i}{2^i}.\]}
+
+\newcommand{\ChargeProcess}{%
+假设 $u_i>0$。积分器 $N_1$ 的输出下降到零时，比较器 $N_2$ 翻转并触发单稳定时器。定时器输出宽度为 $t_0$ 的脉冲，使开关接通恒流源。取 $I_s>i$，则 $u_C$ 向上斜变。
+\par 定时结束后开关断开，输入电流 $i=u_i/R$ 使 $u_C$ 负向斜变。再次过零时触发下一个定宽脉冲，循环往复。}
+
+\newcommand{\ChargeEquations}{%
+一个周期内电容净电荷变化为零，故
+\[\Delta Q_1=it_1,\quad \Delta Q_0=(I_s-i)t_0,\quad
+t_1=\left(\frac{I_s}{i}-1\right)t_0.\]
+\[f=\frac{1}{t_0+t_1}=\frac{i}{I_st_0}=\frac{u_i}{RI_st_0}.\]}
+
+\newcommand{\PSD}{%
+取 $R_1=R_2$、$R'_3=2R_3$。当 $U_C=1$、$\overline U_C=0$ 时，$V_1$ 截止、$V_2$ 导通，
+\[u_A=-\frac{R_2}{R_1}u_s,\qquad u_o=-\frac{R_4}{R_3}u_A-\frac{R_4}{R'_3}u_s
+=\frac{R_4}{2R_3}u_s.\]
+当 $U_C=0$、$\overline U_C=1$ 时，$V_1$ 导通、$V_2$ 截止，
+\[u_A=0,\qquad u_o=-\frac{R_4}{R'_3}u_s=-\frac{R_4}{2R_3}u_s.\]
+按原解，同相参考下 $u_o=\left|R_4u_s/(2R_3)\right|$，反相时取负值。}

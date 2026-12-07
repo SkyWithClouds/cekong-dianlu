@@ -1,0 +1,49 @@
+\newcommand{\EdgeGroup}[6]{%
+\begin{scope}[shift={(0,#1)}]
+\node[draw,minimum width=.61cm,minimum height=.44cm] (inv) at (1.34,0) {$1$};
+\node[draw,minimum width=.61cm,minimum height=.44cm] (buff) at (2.25,-1.55) {$1$};
+\node[draw,minimum width=.65cm,minimum height=.62cm] (gup) at (4.65,.82) {$\&$};
+\node[draw,minimum width=.65cm,minimum height=.62cm] (gdn) at (4.65,-1.12) {$\&$};
+\node[below,font=\scriptsize] at (inv.south) {$\mathrm{DG}_{#3}$};
+\node[below,font=\scriptsize] at (buff.south) {$\mathrm{DG}_{#4}$};
+\node[above,font=\scriptsize] at (gup.north) {$\mathrm{DG}_{#5}$};
+\node[above,font=\scriptsize] at (gdn.north) {$\mathrm{DG}_{#6}$};
+\draw (0,0) node[left] {$#2$} to[short,o-] (inv.west)
+ (.5,0) to[short,*-] (.5,1.02) -- (gup.west |- 0,1.02);
+\draw (inv.east) node[ocirc]{} -- (1.95,0) coordinate(s) |- (gdn.west |- 0,-.92)
+ (s) |- (buff.west) (s) |- (2.42,.60) to[R,l=$R_{\ifnum#3=1 1\else3\fi}$]
+ (3.60,.60) coordinate(u) -- (gup.west |- 0,.60)
+ (u) to[C,*-] (3.60,-.18) node[ground]{};
+\node[right,font=\scriptsize] at (3.76,.12) {$C_{\ifnum#3=1 1\else3\fi}$};
+\fill (s) circle[radius=1.1pt];
+\draw (buff.east) node[ocirc]{} to[R,l_=$R_{\ifnum#3=1 2\else4\fi}$]
+ (4.05,-1.55) coordinate(d) -- (4.05,-1.30) -- (gdn.west |- 0,-1.30)
+ (d) to[C,*-] (4.05,-2.35) node[ground]{};
+\node[right,font=\scriptsize] at (4.20,-1.96) {$C_{\ifnum#3=1 2\else4\fi}$};
+\draw (gup.east) to[short,-o] ++(.49,0) node[right] {$#2'$}
+ (gdn.east) to[short,-o] ++(.49,0) node[right] {$\overline{#2}'$};
+\end{scope}}
+\newcommand{\LogicGates}[8]{%
+\begin{scope}[shift={(#1,#2)}]
+\draw (0,-.12) rectangle (1.52,3.44);
+\draw (.66,-.12)--(.66,3.44);
+\node at (1.08,1.66) {$\ge1$};
+\foreach \y/\t/\v in {3.00/#4,2.10/#5,1.20/#6,.30/#7}{
+  \node[font=\scriptsize] at (.33,\y) {$\&$};
+  \draw (-.46,{\y+.20}) node[left,inner sep=1.2pt,font=\scriptsize] {$\t$}
+   -- (0,{\y+.20});
+  \draw (-.46,{\y-.20}) node[left,inner sep=1.2pt,font=\scriptsize] {$\v$}
+   -- (0,{\y-.20});}
+\foreach \y in {.75,1.65,2.55}{\draw (0,\y)--(.66,\y);}
+\draw (1.52,1.66) node[ocirc]{} to[short,-o] (2.06,1.66) node[right] {$#8$};
+\node[below] at (.78,-.12) {$\mathrm{DG}_{#3}$};
+\end{scope}}
+\expandafter\def\csname diagram-logic\endcsname{%
+\resizebox{.76\linewidth}{!}{\begin{circuitikz}[x=.96cm,y=.84cm]
+\EdgeGroup{5.05}{A}{1}{2}{3}{4}
+\EdgeGroup{.55}{B}{6}{7}{8}{9}
+\LogicGates{7.35}{3.65}{5}
+ {\overline B'/\overline A}{B'/A}{A'/\overline B}{\overline A'/B}{u_{o1}}
+\LogicGates{7.35}{-.75}{10}
+ {\overline A/B'}{\overline B'/A}{\overline A'/\overline B}{A'/B}{u_{o2}}
+\end{circuitikz}}}

@@ -1,0 +1,78 @@
+{
+  "q26": {
+    "filename": "测控电路_2026年真题.pdf",
+    "pages": 4,
+    "paper": "A4 (210 × 297 mm)",
+    "question_pages": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 4
+    },
+    "review_sections": 0,
+    "forbidden_terms": [],
+    "log_errors": [],
+    "sha256": "48e0acb14139b478d60158683870c831e8c0ea4088081a818b6a48764c46f8fa"
+  },
+  "a26": {
+    "filename": "测控电路_2026年答案.pdf",
+    "pages": 7,
+    "paper": "A4 (210 × 297 mm)",
+    "question_pages": {
+      "1": 1,
+      "2": 2,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 5,
+      "7": 6,
+      "8": 7
+    },
+    "review_sections": 8,
+    "forbidden_terms": [],
+    "log_errors": [],
+    "sha256": "b1f3d5d1b90f70de58cae2309064b3ab0a9a0c555552ac99649592672bcaea3a"
+  },
+  "q25": {
+    "filename": "测控电路_2025年真题.pdf",
+    "pages": 3,
+    "paper": "A4 (210 × 297 mm)",
+    "question_pages": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 3,
+      "6": 3,
+      "7": 3,
+      "8": 3
+    },
+    "review_sections": 0,
+    "forbidden_terms": [],
+    "log_errors": [],
+    "sha256": "aa9a64af999dd69ebf816ac9ed59431e6319da7892186e257f09aba5b6e7a711"
+  },
+  "a25": {
+    "filename": "测控电路_2025年答案.pdf",
+    "pages": 6,
+    "paper": "A4 (210 × 297 mm)",
+    "question_pages": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 3,
+      "5": 4,
+      "6": 4,
+      "7": 5,
+      "8": 6
+    },
+    "review_sections": 8,
+    "forbidden_terms": [],
+    "log_errors": [],
+    "sha256": "5fee1f664cee472eb8afa66b18a7b4fb4386838c83ceacc9d2ea307c1887e0fc"
+  }
+}

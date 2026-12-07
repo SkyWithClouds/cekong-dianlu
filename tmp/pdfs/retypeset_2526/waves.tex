@@ -1,0 +1,127 @@
+\newcommand{\Axis}[3]{\draw[->,gray!73] (0,#2)--(#3,#2) node[right,black] {$t$};
+\node[left] at (-.08,#2+.13) {$#1$};}
+\newcommand{\PSInput}[1]{%
+\begin{tikzpicture}[x=.83cm,y=.68cm]
+\Axis{u_c}{1.3}{5.15}\Axis{u_s}{0}{5.15}
+\draw (0,1.3)--(1.2,1.3)--(1.2,.96)--(2.4,.96)--(2.4,1.3)
+ --(3.6,1.3)--(3.6,.96)--(4.8,.96)--(4.8,1.3)--(5,1.3);
+\draw plot[domain=0:5,samples=95] (\x,{.42*sin(150*\x+#1)});
+\end{tikzpicture}}
+\newcommand{\PSOut}[2]{%
+\begin{tikzpicture}[x=.83cm,y=.68cm]
+\Axis{u_c}{2.6}{5.15}\Axis{u_s}{1.3}{5.15}\Axis{u_o}{0}{5.15}
+\draw (0,2.6)--(1.2,2.6)--(1.2,2.26)--(2.4,2.26)--(2.4,2.6)
+ --(3.6,2.6)--(3.6,2.26)--(4.8,2.26)--(4.8,2.6)--(5,2.6);
+\draw plot[domain=0:5,samples=95] (\x,{1.3+.42*sin(150*\x+#1)});
+\foreach \i in {0,...,3}{
+ \draw plot[domain=1.2*\i:1.2*(\i+1),samples=28]
+  (\x,{.42*#2*cos(180*\i)*sin(150*\x+#1)});}
+\ifnum#1=90 \foreach \i in {1,...,3}{
+ \draw ({1.2*\i},.42)--({1.2*\i},-.42);}
+\fi
+\end{tikzpicture}}
+\expandafter\def\csname diagram-pswaves\endcsname{%
+\begin{minipage}[t]{.47\linewidth}\centering\PSOut{0}{-1}\FigureLabel{对应图（b）}\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}\centering\PSOut{90}{1}\FigureLabel{对应图（d）}\end{minipage}}
+\newcommand{\PulseRow}[4]{%
+\def\prevt{0}\draw[gray!64] (0,#2)--(6.6,#2);
+\node[left] at (-.07,#2+.15) {$#1$};
+\foreach \t in {#3}{%
+ \draw ($(\prevt,#2)+(0,#4)$) -- ($(\t,#2)+(0,#4)$)
+ -- ($(\t,#2)+(0,{.32-#4})$) -- ($(\t,#2)+(.19,{.32-#4})$)
+ -- ($(\t,#2)+(.19,#4)$);
+ \xdef\prevt{\t+.19}}
+\draw ($(\prevt,#2)+(0,#4)$)--($(6.52,#2)+(0,#4)$);}
+\newcommand{\LogicWave}[1]{%
+\begin{tikzpicture}[x=.65cm,y=.56cm]
+\foreach \x in {.55,1.25,...,6.2}{\draw[densely dotted,gray!62] (\x,-.08)--(\x,5.65);}
+\node[left] at (-.07,5.33) {$A$};
+\node[left] at (-.07,4.48) {$B$};
+\draw (0,5.15) -- (.55,5.15) -- (.55,5.47) -- (1.95,5.47) -- (1.95,5.15)
+ -- (3.35,5.15) -- (3.35,5.47) -- (4.75,5.47) -- (4.75,5.15) -- (6.15,5.15)
+ -- (6.15,5.47) -- (6.52,5.47);
+\ifnum#1=1
+ \draw (0,4.30)--(1.25,4.30)--(1.25,4.62)--(2.65,4.62)--(2.65,4.30)
+ --(4.05,4.30)--(4.05,4.62)--(5.45,4.62)--(5.45,4.30)--(6.52,4.30);
+ \PulseRow{A'}{3.45}{.55,3.35,6.15}{0}
+ \PulseRow{B'}{2.60}{1.25,4.05}{0}
+ \PulseRow{\overline A'}{1.75}{1.95,4.75}{0}
+ \PulseRow{\overline B'}{.90}{2.65,5.45}{0}
+ \PulseRow{u_{o1}}{.05}{.55,1.25,1.95,2.65,3.35,4.05,4.75,5.45,6.15}{.32}
+ \node[left] at (-.07,-.58) {$u_{o2}$};\draw (0,-.48)--(6.52,-.48);
+\else
+ \draw (0,4.62)--(1.25,4.62)--(1.25,4.30)--(2.65,4.30)--(2.65,4.62)
+ --(4.05,4.62)--(4.05,4.30)--(5.45,4.30)--(5.45,4.62)--(6.52,4.62);
+ \PulseRow{A'}{3.45}{.55,3.35,6.15}{0}
+ \PulseRow{B'}{2.60}{2.65,5.45}{0}
+ \PulseRow{\overline A'}{1.75}{1.95,4.75}{0}
+ \PulseRow{\overline B'}{.90}{1.25,4.05}{0}
+ \node[left] at (-.07,.22) {$u_{o1}$};\draw (0,.32)--(6.52,.32);
+ \PulseRow{u_{o2}}{-.80}{.55,1.25,1.95,2.65,3.35,4.05,4.75,5.45,6.15}{.32}
+\fi
+\end{tikzpicture}}
+\expandafter\def\csname diagram-logicwaves\endcsname{%
+\begin{minipage}[t]{.47\linewidth}\centering\LogicWave{1}\FigureLabel{正向运动}\end{minipage}\hfill
+\begin{minipage}[t]{.47\linewidth}\centering\LogicWave{0}\FigureLabel{反向运动}\end{minipage}}
+\expandafter\def\csname diagram-piwave\endcsname{%
+\begin{tikzpicture}[x=.92cm,y=.72cm]
+\Axis{u_i}{2}{7.6}\Axis{u_o}{0}{7.6}
+\draw[densely dotted] (0,2.46) node[above left] {$U_i$} -- (7.3,2.46);
+\draw (0,2.46)--(.9,2.46)--(.9,1.54)--(1.8,1.54)--(1.8,2.46)--(2.7,2.46)
+ --(2.7,1.54)--(3.6,1.54)--(3.6,2.46)--(4.5,2.46)--(4.5,1.54)
+ --(5.4,1.54)--(5.4,2.46)--(6.3,2.46)--(6.3,1.54)--(7.2,1.54);
+\foreach \x in {.9,1.8,...,7.2}{\draw[densely dotted,gray] (\x,1.42)--(\x,-1.05);}
+\draw (0,0)--(0,-.30)--(.9,-.95)--(.9,-.35)--(1.8,.30)--(1.8,-.30)--(2.7,-.95)
+ --(2.7,-.35)--(3.6,.30)--(3.6,-.30)--(4.5,-.95)--(4.5,-.35)
+ --(5.4,.30)--(5.4,-.30)--(6.3,-.95)--(6.3,-.35)--(7.2,.30);
+\draw[<->] (2.78,-.95)--(2.78,-.35) ;
+\node[below] at (3.44,-1.19) {$2R_2U_i/R_1$};
+\node[below left] at (-.18,-.32) {$-R_2U_i/R_1$};
+\end{tikzpicture}}
+\expandafter\def\csname diagram-fvwave\endcsname{%
+\begin{minipage}[t]{.54\linewidth}\centering
+\begin{tikzpicture}[x=.72cm,y=.64cm]
+\Axis{u_i}{2.5}{8.15}\Axis{u_1}{1.25}{8.15}\Axis{u_2}{0}{8.15}
+\draw[dashed,gray] (0,2.69)--(7.95,2.69) (0,2.31)--(7.95,2.31);
+\draw plot[domain=0:7.9,samples=120] (\x,{2.5+.55*sin(90*\x)});
+\draw (0,1.7)--(.22,1.7)--(.22,.8)--(2.22,.8)--(2.22,1.7)--(4.22,1.7)
+ --(4.22,.8)--(6.22,.8)--(6.22,1.7)--(7.9,1.7);
+\draw[densely dotted] (0,.44) node[above left] {$U_m$}--(7.9,.44);
+\draw (0,0)--(2.22,0)--(2.22,.44)--(2.72,.44)--(2.72,0)--(6.22,0)--(6.22,.44)--(6.72,.44)--(6.72,0)--(7.9,0);
+\foreach \x in {2.22,6.22}{\draw[densely dotted,gray] (\x,2.25)--(\x,0);}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[t]{.42\linewidth}\centering
+\begin{tikzpicture}[x=.72cm,y=.64cm]
+\Axis{u_2}{2.5}{5.65}\Axis{u_N}{1.25}{5.65}\Axis{u_P}{0}{5.65}
+\draw[densely dotted] (1,0)--(1,3.05) (3.45,0)--(3.45,3.05);
+\draw (0,2.5)--(1,2.5)--(1,3.02)--(3.45,3.02)--(3.45,2.5)--(5.2,2.5);
+\node[right] at (5.1,3.02) {$U_m$};
+\draw[<->] (1.03,2.78)--(3.42,2.78) node[midway,above] {$T_w$};
+\draw (0,.91)--(1,.91)--(1,2.03) to[out=-65,in=180] (1.64,1.68)
+ --(3.45,1.68)--(3.45,.91)--(5.2,.91);
+\draw[dashed,gray] (3.45,1.68)--(5.2,1.68) node[right,black] {$U_H$};
+\node[right] at (5.75,1.03) {$U_L$};
+\draw (0,.05)--(1,.05) to[out=9,in=-23] (3.45,.62)
+ to[out=-46,in=180] (4.34,.05)--(5.2,.05);
+\node[below,font=\scriptsize] at (4.85,-.02) {$ER_6/(R+R_6)$};
+\draw[dashed,gray] (1,.62)--(5.2,.62) node[right,black] {$U_H$};
+\end{tikzpicture}
+\end{minipage}}
+\expandafter\def\csname diagram-chainwave\endcsname{%
+\begin{tikzpicture}[x=1.05cm,y=.57cm]
+\foreach \x in {0,...,8}{\draw[densely dotted,gray] (\x,-.07)--(\x,6.25);}
+\Axis{u_s}{6}{8.4}
+\draw plot[domain=0:8,samples=95] (\x,{6+.42*sin(45*\x)});
+\foreach \label/\y/\row in {1/5/{0,0,0,0,1,1,1,1},2/4/{0,0,0,1,1,1,1,0},
+ 3/3/{0,0,1,1,1,1,0,0},4/2/{0,1,1,1,1,0,0,0},
+ u_{o1}/1/{0,0,1,1,0,0,1,1},u_{o2}/0/{0,1,1,0,0,1,1,0}}{
+ \draw[gray!65] (0,\y)--(8,\y);
+ \node[left] at (0,\y+.18) {$\label$};
+ \foreach \h [count=\i from 0,remember=\h as \old (initially 0)] in \row {
+  \ifnum\i>0 \draw (\i,{\y+.4*\old})--(\i,{\y+.4*\h});\fi
+  \draw (\i,{\y+.4*\h})--({\i+1},{\y+.4*\h});}}
+\foreach \x/\a in {0/0,2/90,4/180,6/270,8/360}
+ {\node[below] at (\x,-.1) {$\a^\circ$};}
+\end{tikzpicture}}
+
