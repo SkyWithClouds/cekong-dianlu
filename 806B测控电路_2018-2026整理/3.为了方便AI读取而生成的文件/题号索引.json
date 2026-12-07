@@ -1,0 +1,2123 @@
+[
+  {
+    "year": 2018,
+    "question": 1,
+    "topic": "差模与共模增益",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      1
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      29
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 2,
+    "topic": "自举输入电阻",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      1
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      29
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 3,
+    "topic": "开关式相敏检波",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      2
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      30
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 4,
+    "topic": "二极管包络检波",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      2
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      30
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 5,
+    "topic": "压控电压源低通滤波器",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      3
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      31
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 6,
+    "topic": "光栅微机细分",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      3
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      32
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p04.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 7,
+    "topic": "积分复原式 V/f",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      4
+    ],
+    "answer_pdf_pages": [
+      4,
+      5
+    ],
+    "answer_source_pages": [
+      32,
+      33
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p04.png",
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2018,
+    "question": 8,
+    "topic": "比例积分与方波",
+    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      4
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      33
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 1,
+    "topic": "自举组合电路",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      5
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      34
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 2,
+    "topic": "R-2R 数模转换",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      5
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      34
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 3,
+    "topic": "三运放差动放大",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      6
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      34
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 4,
+    "topic": "全波线性整流",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      6
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      35
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 5,
+    "topic": "二阶低通滤波",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      7
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      36
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 6,
+    "topic": "运放积分与电荷",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      7
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      37
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p04.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 7,
+    "topic": "电荷平衡式 V/f",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      8
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      37
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p04.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2019,
+    "question": 8,
+    "topic": "电阻链二倍频细分",
+    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      8
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      38
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 1,
+    "topic": "双运放差动放大",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      9
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      39
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 2,
+    "topic": "差模与共模输入阻抗",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      9
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      40
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 3,
+    "topic": "精密检波与相敏检波",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      10
+    ],
+    "answer_pdf_pages": [
+      2,
+      3
+    ],
+    "answer_source_pages": [
+      40,
+      41
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p02.png",
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 4,
+    "topic": "有源滤波器",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      10
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      41
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 5,
+    "topic": "减法运算电路设计",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      11
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      41
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 6,
+    "topic": "双积分 ADC",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      11
+    ],
+    "answer_pdf_pages": [
+      3,
+      4
+    ],
+    "answer_source_pages": [
+      41,
+      42
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png",
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p04.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 7,
+    "topic": "LM131 频率电压转换",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      12
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      43
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2020,
+    "question": 8,
+    "topic": "计算机光栅细分",
+    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      12
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      43
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 1,
+    "topic": "差模与共模增益",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      13
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      44
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 2,
+    "topic": "斩波稳零放大",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      13
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      45
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 3,
+    "topic": "整流检波与波形",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      14
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      46
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 4,
+    "topic": "压控低通滤波",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      14
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      47
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p04.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 5,
+    "topic": "电荷平衡式 V/f",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      15
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      48
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 6,
+    "topic": "单稳四细分辨向",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      15
+    ],
+    "answer_pdf_pages": [
+      6
+    ],
+    "answer_source_pages": [
+      49
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p06.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 7,
+    "topic": "R-2R 数模转换",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      16
+    ],
+    "answer_pdf_pages": [
+      7
+    ],
+    "answer_source_pages": [
+      50
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p07.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2021,
+    "question": 8,
+    "topic": "运放加减法设计",
+    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      16
+    ],
+    "answer_pdf_pages": [
+      7
+    ],
+    "answer_source_pages": [
+      50
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p07.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 1,
+    "topic": "反相电桥",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      17
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      51
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 2,
+    "topic": "比例积分与方波",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      17
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      51
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 3,
+    "topic": "二阶低通滤波",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      18
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      52
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 4,
+    "topic": "开关式全波相敏检波",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      18
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      53
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 5,
+    "topic": "滞回门限与脉冲频率",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      19
+    ],
+    "answer_pdf_pages": [
+      4,
+      5
+    ],
+    "answer_source_pages": [
+      54,
+      55
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p04.png",
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 6,
+    "topic": "加权电阻 DAC",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      19
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      55
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2022,
+    "question": 7,
+    "topic": "电阻失配与共模抑制比",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      20
+    ],
+    "answer_pdf_pages": [
+      6
+    ],
+    "answer_source_pages": [
+      56
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p06.png"
+    ],
+    "note": "题面印 ε=0.01；原答的近似数值与其公式代入该 ε 有出入。保留原值。"
+  },
+  {
+    "year": 2022,
+    "question": 8,
+    "topic": "运放加减法设计",
+    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      20
+    ],
+    "answer_pdf_pages": [
+      7
+    ],
+    "answer_source_pages": [
+      57
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p07.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "question": 1,
+    "topic": "两级放大与共模抑制比",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      21
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      58
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p01.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "question": 2,
+    "topic": "电桥输出",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      21
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      59
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "question": 3,
+    "topic": "多反馈低通滤波",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      22
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      60
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "question": 4,
+    "topic": "微分电路与实用性",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      22
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      60
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "question": 5,
+    "topic": "精密整流型相敏检波",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      23
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      61
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p04.png"
+    ],
+    "note": "历年汇编的末两问均印作（3）。保留原编号。"
+  },
+  {
+    "year": 2023,
+    "question": 6,
+    "topic": "逐次比较 ADC",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      24
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      61
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p04.png"
+    ],
+    "note": "汇编参考答案的逐次比较记录含数字量及比较判据疑点，原页保留。"
+  },
+  {
+    "year": 2023,
+    "question": 7,
+    "topic": "光栅细分与位移",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      24
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      62
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2023,
+    "question": 8,
+    "topic": "JFET 切换增益设计",
+    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      24
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      62
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2024,
+    "question": 1,
+    "topic": "双运放差模增益与失配",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      25
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      63
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p01.png"
+    ],
+    "note": "题面印 ε=0.01；原答的近似数值与其公式代入该 ε 有出入。保留原值。"
+  },
+  {
+    "year": 2024,
+    "question": 2,
+    "topic": "自动调零运放",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      25
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      64
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p02.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2024,
+    "question": 3,
+    "topic": "二阶低通设计",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      26
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      65
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2024,
+    "question": 4,
+    "topic": "积分电路",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      26
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      65
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p03.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2024,
+    "question": 5,
+    "topic": "高阻全波整流",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      27
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      66
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p04.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2024,
+    "question": 6,
+    "topic": "集成 V/F 转换",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      27
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      67
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2024,
+    "question": 7,
+    "topic": "窗口检测与 LED",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      28
+    ],
+    "answer_pdf_pages": [
+      6
+    ],
+    "answer_source_pages": [
+      68
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p06.png"
+    ],
+    "note": "原答以电路图作答，图中可见「311」标注，题面给定 LM339。"
+  },
+  {
+    "year": 2024,
+    "question": 8,
+    "topic": "电阻链二倍频细分",
+    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
+    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "source": "1/806B历年真题.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      28
+    ],
+    "answer_pdf_pages": [
+      6
+    ],
+    "answer_source_pages": [
+      68
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p06.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2025,
+    "question": 1,
+    "topic": "双运放差动放大",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      21
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      25
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p01.png"
+    ],
+    "note": "扫描答案代入后的输出极性与其一般式不一致。"
+  },
+  {
+    "year": 2025,
+    "question": 2,
+    "topic": "斩波稳零放大",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      21
+    ],
+    "answer_pdf_pages": [
+      1,
+      2
+    ],
+    "answer_source_pages": [
+      25,
+      26
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p01.png",
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p02.png"
+    ],
+    "note": "题干提及 Uo3；主运放图只有一个输出标记。"
+  },
+  {
+    "year": 2025,
+    "question": 3,
+    "topic": "开关式与精密整流型相敏检波",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      22
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      26
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p02.png"
+    ],
+    "note": "原题未列电阻匹配条件；部分图注靠近图边。"
+  },
+  {
+    "year": 2025,
+    "question": 4,
+    "topic": "频率电压转换",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      2,
+      3
+    ],
+    "question_source_pages": [
+      22,
+      23
+    ],
+    "answer_pdf_pages": [
+      2,
+      3
+    ],
+    "answer_source_pages": [
+      26,
+      27
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p02.png",
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p02.png",
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p03.png"
+    ],
+    "note": "扫描图中文字和下标部分重叠，见原页。"
+  },
+  {
+    "year": 2025,
+    "question": 5,
+    "topic": "单稳四细分辨向",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      23
+    ],
+    "answer_pdf_pages": [
+      3,
+      4
+    ],
+    "answer_source_pages": [
+      27,
+      28
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p03.png",
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p04.png"
+    ],
+    "note": "答案在原册 p27 将本题再次标为 4，第（3）问的辨向说明印作（4），按电路及波形对应。"
+  },
+  {
+    "year": 2025,
+    "question": 6,
+    "topic": "单位增益二阶高通设计",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      23
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      28
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p04.png"
+    ],
+    "note": "原答有电容下标重复。"
+  },
+  {
+    "year": 2025,
+    "question": 7,
+    "topic": "减法器设计",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      3,
+      4
+    ],
+    "question_source_pages": [
+      23,
+      24
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      28
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png",
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p04.png"
+    ],
+    "note": "扫描原答给出 X=10、Y=2.5、Z=X−Y−1=3.5，等式计算不一致。"
+  },
+  {
+    "year": 2025,
+    "question": 8,
+    "topic": "电源窗口监控与 LED",
+    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
+    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      24
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      29
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p05.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2026,
+    "question": 1,
+    "topic": "双运放差动放大",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      1
+    ],
+    "question_source_pages": [
+      3
+    ],
+    "answer_pdf_pages": [
+      1
+    ],
+    "answer_source_pages": [
+      13
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p01.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p01.png"
+    ],
+    "note": "回忆版题头电路名称、原答分子系数和分贝判据有疑点。"
+  },
+  {
+    "year": 2026,
+    "question": 2,
+    "topic": "自举与输入阻抗",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      2
+    ],
+    "question_source_pages": [
+      4
+    ],
+    "answer_pdf_pages": [
+      2
+    ],
+    "answer_source_pages": [
+      14
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p02.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p02.png"
+    ],
+    "note": "求实题面仅印图2、图3，注明图1为图3去掉 R2、C2。原册答案 p14 有图1。图2、图3的电容反馈接点不同。第（3）问对失调电压的表述有疑点。"
+  },
+  {
+    "year": 2026,
+    "question": 3,
+    "topic": "鉴相器",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      3
+    ],
+    "question_source_pages": [
+      5
+    ],
+    "answer_pdf_pages": [
+      3
+    ],
+    "answer_source_pages": [
+      15
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p03.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p03.png"
+    ],
+    "note": "原答未给所问电压幅值、鉴相条件及相位范围；答页保留其实际提供的解调内容。"
+  },
+  {
+    "year": 2026,
+    "question": 4,
+    "topic": "压控低通滤波",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      4
+    ],
+    "question_source_pages": [
+      6
+    ],
+    "answer_pdf_pages": [
+      4
+    ],
+    "answer_source_pages": [
+      16
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p04.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p04.png"
+    ],
+    "note": "题干未说明两电容是否相等；转折角频率的解释依赖条件。"
+  },
+  {
+    "year": 2026,
+    "question": 5,
+    "topic": "积分、微分与比例积分",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      5
+    ],
+    "question_source_pages": [
+      7
+    ],
+    "answer_pdf_pages": [
+      5
+    ],
+    "answer_source_pages": [
+      17
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p05.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p05.png"
+    ],
+    "note": "求实原题从上至下是微分、积分电路，与前两小问的提问顺序相反。"
+  },
+  {
+    "year": 2026,
+    "question": 6,
+    "topic": "单稳态频率电压转换",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      6
+    ],
+    "question_source_pages": [
+      8
+    ],
+    "answer_pdf_pages": [
+      5,
+      6
+    ],
+    "answer_source_pages": [
+      17,
+      18
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p06.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p05.png",
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p06.png"
+    ],
+    "note": ""
+  },
+  {
+    "year": 2026,
+    "question": 7,
+    "topic": "比较器与 JFET 切换增益",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      7
+    ],
+    "question_source_pages": [
+      9
+    ],
+    "answer_pdf_pages": [
+      6,
+      7
+    ],
+    "answer_source_pages": [
+      18,
+      19
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p07.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p06.png",
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p07.png"
+    ],
+    "note": "求实题面原 p9 的本年条件为高于 2.5 时输出 2ui、低于时输出 −ui；所附旧题图为 +ui/−ui。答案原 p18–19 则按 +2ui/−2ui 作答，且图有两级运放；与仅用一个 741 的要求不合，原印公式有残缺字符。"
+  },
+  {
+    "year": 2026,
+    "question": 8,
+    "topic": "电阻链倍频细分",
+    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
+    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+    "question_pdf_pages": [
+      8
+    ],
+    "question_source_pages": [
+      10
+    ],
+    "answer_pdf_pages": [
+      8
+    ],
+    "answer_source_pages": [
+      20
+    ],
+    "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+    "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+    "question_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/真题/页图/p08.png"
+    ],
+    "answer_page_images": [
+      "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p08.png"
+    ],
+    "note": "原答以前两问的图与第（3）问的 20 细分作答，文字说明不全。"
+  }
+]
