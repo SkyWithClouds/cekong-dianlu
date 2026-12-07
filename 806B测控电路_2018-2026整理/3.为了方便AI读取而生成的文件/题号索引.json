@@ -3,8 +3,8 @@
     "year": 2018,
     "question": 1,
     "topic": "差模与共模增益",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -32,8 +32,8 @@
     "year": 2018,
     "question": 2,
     "topic": "自举输入电阻",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -61,8 +61,8 @@
     "year": 2018,
     "question": 3,
     "topic": "开关式相敏检波",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -90,8 +90,8 @@
     "year": 2018,
     "question": 4,
     "topic": "二极管包络检波",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -119,8 +119,8 @@
     "year": 2018,
     "question": 5,
     "topic": "压控电压源低通滤波器",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -148,8 +148,8 @@
     "year": 2018,
     "question": 6,
     "topic": "光栅微机细分",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -177,8 +177,8 @@
     "year": 2018,
     "question": 7,
     "topic": "积分复原式 V/f",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -209,8 +209,8 @@
     "year": 2018,
     "question": 8,
     "topic": "比例积分与方波",
-    "question_pdf": "2.整理好的真题/2018/2018年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2018/2018年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -238,8 +238,8 @@
     "year": 2019,
     "question": 1,
     "topic": "自举组合电路",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -267,8 +267,8 @@
     "year": 2019,
     "question": 2,
     "topic": "R-2R 数模转换",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -296,8 +296,8 @@
     "year": 2019,
     "question": 3,
     "topic": "三运放差动放大",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -325,8 +325,8 @@
     "year": 2019,
     "question": 4,
     "topic": "全波线性整流",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -354,8 +354,8 @@
     "year": 2019,
     "question": 5,
     "topic": "二阶低通滤波",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -383,8 +383,8 @@
     "year": 2019,
     "question": 6,
     "topic": "运放积分与电荷",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -412,8 +412,8 @@
     "year": 2019,
     "question": 7,
     "topic": "电荷平衡式 V/f",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -441,8 +441,8 @@
     "year": 2019,
     "question": 8,
     "topic": "电阻链二倍频细分",
-    "question_pdf": "2.整理好的真题/2019/2019年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2019/2019年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -470,8 +470,8 @@
     "year": 2020,
     "question": 1,
     "topic": "双运放差动放大",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -499,8 +499,8 @@
     "year": 2020,
     "question": 2,
     "topic": "差模与共模输入阻抗",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -528,8 +528,8 @@
     "year": 2020,
     "question": 3,
     "topic": "精密检波与相敏检波",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -560,8 +560,8 @@
     "year": 2020,
     "question": 4,
     "topic": "有源滤波器",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -589,8 +589,8 @@
     "year": 2020,
     "question": 5,
     "topic": "减法运算电路设计",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -618,8 +618,8 @@
     "year": 2020,
     "question": 6,
     "topic": "双积分 ADC",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -650,8 +650,8 @@
     "year": 2020,
     "question": 7,
     "topic": "LM131 频率电压转换",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -679,8 +679,8 @@
     "year": 2020,
     "question": 8,
     "topic": "计算机光栅细分",
-    "question_pdf": "2.整理好的真题/2020/2020年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2020/2020年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -708,8 +708,8 @@
     "year": 2021,
     "question": 1,
     "topic": "差模与共模增益",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -737,8 +737,8 @@
     "year": 2021,
     "question": 2,
     "topic": "斩波稳零放大",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -766,8 +766,8 @@
     "year": 2021,
     "question": 3,
     "topic": "整流检波与波形",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -795,8 +795,8 @@
     "year": 2021,
     "question": 4,
     "topic": "压控低通滤波",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -824,8 +824,8 @@
     "year": 2021,
     "question": 5,
     "topic": "电荷平衡式 V/f",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -853,8 +853,8 @@
     "year": 2021,
     "question": 6,
     "topic": "单稳四细分辨向",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -882,8 +882,8 @@
     "year": 2021,
     "question": 7,
     "topic": "R-2R 数模转换",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -911,8 +911,8 @@
     "year": 2021,
     "question": 8,
     "topic": "运放加减法设计",
-    "question_pdf": "2.整理好的真题/2021/2021年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2021/2021年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -940,8 +940,8 @@
     "year": 2022,
     "question": 1,
     "topic": "反相电桥",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -969,8 +969,8 @@
     "year": 2022,
     "question": 2,
     "topic": "比例积分与方波",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -998,8 +998,8 @@
     "year": 2022,
     "question": 3,
     "topic": "二阶低通滤波",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -1027,8 +1027,8 @@
     "year": 2022,
     "question": 4,
     "topic": "开关式全波相敏检波",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -1056,8 +1056,8 @@
     "year": 2022,
     "question": 5,
     "topic": "滞回门限与脉冲频率",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -1088,8 +1088,8 @@
     "year": 2022,
     "question": 6,
     "topic": "加权电阻 DAC",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -1117,8 +1117,8 @@
     "year": 2022,
     "question": 7,
     "topic": "电阻失配与共模抑制比",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1146,8 +1146,8 @@
     "year": 2022,
     "question": 8,
     "topic": "运放加减法设计",
-    "question_pdf": "2.整理好的真题/2022/2022年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2022/2022年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1175,8 +1175,8 @@
     "year": 2023,
     "question": 1,
     "topic": "两级放大与共模抑制比",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -1204,8 +1204,8 @@
     "year": 2023,
     "question": 2,
     "topic": "电桥输出",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -1233,8 +1233,8 @@
     "year": 2023,
     "question": 3,
     "topic": "多反馈低通滤波",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -1262,8 +1262,8 @@
     "year": 2023,
     "question": 4,
     "topic": "微分电路与实用性",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -1291,8 +1291,8 @@
     "year": 2023,
     "question": 5,
     "topic": "精密整流型相敏检波",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -1320,8 +1320,8 @@
     "year": 2023,
     "question": 6,
     "topic": "逐次比较 ADC",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1349,8 +1349,8 @@
     "year": 2023,
     "question": 7,
     "topic": "光栅细分与位移",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1378,8 +1378,8 @@
     "year": 2023,
     "question": 8,
     "topic": "JFET 切换增益设计",
-    "question_pdf": "2.整理好的真题/2023/2023年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2023/2023年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1407,8 +1407,8 @@
     "year": 2024,
     "question": 1,
     "topic": "双运放差模增益与失配",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -1436,8 +1436,8 @@
     "year": 2024,
     "question": 2,
     "topic": "自动调零运放",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       1
@@ -1465,8 +1465,8 @@
     "year": 2024,
     "question": 3,
     "topic": "二阶低通设计",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -1494,8 +1494,8 @@
     "year": 2024,
     "question": 4,
     "topic": "积分电路",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       2
@@ -1523,8 +1523,8 @@
     "year": 2024,
     "question": 5,
     "topic": "高阻全波整流",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -1552,8 +1552,8 @@
     "year": 2024,
     "question": 6,
     "topic": "集成 V/F 转换",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       3
@@ -1581,8 +1581,8 @@
     "year": 2024,
     "question": 7,
     "topic": "窗口检测与 LED",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1610,8 +1610,8 @@
     "year": 2024,
     "question": 8,
     "topic": "电阻链二倍频细分",
-    "question_pdf": "2.整理好的真题/2024/2024年806B测控电路_真题（历年汇编）.pdf",
-    "answer_pdf": "2.整理好的真题/2024/2024年806B测控电路_参考答案（历年汇编）.pdf",
+    "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
     "source": "1/806B历年真题.pdf",
     "question_pdf_pages": [
       4
@@ -1639,8 +1639,8 @@
     "year": 2025,
     "question": 1,
     "topic": "双运放差动放大",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       1
@@ -1668,8 +1668,8 @@
     "year": 2025,
     "question": 2,
     "topic": "斩波稳零放大",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       1
@@ -1700,8 +1700,8 @@
     "year": 2025,
     "question": 3,
     "topic": "开关式与精密整流型相敏检波",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       2
@@ -1729,8 +1729,8 @@
     "year": 2025,
     "question": 4,
     "topic": "频率电压转换",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       2,
@@ -1764,8 +1764,8 @@
     "year": 2025,
     "question": 5,
     "topic": "单稳四细分辨向",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       3
@@ -1796,8 +1796,8 @@
     "year": 2025,
     "question": 6,
     "topic": "单位增益二阶高通设计",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       3
@@ -1825,8 +1825,8 @@
     "year": 2025,
     "question": 7,
     "topic": "减法器设计",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       3,
@@ -1857,8 +1857,8 @@
     "year": 2025,
     "question": 8,
     "topic": "电源窗口监控与 LED",
-    "question_pdf": "2.整理好的真题/2025/2025年806B测控电路_真题（求实扫描版）.pdf",
-    "answer_pdf": "2.整理好的真题/2025/2025年806B测控电路_参考答案（求实扫描版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       4
@@ -1886,8 +1886,8 @@
     "year": 2026,
     "question": 1,
     "topic": "双运放差动放大",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       1
@@ -1915,8 +1915,8 @@
     "year": 2026,
     "question": 2,
     "topic": "自举与输入阻抗",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       2
@@ -1944,8 +1944,8 @@
     "year": 2026,
     "question": 3,
     "topic": "鉴相器",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       3
@@ -1973,8 +1973,8 @@
     "year": 2026,
     "question": 4,
     "topic": "压控低通滤波",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       4
@@ -2002,8 +2002,8 @@
     "year": 2026,
     "question": 5,
     "topic": "积分、微分与比例积分",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       5
@@ -2031,8 +2031,8 @@
     "year": 2026,
     "question": 6,
     "topic": "单稳态频率电压转换",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       6
@@ -2063,8 +2063,8 @@
     "year": 2026,
     "question": 7,
     "topic": "比较器与 JFET 切换增益",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       7
@@ -2095,8 +2095,8 @@
     "year": 2026,
     "question": 8,
     "topic": "电阻链倍频细分",
-    "question_pdf": "2.整理好的真题/2026/2026年806B测控电路_真题（求实回忆版）.pdf",
-    "answer_pdf": "2.整理好的真题/2026/2026年806B测控电路_参考答案（求实回忆版）.pdf",
+    "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+    "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
     "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
     "question_pdf_pages": [
       8
