@@ -1,0 +1,827 @@
+{
+  "years": [
+    {
+      "year": 2018,
+      "n": 8,
+      "design": 1,
+      "strict": 0,
+      "new": 0,
+      "errata": 0,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 1,
+        "7": 1,
+        "8": 1
+      }
+    },
+    {
+      "year": 2019,
+      "n": 8,
+      "design": 1,
+      "strict": 0,
+      "new": 6,
+      "errata": 0,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "year": 2020,
+      "n": 8,
+      "design": 3,
+      "strict": 2,
+      "new": 7,
+      "errata": 0,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "year": 2021,
+      "n": 8,
+      "design": 1,
+      "strict": 1,
+      "new": 4,
+      "errata": 1,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "year": 2022,
+      "n": 8,
+      "design": 1,
+      "strict": 1,
+      "new": 4,
+      "errata": 1,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 2,
+        "7": 2,
+        "8": 0
+      }
+    },
+    {
+      "year": 2023,
+      "n": 8,
+      "design": 1,
+      "strict": 1,
+      "new": 6,
+      "errata": 2,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "year": 2024,
+      "n": 8,
+      "design": 2,
+      "strict": 2,
+      "new": 5,
+      "errata": 2,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "year": 2025,
+      "n": 8,
+      "design": 3,
+      "strict": 3,
+      "new": 3,
+      "errata": 8,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    },
+    {
+      "year": 2026,
+      "n": 8,
+      "design": 5,
+      "strict": 3,
+      "new": 7,
+      "errata": 8,
+      "chapters": {
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 1,
+        "6": 1,
+        "7": 2,
+        "8": 1
+      }
+    }
+  ],
+  "cycles": [
+    {
+      "key": "diff",
+      "topic": "单运放差模/共模增益",
+      "ids": [
+        "y2018-q1",
+        "y2021-q1"
+      ],
+      "years": [
+        2018,
+        2021
+      ],
+      "gaps": [
+        3
+      ],
+      "median": 3,
+      "absence": 5
+    },
+    {
+      "key": "boot",
+      "topic": "自举组合电路",
+      "ids": [
+        "y2018-q2",
+        "y2019-q1"
+      ],
+      "years": [
+        2018,
+        2019
+      ],
+      "gaps": [
+        1
+      ],
+      "median": 1,
+      "absence": 7
+    },
+    {
+      "key": "switchpsd",
+      "topic": "开关式全波相敏检波",
+      "ids": [
+        "y2018-q3",
+        "y2022-q4",
+        "y2025-q3"
+      ],
+      "years": [
+        2018,
+        2022,
+        2025
+      ],
+      "gaps": [
+        4,
+        3
+      ],
+      "median": 3.5,
+      "absence": 1
+    },
+    {
+      "key": "envelope",
+      "topic": "二极管包络检波时间常数",
+      "ids": [
+        "y2018-q4"
+      ],
+      "years": [
+        2018
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 8
+    },
+    {
+      "key": "lpf",
+      "topic": "VCVS二阶低通",
+      "ids": [
+        "y2018-q5",
+        "y2019-q5",
+        "y2020-q4",
+        "y2021-q4",
+        "y2022-q3",
+        "y2024-q3",
+        "y2026-q4"
+      ],
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2024,
+        2026
+      ],
+      "gaps": [
+        1,
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      "median": 1.0,
+      "absence": 0
+    },
+    {
+      "key": "micro",
+      "topic": "微机量化细分",
+      "ids": [
+        "y2018-q6",
+        "y2020-q8",
+        "y2023-q7"
+      ],
+      "years": [
+        2018,
+        2020,
+        2023
+      ],
+      "gaps": [
+        2,
+        3
+      ],
+      "median": 2.5,
+      "absence": 3
+    },
+    {
+      "key": "vfreset",
+      "topic": "积分复原式V/f",
+      "ids": [
+        "y2018-q7",
+        "y2022-q5"
+      ],
+      "years": [
+        2018,
+        2022
+      ],
+      "gaps": [
+        4
+      ],
+      "median": 4,
+      "absence": 4
+    },
+    {
+      "key": "pi",
+      "topic": "比例积分PI",
+      "ids": [
+        "y2018-q8",
+        "y2022-q2",
+        "y2026-q5"
+      ],
+      "years": [
+        2018,
+        2022,
+        2026
+      ],
+      "gaps": [
+        4,
+        4
+      ],
+      "median": 4.0,
+      "absence": 0
+    },
+    {
+      "key": "dac",
+      "topic": "R-2R DAC",
+      "ids": [
+        "y2019-q2",
+        "y2021-q7"
+      ],
+      "years": [
+        2019,
+        2021
+      ],
+      "gaps": [
+        2
+      ],
+      "median": 2,
+      "absence": 5
+    },
+    {
+      "key": "triple",
+      "topic": "三运放仪表放大器",
+      "ids": [
+        "y2019-q3"
+      ],
+      "years": [
+        2019
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 7
+    },
+    {
+      "key": "recthigh",
+      "topic": "高输入阻抗线性整流",
+      "ids": [
+        "y2019-q4",
+        "y2024-q5"
+      ],
+      "years": [
+        2019,
+        2024
+      ],
+      "gaps": [
+        5
+      ],
+      "median": 5,
+      "absence": 2
+    },
+    {
+      "key": "di",
+      "topic": "微分积分级联",
+      "ids": [
+        "y2019-q6"
+      ],
+      "years": [
+        2019
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 7
+    },
+    {
+      "key": "vfbalance",
+      "topic": "电荷平衡式V/f",
+      "ids": [
+        "y2019-q7",
+        "y2021-q5"
+      ],
+      "years": [
+        2019,
+        2021
+      ],
+      "gaps": [
+        2
+      ],
+      "median": 2,
+      "absence": 5
+    },
+    {
+      "key": "chain",
+      "topic": "电阻链二倍频细分",
+      "ids": [
+        "y2019-q8",
+        "y2024-q8",
+        "y2026-q8"
+      ],
+      "years": [
+        2019,
+        2024,
+        2026
+      ],
+      "gaps": [
+        5,
+        2
+      ],
+      "median": 3.5,
+      "absence": 0
+    },
+    {
+      "key": "dual",
+      "topic": "同相串联双运放",
+      "ids": [
+        "y2020-q1",
+        "y2025-q1",
+        "y2026-q1"
+      ],
+      "years": [
+        2020,
+        2025,
+        2026
+      ],
+      "gaps": [
+        5,
+        1
+      ],
+      "median": 3.0,
+      "absence": 0
+    },
+    {
+      "key": "imp",
+      "topic": "差动放大输入阻抗与带宽",
+      "ids": [
+        "y2020-q2"
+      ],
+      "years": [
+        2020
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 6
+    },
+    {
+      "key": "precisionpsd",
+      "topic": "精密整流型相敏检波",
+      "ids": [
+        "y2020-q3",
+        "y2023-q5"
+      ],
+      "years": [
+        2020,
+        2023
+      ],
+      "gaps": [
+        3
+      ],
+      "median": 3,
+      "absence": 3
+    },
+    {
+      "key": "sum",
+      "topic": "加减混合运算设计",
+      "ids": [
+        "y2020-q5",
+        "y2021-q8",
+        "y2022-q8",
+        "y2025-q7"
+      ],
+      "years": [
+        2020,
+        2021,
+        2022,
+        2025
+      ],
+      "gaps": [
+        1,
+        1,
+        3
+      ],
+      "median": 1,
+      "absence": 1
+    },
+    {
+      "key": "dualslope",
+      "topic": "双积分ADC",
+      "ids": [
+        "y2020-q6"
+      ],
+      "years": [
+        2020
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 6
+    },
+    {
+      "key": "fvic",
+      "topic": "集成f/V",
+      "ids": [
+        "y2020-q7",
+        "y2025-q4"
+      ],
+      "years": [
+        2020,
+        2025
+      ],
+      "gaps": [
+        5
+      ],
+      "median": 5,
+      "absence": 1
+    },
+    {
+      "key": "chop",
+      "topic": "ICL7650斩波稳零",
+      "ids": [
+        "y2021-q2",
+        "y2025-q2"
+      ],
+      "years": [
+        2021,
+        2025
+      ],
+      "gaps": [
+        4
+      ],
+      "median": 4,
+      "absence": 1
+    },
+    {
+      "key": "rectbridge",
+      "topic": "桥式线性全波整流",
+      "ids": [
+        "y2021-q3"
+      ],
+      "years": [
+        2021
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 5
+    },
+    {
+      "key": "mono",
+      "topic": "单稳四细分辨向",
+      "ids": [
+        "y2021-q6",
+        "y2025-q5"
+      ],
+      "years": [
+        2021,
+        2025
+      ],
+      "gaps": [
+        4
+      ],
+      "median": 4,
+      "absence": 1
+    },
+    {
+      "key": "bridge",
+      "topic": "反相电桥",
+      "ids": [
+        "y2022-q1"
+      ],
+      "years": [
+        2022
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 4
+    },
+    {
+      "key": "weightdac",
+      "topic": "加权电阻DAC",
+      "ids": [
+        "y2022-q6"
+      ],
+      "years": [
+        2022
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 4
+    },
+    {
+      "key": "dualinv",
+      "topic": "反相串联失配CMRR",
+      "ids": [
+        "y2022-q7",
+        "y2024-q1"
+      ],
+      "years": [
+        2022,
+        2024
+      ],
+      "gaps": [
+        2
+      ],
+      "median": 2,
+      "absence": 2
+    },
+    {
+      "key": "nonideal",
+      "topic": "三运放级联非理想CMRR",
+      "ids": [
+        "y2023-q1"
+      ],
+      "years": [
+        2023
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 3
+    },
+    {
+      "key": "linbridge",
+      "topic": "同相电桥（输出对δ非线性）",
+      "ids": [
+        "y2023-q2"
+      ],
+      "years": [
+        2023
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 3
+    },
+    {
+      "key": "mfb",
+      "topic": "MFB二阶低通",
+      "ids": [
+        "y2023-q3"
+      ],
+      "years": [
+        2023
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 3
+    },
+    {
+      "key": "deriv",
+      "topic": "理想与实用微分",
+      "ids": [
+        "y2023-q4"
+      ],
+      "years": [
+        2023
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 3
+    },
+    {
+      "key": "sar",
+      "topic": "逐次逼近ADC",
+      "ids": [
+        "y2023-q6"
+      ],
+      "years": [
+        2023
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 3
+    },
+    {
+      "key": "jfet",
+      "topic": "比较器与JFET切换增益",
+      "ids": [
+        "y2023-q8",
+        "y2026-q7"
+      ],
+      "years": [
+        2023,
+        2026
+      ],
+      "gaps": [
+        3
+      ],
+      "median": 3,
+      "absence": 0
+    },
+    {
+      "key": "autozero",
+      "topic": "通用四运放自动调零",
+      "ids": [
+        "y2024-q2"
+      ],
+      "years": [
+        2024
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 2
+    },
+    {
+      "key": "integ",
+      "topic": "基本与实用积分",
+      "ids": [
+        "y2024-q4"
+      ],
+      "years": [
+        2024
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 2
+    },
+    {
+      "key": "vfic",
+      "topic": "集成LM131 V/f",
+      "ids": [
+        "y2024-q6"
+      ],
+      "years": [
+        2024
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 2
+    },
+    {
+      "key": "window",
+      "topic": "窗口比较器与LED",
+      "ids": [
+        "y2024-q7",
+        "y2025-q8"
+      ],
+      "years": [
+        2024,
+        2025
+      ],
+      "gaps": [
+        1
+      ],
+      "median": 1,
+      "absence": 1
+    },
+    {
+      "key": "hpf",
+      "topic": "VCVS二阶高通",
+      "ids": [
+        "y2025-q6"
+      ],
+      "years": [
+        2025
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 1
+    },
+    {
+      "key": "acboot",
+      "topic": "交流自举与偏置电阻",
+      "ids": [
+        "y2026-q2"
+      ],
+      "years": [
+        2026
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 0
+    },
+    {
+      "key": "phaseadd",
+      "topic": "相加式等幅鉴相",
+      "ids": [
+        "y2026-q3"
+      ],
+      "years": [
+        2026
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 0
+    },
+    {
+      "key": "fvdiscrete",
+      "topic": "通用运放单稳f/V",
+      "ids": [
+        "y2026-q6"
+      ],
+      "years": [
+        2026
+      ],
+      "gaps": [],
+      "median": null,
+      "absence": 0
+    }
+  ],
+  "gap_hist": {
+    "1": 9,
+    "2": 7,
+    "3": 6,
+    "4": 6,
+    "5": 4
+  },
+  "gap_n": 32,
+  "gap_median": 2.5,
+  "support": {
+    "standard_derivation": 43,
+    "example_or_hw": 29
+  },
+  "chapter_totals": {
+    "1": 0,
+    "2": 0,
+    "3": 18,
+    "4": 10,
+    "5": 9,
+    "6": 10,
+    "7": 17,
+    "8": 8
+  }
+}

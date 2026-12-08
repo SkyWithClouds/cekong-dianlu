@@ -1,0 +1,1418 @@
+[
+  {
+    "formula": "u_{ad}=u'_c+u_s",
+    "display": false
+  },
+  {
+    "formula": "u_{bd}=u'_c-u_s",
+    "display": false
+  },
+  {
+    "formula": "\\varphi",
+    "display": false
+  },
+  {
+    "formula": "U_{ad,m}=\\sqrt{(U'_{cm})^2+U_{sm}^2+2U'_{cm}U_{sm}\\cos\\varphi},\\quad U_{bd,m}=\\sqrt{(U'_{cm})^2+U_{sm}^2-2U'_{cm}U_{sm}\\cos\\varphi}.",
+    "display": true
+  },
+  {
+    "formula": "U'_{cm}=U_{sm}=U",
+    "display": false
+  },
+  {
+    "formula": "u_o=2kU\\left(\\left|\\cos\\frac{\\varphi}{2}\\right|-\\left|\\sin\\frac{\\varphi}{2}\\right|\\right).",
+    "display": true
+  },
+  {
+    "formula": "0\\leq\\varphi\\leq\\pi",
+    "display": false
+  },
+  {
+    "formula": "2kU",
+    "display": false
+  },
+  {
+    "formula": "-2kU",
+    "display": false
+  },
+  {
+    "formula": "\\pi/2",
+    "display": false
+  },
+  {
+    "formula": "u_{id}=u_{i2}-u_{i1}",
+    "display": false
+  },
+  {
+    "formula": "K_c=-\\delta",
+    "display": false
+  },
+  {
+    "formula": "K_d=(4+3\\delta)/2",
+    "display": false
+  },
+  {
+    "formula": "\\delta>-1",
+    "display": false
+  },
+  {
+    "formula": "20\\log_{10}\\left|\\frac{K_d}{K_c}\\right|\\geq100\\ \\Longleftrightarrow\\ \\left|\\frac{4+3\\delta}{2\\delta}\\right|\\geq10^5.",
+    "display": true
+  },
+  {
+    "formula": "-4/200003\\leq\\delta\\leq4/199997",
+    "display": false
+  },
+  {
+    "formula": "\\delta=0",
+    "display": false
+  },
+  {
+    "formula": "|\\delta|\\leq2\\times10^{-5}",
+    "display": false
+  },
+  {
+    "formula": "+2u_i/-u_i",
+    "display": false
+  },
+  {
+    "formula": "u_o=3v_+-u_i",
+    "display": false
+  },
+  {
+    "formula": "v_+=u_i",
+    "display": false
+  },
+  {
+    "formula": "v_+\\approx0",
+    "display": false
+  },
+  {
+    "formula": "K_d",
+    "display": false
+  },
+  {
+    "formula": "K_c",
+    "display": false
+  },
+  {
+    "formula": "\\mathrm{CMRR}",
+    "display": false
+  },
+  {
+    "formula": "R_i",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2",
+    "display": false
+  },
+  {
+    "formula": "R_i",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=R_3=R_4=R_5=R_6/2",
+    "display": false
+  },
+  {
+    "formula": "u_s",
+    "display": false
+  },
+  {
+    "formula": "U_c",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "100\\,\\mathrm{kHz}",
+    "display": false
+  },
+  {
+    "formula": "1\\,\\mathrm{kHz}",
+    "display": false
+  },
+  {
+    "formula": "C_2",
+    "display": false
+  },
+  {
+    "formula": "20\\,\\mu\\mathrm m",
+    "display": false
+  },
+  {
+    "formula": "u_1=-0.57\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_2=-1\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "V/f",
+    "display": false
+  },
+  {
+    "formula": "U_z",
+    "display": false
+  },
+  {
+    "formula": "I\\approx\\left|\\dfrac{U_1+U_2}{2(R_3+r_{ce})}\\right|",
+    "display": false
+  },
+  {
+    "formula": "r_{ce}",
+    "display": false
+  },
+  {
+    "formula": "ce",
+    "display": false
+  },
+  {
+    "formula": "\\dfrac{R_i}{U_i}\\gg\\left|\\dfrac{2(R_3+r_{ce})}{U_1+U_2}\\right|",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "1:1",
+    "display": false
+  },
+  {
+    "formula": "\\pm2\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "20\\,\\mathrm{ms}",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "t=0",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=10\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "C=1\\,\\mu\\mathrm F",
+    "display": false
+  },
+  {
+    "formula": "R_1",
+    "display": false
+  },
+  {
+    "formula": "R_2",
+    "display": false
+  },
+  {
+    "formula": "R",
+    "display": false
+  },
+  {
+    "formula": "2R",
+    "display": false
+  },
+  {
+    "formula": "n=6",
+    "display": false
+  },
+  {
+    "formula": "U_R=10\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "D_{\\mathrm{in}}=110011",
+    "display": false
+  },
+  {
+    "formula": "R_1=2R",
+    "display": false
+  },
+  {
+    "formula": "U_0",
+    "display": false
+  },
+  {
+    "formula": "N_1",
+    "display": false
+  },
+  {
+    "formula": "N_2",
+    "display": false
+  },
+  {
+    "formula": "N_3",
+    "display": false
+  },
+  {
+    "formula": "R_3=R_4",
+    "display": false
+  },
+  {
+    "formula": "R_5=R_6",
+    "display": false
+  },
+  {
+    "formula": "N_1",
+    "display": false
+  },
+  {
+    "formula": "N_2",
+    "display": false
+  },
+  {
+    "formula": "u_{o1}",
+    "display": false
+  },
+  {
+    "formula": "u_{o2}",
+    "display": false
+  },
+  {
+    "formula": "u_{i1}",
+    "display": false
+  },
+  {
+    "formula": "u_{i2}",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_{i1}",
+    "display": false
+  },
+  {
+    "formula": "u_{i2}",
+    "display": false
+  },
+  {
+    "formula": "U_s>0",
+    "display": false
+  },
+  {
+    "formula": "U_s<0",
+    "display": false
+  },
+  {
+    "formula": "U_0",
+    "display": false
+  },
+  {
+    "formula": "U_s",
+    "display": false
+  },
+  {
+    "formula": "U_0",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=R",
+    "display": false
+  },
+  {
+    "formula": "C_1=C_2=C",
+    "display": false
+  },
+  {
+    "formula": "f_0",
+    "display": false
+  },
+  {
+    "formula": "\\alpha",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=100\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "C_1=10\\,\\mu\\mathrm F",
+    "display": false
+  },
+  {
+    "formula": "C_2=5\\,\\mu\\mathrm F",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "u_{o1}",
+    "display": false
+  },
+  {
+    "formula": "u_{o2}",
+    "display": false
+  },
+  {
+    "formula": "V/f",
+    "display": false
+  },
+  {
+    "formula": "u_c",
+    "display": false
+  },
+  {
+    "formula": "u_0",
+    "display": false
+  },
+  {
+    "formula": "N_1",
+    "display": false
+  },
+  {
+    "formula": "N_2",
+    "display": false
+  },
+  {
+    "formula": "N_3",
+    "display": false
+  },
+  {
+    "formula": "N_4",
+    "display": false
+  },
+  {
+    "formula": "u_{o1}",
+    "display": false
+  },
+  {
+    "formula": "u_{i1}",
+    "display": false
+  },
+  {
+    "formula": "u_{i2}",
+    "display": false
+  },
+  {
+    "formula": "u_{ic}=(u_{i1}+u_{i2})/2",
+    "display": false
+  },
+  {
+    "formula": "R_1",
+    "display": false
+  },
+  {
+    "formula": "R_2",
+    "display": false
+  },
+  {
+    "formula": "R_3",
+    "display": false
+  },
+  {
+    "formula": "R_4",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_3",
+    "display": false
+  },
+  {
+    "formula": "R_3=R",
+    "display": false
+  },
+  {
+    "formula": "U_o",
+    "display": false
+  },
+  {
+    "formula": "U_o/\\delta",
+    "display": false
+  },
+  {
+    "formula": "f_t",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "R",
+    "display": false
+  },
+  {
+    "formula": "R_0",
+    "display": false
+  },
+  {
+    "formula": "C",
+    "display": false
+  },
+  {
+    "formula": "Y_1",
+    "display": false
+  },
+  {
+    "formula": "Y_5",
+    "display": false
+  },
+  {
+    "formula": "10\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "20\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "u_0=u_{i1}-u_{i2}",
+    "display": false
+  },
+  {
+    "formula": "f_{cp}=20\\,\\mathrm{kHz}",
+    "display": false
+  },
+  {
+    "formula": "-U_R=-10\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "N=(3000)_{10}",
+    "display": false
+  },
+  {
+    "formula": "(750)_{10}",
+    "display": false
+  },
+  {
+    "formula": "4.2\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "f/V",
+    "display": false
+  },
+  {
+    "formula": "R_s",
+    "display": false
+  },
+  {
+    "formula": "I_s=1.9\\,\\mathrm V/R_s",
+    "display": false
+  },
+  {
+    "formula": "C_L",
+    "display": false
+  },
+  {
+    "formula": "Q_s",
+    "display": false
+  },
+  {
+    "formula": "R_L",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_1=A\\sin x",
+    "display": false
+  },
+  {
+    "formula": "u_2=A\\cos x",
+    "display": false
+  },
+  {
+    "formula": "u_{i1}=-1\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_{i2}=0.5\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "K_d",
+    "display": false
+  },
+  {
+    "formula": "K_c",
+    "display": false
+  },
+  {
+    "formula": "\\mathrm{CMRR}",
+    "display": false
+  },
+  {
+    "formula": "U_{o2}",
+    "display": false
+  },
+  {
+    "formula": "U_{o1}",
+    "display": false
+  },
+  {
+    "formula": "U_{o2}",
+    "display": false
+  },
+  {
+    "formula": "u_s>0",
+    "display": false
+  },
+  {
+    "formula": "u_s<0",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "N_1",
+    "display": false
+  },
+  {
+    "formula": "N_2",
+    "display": false
+  },
+  {
+    "formula": "u_s",
+    "display": false
+  },
+  {
+    "formula": "u_1",
+    "display": false
+  },
+  {
+    "formula": "u_2",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "V/f",
+    "display": false
+  },
+  {
+    "formula": "u_c",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "V/f",
+    "display": false
+  },
+  {
+    "formula": "90^\\circ",
+    "display": false
+  },
+  {
+    "formula": "u_{o1}",
+    "display": false
+  },
+  {
+    "formula": "u_{o2}",
+    "display": false
+  },
+  {
+    "formula": "u_{o1}",
+    "display": false
+  },
+  {
+    "formula": "u_{o2}",
+    "display": false
+  },
+  {
+    "formula": "R",
+    "display": false
+  },
+  {
+    "formula": "2R",
+    "display": false
+  },
+  {
+    "formula": "n=8",
+    "display": false
+  },
+  {
+    "formula": "D_{\\mathrm{in}}=11010101",
+    "display": false
+  },
+  {
+    "formula": "R_1=2R",
+    "display": false
+  },
+  {
+    "formula": "U_0",
+    "display": false
+  },
+  {
+    "formula": "u_o=6u_{i3}-0.5u_{i2}-4u_{i1}",
+    "display": false
+  },
+  {
+    "formula": "u_{ab}",
+    "display": false
+  },
+  {
+    "formula": "Z_1=Z_2=Z_4=R",
+    "display": false
+  },
+  {
+    "formula": "Z_3=R(1+\\delta)",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "1:1",
+    "display": false
+  },
+  {
+    "formula": "\\pm2\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "10\\,\\mathrm{ms}",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "t=0",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=5\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "C=1\\,\\mu\\mathrm F",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=15.9\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R=10\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_0=5.9\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "C_1=C_2=1\\,\\mu\\mathrm F",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=R_3=R_4=R_5=R_6/2",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "\\mathrm{VS}_2",
+    "display": false
+  },
+  {
+    "formula": "\\mathrm{VS}_3",
+    "display": false
+  },
+  {
+    "formula": "U_z",
+    "display": false
+  },
+  {
+    "formula": "N_2",
+    "display": false
+  },
+  {
+    "formula": "U_1",
+    "display": false
+  },
+  {
+    "formula": "U_2",
+    "display": false
+  },
+  {
+    "formula": "n=4",
+    "display": false
+  },
+  {
+    "formula": "U_R=5\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "R_1=5\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R=10\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "d_1d_2d_3d_4=1010",
+    "display": false
+  },
+  {
+    "formula": "\nu_{i1}=u_{ic}+0.5u_{id},\\qquad u_{i2}=u_{ic}-0.5u_{id}.\n",
+    "display": true
+  },
+  {
+    "formula": "R_1=(1-\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_2=10(1+\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_4=10(1-\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_5=(1+\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_6=100\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "u_{ic}=1\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "\\varepsilon=0",
+    "display": false
+  },
+  {
+    "formula": "\\mathrm{CMRR}=\\infty",
+    "display": false
+  },
+  {
+    "formula": "\\varepsilon=0.01",
+    "display": false
+  },
+  {
+    "formula": "u_o=4u_{i3}-0.5u_{i2}-3u_{i1}",
+    "display": false
+  },
+  {
+    "formula": "R_1",
+    "display": false
+  },
+  {
+    "formula": "R_2",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "R",
+    "display": false
+  },
+  {
+    "formula": "\\Delta R=\\delta R",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "\\delta",
+    "display": false
+  },
+  {
+    "formula": "C",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "U_c",
+    "display": false
+  },
+  {
+    "formula": "u_s",
+    "display": false
+  },
+  {
+    "formula": "u_A",
+    "display": false
+  },
+  {
+    "formula": "C",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "V_1",
+    "display": false
+  },
+  {
+    "formula": "V_2",
+    "display": false
+  },
+  {
+    "formula": "U_i=2.3\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "0.05\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "20\\,\\mu\\mathrm m",
+    "display": false
+  },
+  {
+    "formula": "u_1=-2.65\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_2=-1.33\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "\\theta",
+    "display": false
+  },
+  {
+    "formula": "k",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "V_1",
+    "display": false
+  },
+  {
+    "formula": "V_2",
+    "display": false
+  },
+  {
+    "formula": "V_1>V_2",
+    "display": false
+  },
+  {
+    "formula": "u_o=2u_i",
+    "display": false
+  },
+  {
+    "formula": "V_1<V_2",
+    "display": false
+  },
+  {
+    "formula": "u_o=-2u_i",
+    "display": false
+  },
+  {
+    "formula": "u_{i1}=u_{ic}+0.5u_{id}",
+    "display": false
+  },
+  {
+    "formula": "u_{i2}=u_{ic}-0.5u_{id}",
+    "display": false
+  },
+  {
+    "formula": "R_1=(1-\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_2=10(1+\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_4=10(1-\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_5=(1+\\varepsilon)\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_6=100\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "u_{ic}=1\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "\\varepsilon=0",
+    "display": false
+  },
+  {
+    "formula": "\\mathrm{CMRR}=\\infty",
+    "display": false
+  },
+  {
+    "formula": "\\varepsilon=0.01",
+    "display": false
+  },
+  {
+    "formula": "N_3",
+    "display": false
+  },
+  {
+    "formula": "C_1",
+    "display": false
+  },
+  {
+    "formula": "U_{C1}",
+    "display": false
+  },
+  {
+    "formula": "N_3",
+    "display": false
+  },
+  {
+    "formula": "U_o",
+    "display": false
+  },
+  {
+    "formula": "Q=0.707",
+    "display": false
+  },
+  {
+    "formula": "f_c=f_0=500\\,\\mathrm{Hz}",
+    "display": false
+  },
+  {
+    "formula": "50\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "U_o",
+    "display": false
+  },
+  {
+    "formula": "R_2",
+    "display": false
+  },
+  {
+    "formula": "u_s>0",
+    "display": false
+  },
+  {
+    "formula": "VD_1,VD_2",
+    "display": false
+  },
+  {
+    "formula": "u_s<0",
+    "display": false
+  },
+  {
+    "formula": "U_o",
+    "display": false
+  },
+  {
+    "formula": "U_o",
+    "display": false
+  },
+  {
+    "formula": "u_i>u_6",
+    "display": false
+  },
+  {
+    "formula": "C_L,C_t",
+    "display": false
+  },
+  {
+    "formula": "V",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_{Ct}",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "t_0",
+    "display": false
+  },
+  {
+    "formula": "C_L",
+    "display": false
+  },
+  {
+    "formula": "Q_s",
+    "display": false
+  },
+  {
+    "formula": "T",
+    "display": false
+  },
+  {
+    "formula": "R_L",
+    "display": false
+  },
+  {
+    "formula": "f_0",
+    "display": false
+  },
+  {
+    "formula": "1\\,\\mathrm{mA}",
+    "display": false
+  },
+  {
+    "formula": "+15\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "u_t",
+    "display": false
+  },
+  {
+    "formula": "-u_t<u_i<u_t",
+    "display": false
+  },
+  {
+    "formula": "I=10\\,\\mathrm{mA}",
+    "display": false
+  },
+  {
+    "formula": "u=1.5\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "N_1,N_2,N_3,N_4",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_4=40\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "R_2=R_3=20\\,\\mathrm{k}\\Omega",
+    "display": false
+  },
+  {
+    "formula": "U_o",
+    "display": false
+  },
+  {
+    "formula": "R_1",
+    "display": false
+  },
+  {
+    "formula": "\\delta R",
+    "display": false
+  },
+  {
+    "formula": "U_{o2}",
+    "display": false
+  },
+  {
+    "formula": "U_{o2}",
+    "display": false
+  },
+  {
+    "formula": "U_{o1}",
+    "display": false
+  },
+  {
+    "formula": "U_{o3}",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=R_3=R_4=R_5=R_6/2",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2",
+    "display": false
+  },
+  {
+    "formula": "R'_3=2R_3",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "R_3",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "C_L",
+    "display": false
+  },
+  {
+    "formula": "C_t",
+    "display": false
+  },
+  {
+    "formula": "2U/3",
+    "display": false
+  },
+  {
+    "formula": "C_L\\parallel R_L",
+    "display": false
+  },
+  {
+    "formula": "Q_S",
+    "display": false
+  },
+  {
+    "formula": "R_L",
+    "display": false
+  },
+  {
+    "formula": "90^\\circ",
+    "display": false
+  },
+  {
+    "formula": "90^\\circ",
+    "display": false
+  },
+  {
+    "formula": "\\omega_0",
+    "display": false
+  },
+  {
+    "formula": "10U_{i3}-0.5U_{i2}-2U_{i1}",
+    "display": false
+  },
+  {
+    "formula": "15\\,\\mathrm{V}\\pm5\\%",
+    "display": false
+  },
+  {
+    "formula": "u_{i1},u_{i2}",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "R_1=R_2=R_3=R",
+    "display": false
+  },
+  {
+    "formula": "R_4=R(1+\\delta)",
+    "display": false
+  },
+  {
+    "formula": "100\\,\\mathrm{dB}",
+    "display": false
+  },
+  {
+    "formula": "\\delta",
+    "display": false
+  },
+  {
+    "formula": "R_2,C_2",
+    "display": false
+  },
+  {
+    "formula": "R_3",
+    "display": false
+  },
+  {
+    "formula": "U_{os}",
+    "display": false
+  },
+  {
+    "formula": "I_{os}",
+    "display": false
+  },
+  {
+    "formula": "u_{s1}=u_{s2}=u_s",
+    "display": false
+  },
+  {
+    "formula": "T_2",
+    "display": false
+  },
+  {
+    "formula": "u'_c",
+    "display": false
+  },
+  {
+    "formula": "U'_{cm}",
+    "display": false
+  },
+  {
+    "formula": "u_s",
+    "display": false
+  },
+  {
+    "formula": "U_{sm}",
+    "display": false
+  },
+  {
+    "formula": "u_{ad},u_{bd}",
+    "display": false
+  },
+  {
+    "formula": "u_s,u'_c",
+    "display": false
+  },
+  {
+    "formula": "U'_{cm},U_{sm}",
+    "display": false
+  },
+  {
+    "formula": "k",
+    "display": false
+  },
+  {
+    "formula": "u_o",
+    "display": false
+  },
+  {
+    "formula": "\\omega_0",
+    "display": false
+  },
+  {
+    "formula": "-3\\,\\mathrm{dB}",
+    "display": false
+  },
+  {
+    "formula": "N_3,R_{12},C_2",
+    "display": false
+  },
+  {
+    "formula": "N_1",
+    "display": false
+  },
+  {
+    "formula": "C_1",
+    "display": false
+  },
+  {
+    "formula": "N_2",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "u_1,u_2,u_P,u_N",
+    "display": false
+  },
+  {
+    "formula": "u_0",
+    "display": false
+  },
+  {
+    "formula": "2.5\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "I_R\\simeq1\\,\\mathrm{mA}",
+    "display": false
+  },
+  {
+    "formula": "u_i",
+    "display": false
+  },
+  {
+    "formula": "u_c",
+    "display": false
+  },
+  {
+    "formula": "\\pm15\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_c>2.5\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_o=2u_i",
+    "display": false
+  },
+  {
+    "formula": "u_c<2.5\\,\\mathrm V",
+    "display": false
+  },
+  {
+    "formula": "u_o=-u_i",
+    "display": false
+  },
+  {
+    "formula": "0,18,\\ldots,162",
+    "display": false
+  },
+  {
+    "formula": "E\\sin\\omega t,E\\cos\\omega t,-E\\sin\\omega t",
+    "display": false
+  },
+  {
+    "formula": "u_{o1},u_{o2}",
+    "display": false
+  }
+]

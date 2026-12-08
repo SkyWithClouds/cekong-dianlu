@@ -1,0 +1,59 @@
+806B自动验收：PASS
+PDF页数：100
+
+## 72题完整性
+PASS {"json_questions": 72, "html_questions": 72, "per_year": {"2018": 8, "2019": 8, "2020": 8, "2021": 8, "2022": 8, "2023": 8, "2024": 8, "2025": 8, "2026": 8}}
+
+## 字段和题干
+PASS {"invalid_records": []}
+
+## 2018基线
+PASS "2018 is_new全部为false"
+
+## 课件溯源页有效
+PASS {"invalid": [], "indexed_pages": 354}
+
+## HTML内部锚点
+PASS {"internal_links": 721, "dead": [], "duplicate_ids": 0}
+
+## 双视图目录覆盖
+PASS {"tables": 2, "question_links_each": [72, 72]}
+
+## PDF题目落点
+PASS {"question_destinations": 72, "non_unique_ids": []}
+
+## 横向目录末列可见
+PASS {"landscape_pages": 7, "required_headers": ["第8章", "命题标签", "例题支撑度"], "missing": []}
+
+## 逐题点评未跨页或遗漏
+PASS {"invalid": []}
+
+## PDF内部链接有效性
+PASS {"link_annotation_total": 721, "valid_internal_goto": 721, "invalid": []}
+
+## 逐题返回与跨年互链
+PASS {"expected_anchors": 442, "missing_edges": [], "backlinks_expected": 72, "backlinks_actual": 72}
+
+## PDF目录到72题
+PASS {"minimum_nonquestion_incoming": 3, "missing": []}
+
+## 图片零裂图与PDF嵌入
+PASS {"references": 76, "browser_loaded": 76, "pdf_pixel_matches": 76, "missing": []}
+
+## 题干电路图同页
+PASS {"question_image_references": 74, "wrong_page": []}
+
+## LaTeX源码泄漏
+PASS {"rendered_math_expressions": 354, "katex_errors": [], "pdf_source_leaks": []}
+
+## PDF Outline书签
+PASS {"bookmark_count": 113, "invalid_pages": []}
+
+## 源文件只读哈希
+PASS {"files_checked": 120, "changed": []}
+
+## 盲区语义差集
+PASS {"untapped_count": 38, "P1_count": 16}
+
+## 2026-3反证裁决
+PASS "PDF p15包含思考题及标准推导，未误标无推导"

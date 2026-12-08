@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "pdf_pages": 100,
+  "pdf_size_bytes": 32385866,
+  "checks": {
+    "72题完整性": {
+      "pass": true,
+      "details": {
+        "json_questions": 72,
+        "html_questions": 72,
+        "per_year": {
+          "2018": 8,
+          "2019": 8,
+          "2020": 8,
+          "2021": 8,
+          "2022": 8,
+          "2023": 8,
+          "2024": 8,
+          "2025": 8,
+          "2026": 8
+        }
+      }
+    },
+    "字段和题干": {
+      "pass": true,
+      "details": {
+        "invalid_records": []
+      }
+    },
+    "2018基线": {
+      "pass": true,
+      "details": "2018 is_new全部为false"
+    },
+    "课件溯源页有效": {
+      "pass": true,
+      "details": {
+        "invalid": [],
+        "indexed_pages": 354
+      }
+    },
+    "HTML内部锚点": {
+      "pass": true,
+      "details": {
+        "internal_links": 721,
+        "dead": [],
+        "duplicate_ids": 0
+      }
+    },
+    "双视图目录覆盖": {
+      "pass": true,
+      "details": {
+        "tables": 2,
+        "question_links_each": [
+          72,
+          72
+        ]
+      }
+    },
+    "PDF题目落点": {
+      "pass": true,
+      "details": {
+        "question_destinations": 72,
+        "non_unique_ids": []
+      }
+    },
+    "横向目录末列可见": {
+      "pass": true,
+      "details": {
+        "landscape_pages": 7,
+        "required_headers": [
+          "第8章",
+          "命题标签",
+          "例题支撑度"
+        ],
+        "missing": []
+      }
+    },
+    "逐题点评未跨页或遗漏": {
+      "pass": true,
+      "details": {
+        "invalid": []
+      }
+    },
+    "PDF内部链接有效性": {
+      "pass": true,
+      "details": {
+        "link_annotation_total": 721,
+        "valid_internal_goto": 721,
+        "invalid": []
+      }
+    },
+    "逐题返回与跨年互链": {
+      "pass": true,
+      "details": {
+        "expected_anchors": 442,
+        "missing_edges": [],
+        "backlinks_expected": 72,
+        "backlinks_actual": 72
+      }
+    },
+    "PDF目录到72题": {
+      "pass": true,
+      "details": {
+        "minimum_nonquestion_incoming": 3,
+        "missing": []
+      }
+    },
+    "图片零裂图与PDF嵌入": {
+      "pass": true,
+      "details": {
+        "references": 76,
+        "browser_loaded": 76,
+        "pdf_pixel_matches": 76,
+        "missing": []
+      }
+    },
+    "题干电路图同页": {
+      "pass": true,
+      "details": {
+        "question_image_references": 74,
+        "wrong_page": []
+      }
+    },
+    "LaTeX源码泄漏": {
+      "pass": true,
+      "details": {
+        "rendered_math_expressions": 354,
+        "katex_errors": [],
+        "pdf_source_leaks": []
+      }
+    },
+    "PDF Outline书签": {
+      "pass": true,
+      "details": {
+        "bookmark_count": 113,
+        "invalid_pages": []
+      }
+    },
+    "源文件只读哈希": {
+      "pass": true,
+      "details": {
+        "files_checked": 120,
+        "changed": []
+      }
+    },
+    "盲区语义差集": {
+      "pass": true,
+      "details": {
+        "untapped_count": 38,
+        "P1_count": 16
+      }
+    },
+    "2026-3反证裁决": {
+      "pass": true,
+      "details": "PDF p15包含思考题及标准推导，未误标无推导"
+    }
+  },
+  "failures": []
+}

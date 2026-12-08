@@ -1,0 +1,6342 @@
+[
+  {
+    "id": "y2018-q1",
+    "year": 2018,
+    "qno": 1,
+    "topic": "单运放差模/共模增益",
+    "stem_md": "求图示电路的差模增益 $K_d$、共模增益 $K_c$ 和共模抑制比 $\\mathrm{CMRR}$。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "diff"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "diff",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          8,
+          9,
+          12
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 1,
+      "topic": "差模与共模增益",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        1
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        29
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p01-01.png",
+        "sha256": "bdf3c3a9fd92abfbcdcbd43470d0a1e9229b97e77709410aabcc5c768a7500d4",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q3",
+      "y2020-q1",
+      "y2021-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2024-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [
+      "y2021-q1"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q2",
+    "year": 2018,
+    "qno": 2,
+    "topic": "自举组合电路",
+    "stem_md": "如图所示电路。\n\n（1）求输入电阻 $R_i$ 的表达式。\n\n（2）$R_1=R_2$ 时，求输入电阻 $R_i$。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "boot"
+    ],
+    "cluster": "高输入阻抗与自举",
+    "topology": "boot",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 2,
+      "topic": "自举输入电阻",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        1
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        29
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p01-02.png",
+        "sha256": "f4fdd2a15104d316263ccb5765b6925aa61dfb3634f0deacff932d1715f1fe6f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q1",
+      "y2020-q2",
+      "y2026-q2"
+    ],
+    "same_topology_ids": [
+      "y2019-q1"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q3",
+    "year": 2018,
+    "qno": 3,
+    "topic": "开关式全波相敏检波",
+    "stem_md": "如图所示电路，$R_1=R_2=R_3=R_4=R_5=R_6/2$。\n\n（1）$u_s$ 和 $U_c$ 如图所示，求 $u_o$ 的表达式和波形。\n\n（2）说出该电路的名称和功能。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "switchpsd"
+    ],
+    "cluster": "相敏检波",
+    "topology": "switchpsd",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          23,
+          34
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 3,
+      "topic": "开关式相敏检波",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        2
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        30
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q3-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p02-01.png",
+        "sha256": "39759fd1c4b6b38081b1daa93aa693625aa21434acf4585b5595968e0005b266",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2018-q3-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p02-02.png",
+        "sha256": "b569d40e0a0e49aff1af13958c289720fc0069eec8a8ab4c466d8a53427f6610",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2020-q3",
+      "y2022-q4",
+      "y2023-q5",
+      "y2025-q3"
+    ],
+    "same_topology_ids": [
+      "y2022-q4",
+      "y2025-q3"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q4",
+    "year": 2018,
+    "qno": 4,
+    "topic": "二极管包络检波时间常数",
+    "stem_md": "如图为二极管包络检波电路。载波频率为 $100\\,\\mathrm{kHz}$，调制频率为 $1\\,\\mathrm{kHz}$，求电容 $C_2$ 的大小范围。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "envelope"
+    ],
+    "cluster": "包络与精密整流",
+    "topology": "envelope",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          13,
+          33
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": true,
+    "is_design_strict": false,
+    "design_reason": "由载波与调制频率反求检波电容范围。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 4,
+      "topic": "二极管包络检波",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        2
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        30
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p02-03.png",
+        "sha256": "eec181a493fb3d56346ba8e3b23e39e51eda92f7ee98e864b0595143ae753a10",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q4",
+      "y2021-q3",
+      "y2024-q5"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n由载波与调制频率反求检波电容范围。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q5",
+    "year": 2018,
+    "qno": 5,
+    "topic": "VCVS二阶低通",
+    "stem_md": "如图为压控电压源低通滤波器。\n\n（1）求其传递函数。\n\n（2）求固有频率和品质因数。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 5,
+      "topic": "压控电压源低通滤波器",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        3
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        31
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p03-01.png",
+        "sha256": "15bbc801bc292a9647bf8345e6bede100a1565b400ac15403de524636574612d",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2024-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2024-q3",
+      "y2026-q4"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q6",
+    "year": 2018,
+    "qno": 6,
+    "topic": "微机量化细分",
+    "stem_md": "某光栅测量系统的光栅栅距为 $20\\,\\mu\\mathrm m$。待细分的正余弦信号在某时刻的值为 $u_1=-0.57\\,\\mathrm V$、$u_2=-1\\,\\mathrm V$。采用微机进行 200 细分，可逆计数器的读数为 10。求光栅读数和最终测量值。",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "micro"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "micro",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          11,
+          12,
+          16,
+          17
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 6,
+      "topic": "光栅微机细分",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        3
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        32
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p04.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [],
+    "related_ids": [
+      "y2019-q8",
+      "y2020-q8",
+      "y2021-q6",
+      "y2023-q7",
+      "y2024-q8",
+      "y2025-q5",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2020-q8",
+      "y2023-q7"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q7",
+    "year": 2018,
+    "qno": 7,
+    "topic": "积分复原式V/f",
+    "stem_md": "对于图示 $V/f$ 转换电路，$U_z$ 为限幅电压。\n\n（1）简述工作原理。\n\n（2）若电容放电时的平均电流 $I\\approx\\left|\\dfrac{U_1+U_2}{2(R_3+r_{ce})}\\right|$，其中 $r_{ce}$ 为 $ce$ 结电阻，且 $\\dfrac{R_i}{U_i}\\gg\\left|\\dfrac{2(R_3+r_{ce})}{U_1+U_2}\\right|$，求输出脉冲频率。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "vfreset"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "vfreset",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 7,
+      "topic": "积分复原式 V/f",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        4
+      ],
+      "answer_pdf_pages": [
+        4,
+        5
+      ],
+      "answer_source_pages": [
+        32,
+        33
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p04.png",
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q7-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p04-01.png",
+        "sha256": "85c8fb933a9f6cddc2f62c0bae758cd1669a25e30b9defc6b498a8852d9f140e",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2018-q7-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p04-02.png",
+        "sha256": "3a16d0c3924731d5e7d490086e5679087c27b4845d21654c94b9d755e0a39d7f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q7",
+      "y2020-q7",
+      "y2021-q5",
+      "y2022-q5",
+      "y2024-q6",
+      "y2025-q4",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [
+      "y2022-q5"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2018-q8",
+    "year": 2018,
+    "qno": 8,
+    "topic": "比例积分PI",
+    "stem_md": "图示为比例积分电路。$u_i$ 为占空比 $1:1$、幅值 $\\pm2\\,\\mathrm V$、周期 $20\\,\\mathrm{ms}$ 的方波，求 $u_o$ 的波形。设 $t=0$ 时电容电压为零，$R_1=R_2=10\\,\\mathrm{k}\\Omega$，$C=1\\,\\mu\\mathrm F$。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "pi"
+    ],
+    "cluster": "积分微分与PI",
+    "topology": "pi",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "2018基线，不判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2018,
+      "question": 8,
+      "topic": "比例积分与方波",
+      "question_pdf": "2.整理好的真题/1.2018-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2018-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        4
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        33
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2018/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2018/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2018/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2018-q8-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p04-03.png",
+        "sha256": "b802892122a49f808f547fcb461d061475a7d83f47ac9b530c98811b3731c559",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2018-q8-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2018\\真题\\插图\\p04-04.png",
+        "sha256": "f323d7b1c7b4e693739e55273d073cd4978697c0c53d57e13a39a3b6fe2b9975",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q6",
+      "y2022-q2",
+      "y2023-q4",
+      "y2024-q4",
+      "y2026-q5"
+    ],
+    "same_topology_ids": [
+      "y2022-q2",
+      "y2026-q5"
+    ],
+    "trend_comment": "2018基线，不判新。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q1",
+    "year": 2019,
+    "qno": 1,
+    "topic": "自举组合电路",
+    "stem_md": "分析图示电路。\n\n（1）写出电路名称。\n\n（2）说明电路功能如何实现，指出 $R_1$、$R_2$ 应满足的条件。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "boot"
+    ],
+    "cluster": "高输入阻抗与自举",
+    "topology": "boot",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": true,
+    "is_design_strict": false,
+    "design_reason": "反求实现自举功能的电阻匹配条件。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 1,
+      "topic": "自举组合电路",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        5
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        34
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p01-01.png",
+        "sha256": "9b6110befb3a34d588b89e8d0d2a4940596529fdf4f8735ef73953380f8362e1",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q2",
+      "y2020-q2",
+      "y2026-q2"
+    ],
+    "same_topology_ids": [
+      "y2018-q2"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2018年第2题；拓扑和任务差异应分别辨认。\n反求实现自举功能的电阻匹配条件。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q2",
+    "year": 2019,
+    "qno": 2,
+    "topic": "R-2R DAC",
+    "stem_md": "如图为 T 型 $R$-$2R$ 电阻网络。$n=6$，$U_R=10\\,\\mathrm V$，$D_{\\mathrm{in}}=110011$，$R_1=2R$。求输出 $U_0$。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "dac"
+    ],
+    "cluster": "D/A转换",
+    "topology": "dac",
+    "slide_ref": [
+      {
+        "file": "信号转换III 模数转换电路2026 - 学生(1).pdf",
+        "pages": [
+          4,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 2,
+      "topic": "R-2R 数模转换",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        5
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        34
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p01-02.png",
+        "sha256": "cde1863369a8f63359a6da882b8d77c3d9f34907efcc452a2a04fa143eb60b58",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2021-q7",
+      "y2022-q6"
+    ],
+    "same_topology_ids": [
+      "y2021-q7"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q3",
+    "year": 2019,
+    "qno": 3,
+    "topic": "三运放仪表放大器",
+    "stem_md": "图示三运放高共模抑制比放大电路中，$N_1$、$N_2$ 为输入级，$N_3$ 为输出级，$R_3=R_4$，$R_5=R_6$。\n\n（1）输入级和输出级各有什么作用？对 $N_1$、$N_2$ 有什么要求？\n\n（2）求 $u_{o1}$、$u_{o2}$ 与 $u_{i1}$、$u_{i2}$ 的关系。\n\n（3）求 $u_o$ 与 $u_{i1}$、$u_{i2}$ 的关系。\n\n（4）求整个电路的差模增益。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "triple"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "triple",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          14,
+          15,
+          16,
+          17,
+          20
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 3,
+      "topic": "三运放差动放大",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        6
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        34
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q3-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p02-01.png",
+        "sha256": "58d2f5fce97b67d0a58adfaf9100ca3b9ab19c594a718f26a8ed6016630a33fe",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2020-q1",
+      "y2021-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2024-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2018年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q4",
+    "year": 2019,
+    "qno": 4,
+    "topic": "高输入阻抗线性整流",
+    "stem_md": "分析图示电路。\n\n\n（1）写出电路名称和功能，简述如何实现该功能。\n\n（2）分别在 $U_s>0$ 和 $U_s<0$ 时画出等效电路，并求 $U_0$ 的表达式。\n\n（3）$U_s$ 的波形如下图，试画出 $U_0$ 的波形。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "recthigh"
+    ],
+    "cluster": "包络与精密整流",
+    "topology": "recthigh",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 4,
+      "topic": "全波线性整流",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        6
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        35
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p02-02.png",
+        "sha256": "95e2a620995fe57774306b61bf88764daa6e5357e352236f86118802c48fb92c",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2019-q4-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p02-03.png",
+        "sha256": "a4db480b912921f8748878136e7a614a9969b3d3f9f9292d25953f94e18ce20f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q4",
+      "y2021-q3",
+      "y2024-q5"
+    ],
+    "same_topology_ids": [
+      "y2024-q5"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2018年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q5",
+    "year": 2019,
+    "qno": 5,
+    "topic": "VCVS二阶低通",
+    "stem_md": "图示电路中，$R_1=R_2=R$，$C_1=C_2=C$。\n\n（1）写出电路名称。\n\n（2）求传递函数。\n\n（3）求固有频率 $f_0$ 和阻尼系数 $\\alpha$。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 5,
+      "topic": "二阶低通滤波",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        7
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        36
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p03-01.png",
+        "sha256": "ee1a5e9e13809fb3dec233f1bd863595f284033cb1594407f2950cb0dcc83b16",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2024-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [
+      "y2018-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2024-q3",
+      "y2026-q4"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2018年第5题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q6",
+    "year": 2019,
+    "qno": 6,
+    "topic": "微分—积分级联波形（非压电电荷放大器）",
+    "stem_md": "理想运放构成如图所示的电路。$R_1=R_2=100\\,\\mathrm{k}\\Omega$，$C_1=10\\,\\mu\\mathrm F$，$C_2=5\\,\\mu\\mathrm F$。输入信号 $u_i$ 的波形如图所示，分别画出 $u_{o1}$ 和 $u_{o2}$ 的波形。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "di",
+      "integ"
+    ],
+    "cluster": "积分微分与PI",
+    "topology": "di",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          10,
+          11,
+          21
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 6,
+      "topic": "运放积分与电荷",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        7
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        37
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p04.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q6-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p03-02.png",
+        "sha256": "2eb8f43daf4fddf2636b9550f4997d7d1fe5cf8933ded7c94e636154268ceae7",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q8",
+      "y2022-q2",
+      "y2023-q4",
+      "y2024-q4",
+      "y2026-q5"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2018年第8题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q7",
+    "year": 2019,
+    "qno": 7,
+    "topic": "电荷平衡式V/f",
+    "stem_md": "如图所示为 $V/f$ 转换电路。\n\n（1）简述电路工作过程。\n\n（2）说明电路组成和特点。\n\n（3）根据 $u_c$ 和 $u_0$ 的波形，求输出频率。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "vfbalance"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "vfbalance",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 7,
+      "topic": "电荷平衡式 V/f",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        8
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        37
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p04.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q7-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p04-01.png",
+        "sha256": "97c6a3c2eb0722838f9f68dd32f14d38ba73a9cf282d4d6821161384827df6f9",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2020-q7",
+      "y2021-q5",
+      "y2022-q5",
+      "y2024-q6",
+      "y2025-q4",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [
+      "y2021-q5"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2018年第7题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2019-q8",
+    "year": 2019,
+    "qno": 8,
+    "topic": "电阻链二倍频细分",
+    "stem_md": "图示为电阻链二倍频细分电路。\n\n（1）说明滞回电路的优点。\n\n（2）图中 $N_1$、$N_2$、$N_3$、$N_4$ 为过零比较器，画出 1、2、3、4 的波形。\n\n（3）将 A、B 输入到单稳四细分辨向电路，可以实现多少细分？",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "chain"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "chain",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          8,
+          9,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2019,
+      "question": 8,
+      "topic": "电阻链二倍频细分",
+      "question_pdf": "2.整理好的真题/1.2019-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2019-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        8
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        38
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2019/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2019/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2019/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2019-q8-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2019\\真题\\插图\\p04-02.png",
+        "sha256": "17ab192953a6dad818bfbdc244cb3f3dc26fa78634a4066c2f529c390f5bdd46",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q6",
+      "y2020-q8",
+      "y2021-q6",
+      "y2023-q7",
+      "y2024-q8",
+      "y2025-q5",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2024-q8",
+      "y2026-q8"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2018年第6题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q1",
+    "year": 2020,
+    "qno": 1,
+    "topic": "同相串联双运放",
+    "stem_md": "如图所示电路。\n\n（1）求 $u_{o1}$ 与 $u_{i1}$、$u_{i2}$ 的关系。\n\n（2）设 $u_{ic}=(u_{i1}+u_{i2})/2$，为获得零共模增益，$R_1$、$R_2$、$R_3$、$R_4$ 应满足什么关系？",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "dual"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "dual",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": true,
+    "is_design_strict": false,
+    "design_reason": "反求零共模增益所需电阻关系。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 1,
+      "topic": "双运放差动放大",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        9
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        39
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p01-01.png",
+        "sha256": "7293f6c70475deaacaf412cd72320f48292145be6942e78af4cede4d44d2a971",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2021-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2024-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2019年第3题；拓扑和任务差异应分别辨认。\n反求零共模增益所需电阻关系。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q2",
+    "year": 2020,
+    "qno": 2,
+    "topic": "差动放大输入阻抗与带宽",
+    "stem_md": "如图所示电路。\n\n（1）求共模输入阻抗和差模输入阻抗。\n\n（2）当 $R_1=R_3$、$R_3=R$ 时，求 $U_o$ 和 $U_o/\\delta$。\n\n（3）放大器的单位增益频率为 $f_t$，在第（2）问条件下，求该电路的实际带宽。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "imp",
+      "bandwidth"
+    ],
+    "cluster": "高输入阻抗与自举",
+    "topology": "imp",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "file": "第二章运放动态限制3学生.pdf",
+        "pages": [
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 2,
+      "topic": "差模与共模输入阻抗",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        9
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        40
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p01-02.png",
+        "sha256": "0ae5d0776d14ceaeeb0b07d537b13bb1835b3c84f03039ea31b01acfe3e9a847",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q2",
+      "y2019-q1",
+      "y2026-q2"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2019年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q3",
+    "year": 2020,
+    "qno": 3,
+    "topic": "精密整流型相敏检波",
+    "stem_md": "分析图示的两个电路。\n\n（1）写出电路的名称和功能。\n\n（2）求两个电路的输出 $u_o$。\n\n（3）哪个电路的抗干扰能力强？简述原因。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "precisionpsd",
+      "rect"
+    ],
+    "cluster": "相敏检波",
+    "topology": "precisionpsd",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          14,
+          15
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 3,
+      "topic": "精密检波与相敏检波",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        10
+      ],
+      "answer_pdf_pages": [
+        2,
+        3
+      ],
+      "answer_source_pages": [
+        40,
+        41
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p02.png",
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q3-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p02-01.png",
+        "sha256": "170bb789e90dda886377a7f42949dfd7ea52e62df3ffe68713986db8d3a8650a",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2020-q3-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p02-02.png",
+        "sha256": "fd8403fa7da27d85d360b1b48eaefd812ed4429e5dc190d0a87e0b8db1dc2ca5",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q3",
+      "y2022-q4",
+      "y2023-q5",
+      "y2025-q3"
+    ],
+    "same_topology_ids": [
+      "y2023-q5"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2018年第3题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q4",
+    "year": 2020,
+    "qno": 4,
+    "topic": "VCVS二阶低通",
+    "stem_md": "根据图示电路和幅频特性回答下列问题。\n\n\n（1）图示电路为压控电压源型滤波器还是多路反馈型滤波器？\n\n（2）图示电路为低通滤波器还是高通滤波器？\n\n（3）现给阻值为 $R$ 的电阻 3 个、阻值为 $R_0$ 的电阻 1 个、容值为 $C$ 的电容 2 个，$Y_1$ 至 $Y_5$ 应该如何选择？",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "由现成电路分析转为按幅频特性配置导纳元件。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "由幅频特性配置Y1至Y5的R/C元件。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 4,
+      "topic": "有源滤波器",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        10
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        41
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p02-03.png",
+        "sha256": "ab90b54c67c43213ffd6010fb7846a83e6c0315d8ca90040381dc4d9ea04de01",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2020-q4-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p02-04.png",
+        "sha256": "fbb33fe615bfe8de8edd354ccaff297a4af853e7d8826f5aaafe076889bacf08",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2021-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2024-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2021-q4",
+      "y2022-q3",
+      "y2024-q3",
+      "y2026-q4"
+    ],
+    "trend_comment": "由现成电路分析转为按幅频特性配置导纳元件。\n最近同母题：2019年第5题；拓扑和任务差异应分别辨认。\n由幅频特性配置Y1至Y5的R/C元件。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q5",
+    "year": 2020,
+    "qno": 5,
+    "topic": "加减混合运算设计",
+    "stem_md": "现有若干理想运算放大器以及 $10\\,\\mathrm{k}\\Omega$、$20\\,\\mathrm{k}\\Omega$ 两种定值电阻，试设计一个减法运算电路，满足 $u_0=u_{i1}-u_{i2}$。画出电路原理图，并给出所选电阻值。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "sum"
+    ],
+    "cluster": "加减混合运算设计",
+    "topology": "sum",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          3,
+          5,
+          6,
+          19,
+          20
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "限定电阻规格的减法器综合。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 5,
+      "topic": "减法运算电路设计",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        11
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        41
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p03-02.png",
+        "sha256": "2a1c4d694bcbc81e0ea26d4f2b958975fdf63f8784bf388d944bd321ac424994",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2021-q8",
+      "y2022-q8",
+      "y2025-q7"
+    ],
+    "same_topology_ids": [
+      "y2021-q8",
+      "y2022-q8",
+      "y2025-q7"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n限定电阻规格的减法器综合。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q6",
+    "year": 2020,
+    "qno": 6,
+    "topic": "双积分ADC",
+    "stem_md": "双积分 ADC 电路的基准时钟频率为 $f_{cp}=20\\,\\mathrm{kHz}$，参考电压为 $-U_R=-10\\,\\mathrm V$。十进制计数器的最大计数值 $N=(3000)_{10}$。\n\n\n（1）求最大转换时间。\n\n（2）计数器数值为 $(750)_{10}$ 时，输入电压为多少？\n\n（3）输入模拟电压为 $4.2\\,\\mathrm V$ 时，经转换后的输出量为多少？",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "dualslope"
+    ],
+    "cluster": "A/D转换",
+    "topology": "dualslope",
+    "slide_ref": [
+      {
+        "file": "信号转换III 模数转换电路2026 - 学生(1).pdf",
+        "pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 6,
+      "topic": "双积分 ADC",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        11
+      ],
+      "answer_pdf_pages": [
+        3,
+        4
+      ],
+      "answer_source_pages": [
+        41,
+        42
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p03.png",
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p04.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q6-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p03-01.png",
+        "sha256": "66149c11d6a3dc17e2bfb301de783a6e37d404ec74e48078ccd0926063210b47",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2023-q6"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q7",
+    "year": 2020,
+    "qno": 7,
+    "topic": "集成f/V",
+    "stem_md": "图示为 LM131 构成的 $f/V$ 转换器。直流电源的输出电流受电阻 $R_s$ 控制，$I_s=1.9\\,\\mathrm V/R_s$。\n\n\n（1）求直流电源给 $C_L$ 提供的总电荷量 $Q_s$。\n\n（2）求电阻 $R_L$ 在一个周期内消耗的电量。\n\n（3）求输出平均电压 $u_o$。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "fvic"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "fvic",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 7,
+      "topic": "LM131 频率电压转换",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        12
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        43
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q7-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p04-01.png",
+        "sha256": "f5f8dd28e3cd0bf3295ac30be3ff0460002e2ecca2840c347f354d75533bf6d5",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2019-q7",
+      "y2021-q5",
+      "y2022-q5",
+      "y2024-q6",
+      "y2025-q4",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [
+      "y2025-q4"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2019年第7题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2020-q8",
+    "year": 2020,
+    "qno": 8,
+    "topic": "微机量化细分",
+    "stem_md": "图示计算机细分电路的两路原始信号为 $u_1=A\\sin x$、$u_2=A\\cos x$。\n\n（1）如何实现 400 细分？说明各相位函数的表达式。\n\n（2）当 $u_{i1}=-1\\,\\mathrm V$、$u_{i2}=0.5\\,\\mathrm V$，可逆计数器计数值为 5 时，显示电路显示什么？",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "micro"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "micro",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          11,
+          12,
+          16,
+          17
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2020,
+      "question": 8,
+      "topic": "计算机光栅细分",
+      "question_pdf": "2.整理好的真题/1.2020-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2020-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        12
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        43
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2020/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2020/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2020/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2020-q8-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2020\\真题\\插图\\p04-02.png",
+        "sha256": "d6fc125a165bed7585fe8a8baff6fafe12066055660d3859b491aad16e80170f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q6",
+      "y2019-q8",
+      "y2021-q6",
+      "y2023-q7",
+      "y2024-q8",
+      "y2025-q5",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2018-q6",
+      "y2023-q7"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2019年第8题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q1",
+    "year": 2021,
+    "qno": 1,
+    "topic": "单运放差模/共模增益",
+    "stem_md": "求图示电路的差模增益 $K_d$、共模增益 $K_c$ 和共模抑制比 $\\mathrm{CMRR}$。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "diff"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "diff",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          8,
+          9,
+          12
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 1,
+      "topic": "差模与共模增益",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        13
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        44
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p01-01.png",
+        "sha256": "bdf3c3a9fd92abfbcdcbd43470d0a1e9229b97e77709410aabcc5c768a7500d4",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2020-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2024-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [
+      "y2018-q1"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2020年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q2",
+    "year": 2021,
+    "qno": 2,
+    "topic": "ICL7650斩波稳零",
+    "stem_md": "图示为斩波稳零集成运算放大电路。\n\n（1）时钟为高电平时，电路是什么状态？求此时的 $U_{o2}$。\n\n（2）时钟为低电平时，电路是什么状态？求此时的 $U_{o1}$、$U_{o2}$。\n\n（3）分析电路如何降低放大器的输入失调电压和输入共模失调误差。\n\n（4）分析该电路如何提高增益和共模抑制比。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "chop"
+    ],
+    "cluster": "稳零放大",
+    "topology": "chop",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第二部分学生.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 2,
+      "topic": "斩波稳零放大",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        13
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        45
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p01-02.png",
+        "sha256": "c73d36599c91c415e0ab97c70d2cf77728d6547f5dc14a4777a730b2cff2d33f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2024-q2",
+      "y2025-q2"
+    ],
+    "same_topology_ids": [
+      "y2025-q2"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q3",
+    "year": 2021,
+    "qno": 3,
+    "topic": "桥式线性全波整流",
+    "stem_md": "分析图示检波电路。\n\n\n（1）图示为相敏检波电路还是包络检波电路？也可写出该电路名称。\n\n（2）$u_s>0$ 与 $u_s<0$ 时，分别判断四个二极管的导通和截止状态，并求 $u_o$。\n\n（3）$N_1$、$N_2$ 分别构成什么电路？\n\n（4）若 $u_s$ 为正弦波，画出 $u_1$、$u_2$、$u_o$ 的波形。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "rectbridge"
+    ],
+    "cluster": "包络与精密整流",
+    "topology": "rectbridge",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          16
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 3,
+      "topic": "整流检波与波形",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        14
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        46
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q3-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p02-01.png",
+        "sha256": "1bd9855534aae20686c3eeb5ce0e27c02274c7137738d32762954d646e73d5d4",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q4",
+      "y2019-q4",
+      "y2024-q5"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2019年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q4",
+    "year": 2021,
+    "qno": 4,
+    "topic": "VCVS二阶低通",
+    "stem_md": "分析图示滤波器。\n\n\n（1）写出滤波器名称。\n\n（2）求传递函数、品质因数和固有频率。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 4,
+      "topic": "压控低通滤波",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        14
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        47
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p04.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p02-02.png",
+        "sha256": "15bbc801bc292a9647bf8345e6bede100a1565b400ac15403de524636574612d",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2024-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2022-q3",
+      "y2024-q3",
+      "y2026-q4"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2020年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q5",
+    "year": 2021,
+    "qno": 5,
+    "topic": "电荷平衡式V/f",
+    "stem_md": "图示为电荷平衡式 $V/f$ 转换电路。\n\n（1）说明工作原理。\n\n（2）画出 $u_c$、$u_o$ 的波形。\n\n（3）求输出脉冲电压 $u_o$ 的频率。\n\n（4）与积分复原式 $V/f$ 转换电路相比，该电路有什么优点？",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "vfbalance"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "vfbalance",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 5,
+      "topic": "电荷平衡式 V/f",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        15
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        48
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p03-01.png",
+        "sha256": "009a9d1b18c4e6a852b7f41cff4aadf5aabe4553c5151517762708bb8c2ff176",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2019-q7",
+      "y2020-q7",
+      "y2022-q5",
+      "y2024-q6",
+      "y2025-q4",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [
+      "y2019-q7"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2020年第7题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q6",
+    "year": 2021,
+    "qno": 6,
+    "topic": "单稳四细分辨向",
+    "stem_md": "图示为单稳四细分辨向电路。A 与 B 的相位差为 $90^\\circ$，正向移动时 A 超前 B。\n\n（1）说明正向移动时电路的工作原理。\n\n（2）画出正向移动时 A、B、四个与门、$u_{o1}$、$u_{o2}$ 的波形。\n\n（3）画出正向移动时 A、B、四个与门、$u_{o1}$、$u_{o2}$ 的波形。",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "mono"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "mono",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "原题第(2)、(3)问均写正向波形，保留原文并提示重复；不能擅自断言第(3)问必为反向。",
+    "source": {
+      "year": 2021,
+      "question": 6,
+      "topic": "单稳四细分辨向",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        15
+      ],
+      "answer_pdf_pages": [
+        6
+      ],
+      "answer_source_pages": [
+        49
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p06.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q6-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p03-02.png",
+        "sha256": "62754c4b5d7f168aabdf6d8578752c1981bb66a79c1772cf808f2742501a7f31",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q6",
+      "y2019-q8",
+      "y2020-q8",
+      "y2023-q7",
+      "y2024-q8",
+      "y2025-q5",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2025-q5"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2020年第8题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n原题第(2)、(3)问均写正向波形，保留原文并提示重复；不能擅自断言第(3)问必为反向。"
+  },
+  {
+    "id": "y2021-q7",
+    "year": 2021,
+    "qno": 7,
+    "topic": "R-2R DAC",
+    "stem_md": "如图为 T 型 $R$-$2R$ 电阻网络。$n=8$，$D_{\\mathrm{in}}=11010101$，$R_1=2R$。求输出 $U_0$。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "dac"
+    ],
+    "cluster": "D/A转换",
+    "topology": "dac",
+    "slide_ref": [
+      {
+        "file": "信号转换III 模数转换电路2026 - 学生(1).pdf",
+        "pages": [
+          4,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 7,
+      "topic": "R-2R 数模转换",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        16
+      ],
+      "answer_pdf_pages": [
+        7
+      ],
+      "answer_source_pages": [
+        50
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p07.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q7-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p04-01.png",
+        "sha256": "cde1863369a8f63359a6da882b8d77c3d9f34907efcc452a2a04fa143eb60b58",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q2",
+      "y2022-q6"
+    ],
+    "same_topology_ids": [
+      "y2019-q2"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2019年第2题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2021-q8",
+    "year": 2021,
+    "qno": 8,
+    "topic": "加减混合运算设计",
+    "stem_md": "用运放和电阻设计一个电路，使输出满足 $u_o=6u_{i3}-0.5u_{i2}-4u_{i1}$。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "sum"
+    ],
+    "cluster": "加减混合运算设计",
+    "topology": "sum",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          3,
+          5,
+          6,
+          19,
+          20
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "单一减法升级为多输入加权综合。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "由目标加权式选拓扑和电阻比。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2021,
+      "question": 8,
+      "topic": "运放加减法设计",
+      "question_pdf": "2.整理好的真题/1.2021-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2021-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        16
+      ],
+      "answer_pdf_pages": [
+        7
+      ],
+      "answer_source_pages": [
+        50
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2021/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2021/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2021/参考答案/页图/p07.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2021-q8-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2021\\真题\\插图\\p04-02.png",
+        "sha256": "566e86f086ed019612d2cb2ee2ed5a7fbdab09271f5e0188acc101921d66f579",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2020-q5",
+      "y2022-q8",
+      "y2025-q7"
+    ],
+    "same_topology_ids": [
+      "y2020-q5",
+      "y2022-q8",
+      "y2025-q7"
+    ],
+    "trend_comment": "单一减法升级为多输入加权综合。\n最近同母题：2020年第5题；拓扑和任务差异应分别辨认。\n由目标加权式选拓扑和电阻比。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q1",
+    "year": 2022,
+    "qno": 1,
+    "topic": "反相电桥",
+    "stem_md": "如图所示为反相电桥电路。\n\n（1）求电桥开路输出电压 $u_{ab}$。\n\n（2）设 $Z_1=Z_2=Z_4=R$，$Z_3=R(1+\\delta)$，求输出 $u_o$。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "bridge"
+    ],
+    "cluster": "电桥放大",
+    "topology": "bridge",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第二部分学生.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 1,
+      "topic": "反相电桥",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        17
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        51
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p01-01.png",
+        "sha256": "58721a6502fb2fe80ee54220ebff78299d3be31a0f34633c3013bc89911b4d49",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2023-q2"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q2",
+    "year": 2022,
+    "qno": 2,
+    "topic": "比例积分PI",
+    "stem_md": "图示为比例积分电路。$u_i$ 为占空比 $1:1$、幅值 $\\pm2\\,\\mathrm V$、周期 $10\\,\\mathrm{ms}$ 的方波，求 $u_o$ 的波形。设 $t=0$ 时电容电压为零，$R_1=R_2=5\\,\\mathrm{k}\\Omega$，$C=1\\,\\mu\\mathrm F$。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "pi"
+    ],
+    "cluster": "积分微分与PI",
+    "topology": "pi",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 2,
+      "topic": "比例积分与方波",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        17
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        51
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p01-02.png",
+        "sha256": "3d50425f5bf581d580d0ce4cd4d314a6f8de1ca78ec1ce8ce1bb05e00e7fcf1a",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2022-q2-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p01-03.png",
+        "sha256": "b753ae23ca419323ceaa014b66849d51e40d877cddd078b5dd5d222d8a73c373",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q8",
+      "y2019-q6",
+      "y2023-q4",
+      "y2024-q4",
+      "y2026-q5"
+    ],
+    "same_topology_ids": [
+      "y2018-q8",
+      "y2026-q5"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2019年第6题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q3",
+    "year": 2022,
+    "qno": 3,
+    "topic": "VCVS二阶低通",
+    "stem_md": "图示滤波电路中，$R_1=R_2=15.9\\,\\mathrm{k}\\Omega$，$R=10\\,\\mathrm{k}\\Omega$，$R_0=5.9\\,\\mathrm{k}\\Omega$，$C_1=C_2=1\\,\\mu\\mathrm F$。\n\n\n（1）写出电路名称和阶数。\n\n（2）求传递函数、品质因数和固有频率。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 3,
+      "topic": "二阶低通滤波",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        18
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        52
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q3-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p02-01.png",
+        "sha256": "a7c8388d97d24454f7d93caac9e244243c3f603e6af34dce21c77701316e139d",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2023-q3",
+      "y2024-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2024-q3",
+      "y2026-q4"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2021年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q4",
+    "year": 2022,
+    "qno": 4,
+    "topic": "开关式全波相敏检波",
+    "stem_md": "图示电路中，$R_1=R_2=R_3=R_4=R_5=R_6/2$。\n\n\n（1）判断图 a、b 分别为包络检波还是相敏检波、半波检波还是全波检波。\n\n（2）分别求出两个电路的 $u_o$。\n\n（3）画出对应波形。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "switchpsd"
+    ],
+    "cluster": "相敏检波",
+    "topology": "switchpsd",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          23,
+          34
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "加入单开关半波与双开关全波相敏检波对比。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 4,
+      "topic": "开关式全波相敏检波",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        18
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        53
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p02-02.png",
+        "sha256": "9a92507324c7d375f90b395cfdf28e44839624b930709898cdcd3aaa2db5909a",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q3",
+      "y2020-q3",
+      "y2023-q5",
+      "y2025-q3"
+    ],
+    "same_topology_ids": [
+      "y2018-q3",
+      "y2025-q3"
+    ],
+    "trend_comment": "加入单开关半波与双开关全波相敏检波对比。\n最近同母题：2020年第3题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q5",
+    "year": 2022,
+    "qno": 5,
+    "topic": "积分复原式V/f",
+    "stem_md": "如图所示，$\\mathrm{VS}_2$、$\\mathrm{VS}_3$ 的稳压值为 $U_z$。\n\n\n（1）求 $N_2$ 组成的滞回比较器的门限电平 $U_1$ 和 $U_2$。\n\n（2）求输出脉冲频率。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "vfreset"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "vfreset",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 5,
+      "topic": "滞回门限与脉冲频率",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        19
+      ],
+      "answer_pdf_pages": [
+        4,
+        5
+      ],
+      "answer_source_pages": [
+        54,
+        55
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p04.png",
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p03-01.png",
+        "sha256": "e12626e736cf4e7e8263eaea8717ac56ca7f0ff0990afea02535248bce1d599f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2019-q7",
+      "y2020-q7",
+      "y2021-q5",
+      "y2024-q6",
+      "y2025-q4",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [
+      "y2018-q7"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2021年第5题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q6",
+    "year": 2022,
+    "qno": 6,
+    "topic": "加权电阻DAC",
+    "stem_md": "如图所示为加权电阻网络。$n=4$，$U_R=5\\,\\mathrm V$，$R_1=5\\,\\mathrm{k}\\Omega$，$R=10\\,\\mathrm{k}\\Omega$，$d_1d_2d_3d_4=1010$。求电路输出。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "weightdac"
+    ],
+    "cluster": "D/A转换",
+    "topology": "weightdac",
+    "slide_ref": [
+      {
+        "file": "信号转换III 模数转换电路2026 - 学生(1).pdf",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 6,
+      "topic": "加权电阻 DAC",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        19
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        55
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q6-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p03-02.png",
+        "sha256": "ab270ab63d392565862aab8e7c93657c8e5fc70e06390fd6bc6e628ee0c58d69",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2019-q2",
+      "y2021-q7"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2021年第7题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2022-q7",
+    "year": 2022,
+    "qno": 7,
+    "topic": "反相串联失配CMRR",
+    "stem_md": "图示为双运放反相串联型高共模抑制比放大电路。两输入端满足\n\n$$\nu_{i1}=u_{ic}+0.5u_{id},\\qquad u_{i2}=u_{ic}-0.5u_{id}.\n$$\n\n给定 $R_1=(1-\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_2=10(1+\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_4=10(1-\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_5=(1+\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_6=100\\,\\mathrm{k}\\Omega$。假定运放输入失调电流、输入偏置电流均为零，$u_{ic}=1\\,\\mathrm V$。\n\n（1）$\\varepsilon=0$，$\\mathrm{CMRR}=\\infty$，求电路的差模增益。\n\n（2）$\\varepsilon=0.01$，求共模输出电压、共模增益及共模抑制比。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "dualinv"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "dualinv",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          13
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "原题ε=0.01；原答近似值与该参数代入结果有出入。",
+    "source": {
+      "year": 2022,
+      "question": 7,
+      "topic": "电阻失配与共模抑制比",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        20
+      ],
+      "answer_pdf_pages": [
+        6
+      ],
+      "answer_source_pages": [
+        56
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p06.png"
+      ],
+      "note": "题面印 ε=0.01；原答的近似数值与其公式代入该 ε 有出入。保留原值。"
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q7-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p04-01.png",
+        "sha256": "cce7edb914890c86122d1616464c590878e20e03fe0286c11d765644a5ccd5a1",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2020-q1",
+      "y2021-q1",
+      "y2023-q1",
+      "y2024-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [
+      "y2024-q1"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2021年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n原题ε=0.01；原答近似值与该参数代入结果有出入。"
+  },
+  {
+    "id": "y2022-q8",
+    "year": 2022,
+    "qno": 8,
+    "topic": "加减混合运算设计",
+    "stem_md": "用运放和电阻设计一个电路，使输出满足 $u_o=4u_{i3}-0.5u_{i2}-3u_{i1}$。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "sum"
+    ],
+    "cluster": "加减混合运算设计",
+    "topology": "sum",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          3,
+          5,
+          6,
+          19,
+          20
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "由目标加权式选拓扑和电阻比。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2022,
+      "question": 8,
+      "topic": "运放加减法设计",
+      "question_pdf": "2.整理好的真题/1.2022-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2022-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        20
+      ],
+      "answer_pdf_pages": [
+        7
+      ],
+      "answer_source_pages": [
+        57
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2022/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2022/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2022/参考答案/页图/p07.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2022-q8-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2022\\真题\\插图\\p04-02.png",
+        "sha256": "9d9420a446d2d76ec23a8fa1528ae873ba630e83e4dde2ae3721aeb3173ca09f",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2020-q5",
+      "y2021-q8",
+      "y2025-q7"
+    ],
+    "same_topology_ids": [
+      "y2020-q5",
+      "y2021-q8",
+      "y2025-q7"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2021年第8题；拓扑和任务差异应分别辨认。\n由目标加权式选拓扑和电阻比。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2023-q1",
+    "year": 2023,
+    "qno": 1,
+    "topic": "三运放级联非理想CMRR",
+    "stem_md": "分析图示电路。\n\n\n（1）$R_1$、$R_2$ 对第一级的共模抑制比有无影响？第一级的共模抑制比由什么决定？\n\n（2）求仅由电阻失配造成的第二级共模抑制比。\n\n（3）求电阻失配且运放不理想时的第二级共模抑制比。\n\n（4）在电阻失配且运放不理想时，求电路的总共模抑制比，说明它是否与第一级共模抑制比及电阻失配有关。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "nonideal"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "nonideal",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          16,
+          17,
+          20
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2023,
+      "question": 1,
+      "topic": "两级放大与共模抑制比",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        21
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        58
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p01.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2023-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p01-01.png",
+        "sha256": "b0cfed636c71c792911eb08628d594158fddc74741f9e1540285dbb01b419cd1",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2020-q1",
+      "y2021-q1",
+      "y2022-q7",
+      "y2024-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2022年第7题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2023-q2",
+    "year": 2023,
+    "qno": 2,
+    "topic": "同相电桥（输出对δ非线性）",
+    "stem_md": "分析图示电桥电路。\n\n\n（1）求输出电压 $u_o$ 的表达式。\n\n（2）$u_o$ 与桥臂电阻是否有关？$R$ 对电路增益是否有影响？\n\n（3）设 $\\Delta R=\\delta R$，$u_o$ 与 $\\delta$ 是否呈线性关系？",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "linbridge"
+    ],
+    "cluster": "电桥放大",
+    "topology": "linbridge",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第二部分学生.pdf",
+        "pages": [
+          10,
+          11
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2023,
+      "question": 2,
+      "topic": "电桥输出",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        21
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        59
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2023-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p01-02.png",
+        "sha256": "3aea44dbc92d025ae5cb25055562081ee35abb5a3a1a64d805b348256b20c823",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2022-q1"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2022年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2023-q3",
+    "year": 2023,
+    "qno": 3,
+    "topic": "MFB二阶低通",
+    "stem_md": "分析图示滤波电路。\n\n\n（1）判断滤波器类型和阶数。\n\n（2）求传递函数。\n\n（3）求固有频率、品质因数与通带增益。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "mfb"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "mfb",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          31,
+          32
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2023,
+      "question": 3,
+      "topic": "多反馈低通滤波",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        22
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        60
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2023-q3-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p02-01.png",
+        "sha256": "6bb0d014f02f7f5c01e02206e54402e3e92f22a9ed70650b9ed2da8b88dabb9c",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2024-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2022年第3题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2023-q4",
+    "year": 2023,
+    "qno": 4,
+    "topic": "理想与实用微分",
+    "stem_md": "分析图 a、b 所示的两个电路。\n\n\n（1）求两个电路的传递函数。\n\n（2）分析为什么 a 电路不实用、b 电路实用。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "deriv"
+    ],
+    "cluster": "积分微分与PI",
+    "topology": "deriv",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2023,
+      "question": 4,
+      "topic": "微分电路与实用性",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        22
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        60
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2023-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p02-02.png",
+        "sha256": "83bdc1d7f1eef76974e2622c19f05429b14ee08b79dab5e417d49c0ba7702912",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q8",
+      "y2019-q6",
+      "y2022-q2",
+      "y2024-q4",
+      "y2026-q5"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2022年第2题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2023-q5",
+    "year": 2023,
+    "qno": 5,
+    "topic": "精密整流型相敏检波",
+    "stem_md": "分析图示电路。\n\n\n（1）写出电路名称。\n\n（2）不考虑电容 $C$，求输出电压 $u_o$ 的表达式。\n\n（3）$U_c$ 与 $u_s$ 如下图所示。画出 $u_A$ 的波形，以及考虑和不考虑电容 $C$ 时的 $u_o$ 波形。\n\n\n\n（4）将 $V_1$、$V_2$ 替换成二极管后得到什么电路？分析这种电路相对于原电路的局限性。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "precisionpsd"
+    ],
+    "cluster": "相敏检波",
+    "topology": "precisionpsd",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          25,
+          26,
+          27
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "原题末两问均标(3)，本文顺序编号为(3)、(4)。",
+    "source": {
+      "year": 2023,
+      "question": 5,
+      "topic": "精密整流型相敏检波",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        23
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        61
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p04.png"
+      ],
+      "note": "历年汇编的末两问均印作（3）。保留原编号。"
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2023-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p03-01.png",
+        "sha256": "852a9e0873348b1a7de29d7f239f95eda884a87d8422aeb63b7f3c3160d2c843",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2023-q5-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p03-02.png",
+        "sha256": "83675cbede513c3fe18f95ebbe0b5b540af7a318637d144568454252a24fcf0c",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q3",
+      "y2020-q3",
+      "y2022-q4",
+      "y2025-q3"
+    ],
+    "same_topology_ids": [
+      "y2020-q3"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2022年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n原题末两问均标(3)，本文顺序编号为(3)、(4)。"
+  },
+  {
+    "id": "y2023-q6",
+    "year": 2023,
+    "qno": 6,
+    "topic": "逐次逼近ADC",
+    "stem_md": "用 6 位逐次比较 ADC 对 $U_i=2.3\\,\\mathrm V$ 进行转换，分辨率为 $0.05\\,\\mathrm V$。写出逐次比较过程和最终输出的数字量。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "sar"
+    ],
+    "cluster": "A/D转换",
+    "topology": "sar",
+    "slide_ref": [
+      {
+        "file": "信号转换III 模数转换电路2026 - 学生(1).pdf",
+        "pages": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "原答逐次比较记录存在数码与比较判据疑点，按逐位试探规则复核。",
+    "source": {
+      "year": 2023,
+      "question": 6,
+      "topic": "逐次比较 ADC",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        24
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        61
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p04.png"
+      ],
+      "note": "汇编参考答案的逐次比较记录含数字量及比较判据疑点，原页保留。"
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2023-q6-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2023\\真题\\插图\\p04-01.png",
+        "sha256": "3b968cca0636071ca3ee5b263d69c008cfb2e196498cae46a071a5fdb06ffda1",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2020-q6"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2020年第6题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n原答逐次比较记录存在数码与比较判据疑点，按逐位试探规则复核。"
+  },
+  {
+    "id": "y2023-q7",
+    "year": 2023,
+    "qno": 7,
+    "topic": "微机量化细分",
+    "stem_md": "某光栅测量系统的光栅栅距为 $20\\,\\mu\\mathrm m$，某时刻待细分的正余弦信号为 $u_1=-2.65\\,\\mathrm V$、$u_2=-1.33\\,\\mathrm V$。采用微机进行 400 细分，判断所属卦限，求相应的 $\\theta$ 和 $k$。若可逆计数器的读数为 8，求光栅读数和最终测量值。",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "micro"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "micro",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          11,
+          12,
+          16,
+          17
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2023,
+      "question": 7,
+      "topic": "光栅细分与位移",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        24
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        62
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [],
+    "related_ids": [
+      "y2018-q6",
+      "y2019-q8",
+      "y2020-q8",
+      "y2021-q6",
+      "y2024-q8",
+      "y2025-q5",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2018-q6",
+      "y2020-q8"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2021年第6题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2023-q8",
+    "year": 2023,
+    "qno": 8,
+    "topic": "比较器与JFET切换增益",
+    "stem_md": "用 1 个 741 运放、1 个 339 比较器、1 个 n 沟道 JFET 和若干电阻设计电路。输入为 $u_i$，输出为 $u_o$，控制电压为 $V_1$、$V_2$。要求 $V_1>V_2$ 时 $u_o=2u_i$，$V_1<V_2$ 时 $u_o=-2u_i$。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "jfet"
+    ],
+    "cluster": "比较器应用设计",
+    "topology": "jfet",
+    "slide_ref": [
+      {
+        "file": "信号转换II 电压比较电路2026学生.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "受器件数量约束的JFET切换增益综合。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2023,
+      "question": 8,
+      "topic": "JFET 切换增益设计",
+      "question_pdf": "2.整理好的真题/1.2023-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2023-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        24
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        62
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2023/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2023/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2023/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [],
+    "related_ids": [
+      "y2024-q7",
+      "y2025-q8",
+      "y2026-q7"
+    ],
+    "same_topology_ids": [
+      "y2026-q7"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n受器件数量约束的JFET切换增益综合。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2024-q1",
+    "year": 2024,
+    "qno": 1,
+    "topic": "反相串联失配CMRR",
+    "stem_md": "图示为双运放反相串联型高共模抑制比放大电路。$u_{i1}=u_{ic}+0.5u_{id}$，$u_{i2}=u_{ic}-0.5u_{id}$。$R_1=(1-\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_2=10(1+\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_4=10(1-\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_5=(1+\\varepsilon)\\,\\mathrm{k}\\Omega$，$R_6=100\\,\\mathrm{k}\\Omega$。输入失调电流与偏置电流为零，$u_{ic}=1\\,\\mathrm V$。\n\n（1）$\\varepsilon=0$、$\\mathrm{CMRR}=\\infty$，求差模增益。\n\n（2）$\\varepsilon=0.01$，求共模输出电压、共模增益与共模抑制比。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "dualinv"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "dualinv",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          13
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "原题ε=0.01；原答近似值与公式代入不一致。",
+    "source": {
+      "year": 2024,
+      "question": 1,
+      "topic": "双运放差模增益与失配",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        25
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        63
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p01.png"
+      ],
+      "note": "题面印 ε=0.01；原答的近似数值与其公式代入该 ε 有出入。保留原值。"
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2024-q1-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p01-01.png",
+        "sha256": "d2e75fa5ffd4cef1f0eb689f3bd4f251daab14c815bcde53ae64001a81bf83c3",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2020-q1",
+      "y2021-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2025-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [
+      "y2022-q7"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2023年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n原题ε=0.01；原答近似值与公式代入不一致。"
+  },
+  {
+    "id": "y2024-q2",
+    "year": 2024,
+    "qno": 2,
+    "topic": "通用四运放自动调零",
+    "stem_md": "图示为自动调零运算放大器。\n\n（1）说明四个运算放大器的作用。\n\n（2）画出 $N_3$ 输出高电平时的等效电路，求电容 $C_1$ 的电压 $U_{C1}$。\n\n（3）画出 $N_3$ 输出低电平时的等效电路，求 $U_o$。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "autozero"
+    ],
+    "cluster": "稳零放大",
+    "topology": "autozero",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第二部分学生.pdf",
+        "pages": [
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2024,
+      "question": 2,
+      "topic": "自动调零运放",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        25
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        64
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p02.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2024-q2-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p01-02.png",
+        "sha256": "6d88439341e264aee13e2708b7a21c93afaacf3ddde4febb1ab924b681922325",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2021-q2",
+      "y2025-q2"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2021年第2题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2024-q3",
+    "year": 2024,
+    "qno": 3,
+    "topic": "VCVS二阶低通",
+    "stem_md": "设计一个二阶低通滤波器，品质因数 $Q=0.707$，固有频率 $f_c=f_0=500\\,\\mathrm{Hz}$。\n\n（1）写出二阶低通滤波器一般形式的传递函数。\n\n（2）画出电路图。\n\n（3）电路中的电阻都为 $50\\,\\mathrm{k}\\Omega$，求电容大小。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          38
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "首次以Q与频率指标反求二阶低通元件。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "由Q、f0和固定电阻反求电容并画图。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2024,
+      "question": 3,
+      "topic": "二阶低通设计",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        26
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        65
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2025-q6",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2026-q4"
+    ],
+    "trend_comment": "首次以Q与频率指标反求二阶低通元件。\n最近同母题：2023年第3题；拓扑和任务差异应分别辨认。\n由Q、f0和固定电阻反求电容并画图。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2024-q4",
+    "year": 2024,
+    "qno": 4,
+    "topic": "基本积分与比例积分对比",
+    "stem_md": "图示为积分电路。（1）求两个电路的传递函数。（2）求两个电路 $U_o$ 的表达式。（3）说明电阻 $R_2$ 的作用。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "integ",
+      "pi"
+    ],
+    "cluster": "积分微分与PI",
+    "topology": "integ",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          7,
+          8,
+          9
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2024,
+      "question": 4,
+      "topic": "积分电路",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        26
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        65
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p03.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2024-q4-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p02-01.png",
+        "sha256": "b0d2ab3c6581743e489c2a19afa23611a3ba48d2cb4bd6ce49b020b74557d21d",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      },
+      {
+        "path": "build/images/y2024-q4-2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p02-02.png",
+        "sha256": "186f1e7fbaa9a97c16dc66c9f9be841c4d77a9734a88586f31415093899060cb",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q8",
+      "y2019-q6",
+      "y2022-q2",
+      "y2023-q4",
+      "y2026-q5"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2023年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2024-q5",
+    "year": 2024,
+    "qno": 5,
+    "topic": "高输入阻抗线性整流",
+    "stem_md": "图示为高输入阻抗全波线性整流电路。（1）$u_s>0$ 时，判断 $VD_1,VD_2$ 的状态并画等效电路。（2）$u_s<0$ 时，判断二极管状态并画等效电路。（3）分别求两种情况下的 $U_o$。（4）将二极管方向全部反转，求 $U_o$。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "recthigh"
+    ],
+    "cluster": "包络与精密整流",
+    "topology": "recthigh",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "沿用2019高输入阻抗整流拓扑，新增全体二极管反向后的输出判断。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2024,
+      "question": 5,
+      "topic": "高阻全波整流",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        27
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        66
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p04.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2024-q5-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p03-01.png",
+        "sha256": "568ea3e2a41da22a7381f4994d25e0e3b7a56b87d81deac43a5e569da1ec6e19",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q4",
+      "y2019-q4",
+      "y2021-q3"
+    ],
+    "same_topology_ids": [
+      "y2019-q4"
+    ],
+    "trend_comment": "沿用2019高输入阻抗整流拓扑，新增全体二极管反向后的输出判断。\n最近同母题：2021年第3题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2024-q6",
+    "year": 2024,
+    "qno": 6,
+    "topic": "集成LM131 V/f",
+    "stem_md": "图示为集成 V/F 转换电路。（1）$u_i>u_6$ 时，说明输入比较器、单稳态触发器、电容 $C_L,C_t$、晶体管 $V$ 的状态，并求 $u_o$。（2）$u_{Ct}$ 上升到何值时单稳态输出翻转？说明此时各部件状态及 $u_o$。（3）充电时间为 $t_0$，求 $C_L$ 的充电电荷 $Q_s$；工作周期为 $T$，求流过 $R_L$ 的总电荷。（4）求输出频率 $f_0$。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "vfic"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "vfic",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          6,
+          7
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2024,
+      "question": 6,
+      "topic": "集成 V/F 转换",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        27
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        67
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2024-q6-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p03-02.png",
+        "sha256": "3ff741467def43e3f6b94534b105e677196b7f7f703d13bf6c4345d8bc520d78",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2019-q7",
+      "y2020-q7",
+      "y2021-q5",
+      "y2022-q5",
+      "y2025-q4",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2022年第5题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2024-q7",
+    "year": 2024,
+    "qno": 7,
+    "topic": "窗口比较器与LED",
+    "stem_md": "用一个741运放、一个LM339（内置四个独立比较器）、一个晶体管（题面给定电流 $1\\,\\mathrm{mA}$）、若干电阻及 $+15\\,\\mathrm V$ 稳压电源设计电路。输入信号为 $u_i$，固定信号为 $u_t$。要求 $-u_t<u_i<u_t$ 时驱动一个LED（$I=10\\,\\mathrm{mA}$、$u=1.5\\,\\mathrm V$）。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "window"
+    ],
+    "cluster": "比较器应用设计",
+    "topology": "window",
+    "slide_ref": [
+      {
+        "file": "信号转换II 电压比较电路2026学生.pdf",
+        "pages": [
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "窗口检测与LED驱动综合。",
+    "has_errata": true,
+    "errata_note": "题面指定LM339，原答图出现311标号，器件不能直接混称。",
+    "source": {
+      "year": 2024,
+      "question": 7,
+      "topic": "窗口检测与 LED",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        28
+      ],
+      "answer_pdf_pages": [
+        6
+      ],
+      "answer_source_pages": [
+        68
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p06.png"
+      ],
+      "note": "原答以电路图作答，图中可见「311」标注，题面给定 LM339。"
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [],
+    "related_ids": [
+      "y2023-q8",
+      "y2025-q8",
+      "y2026-q7"
+    ],
+    "same_topology_ids": [
+      "y2025-q8"
+    ],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2023年第8题；拓扑和任务差异应分别辨认。\n窗口检测与LED驱动综合。\n题面指定LM339，原答图出现311标号，器件不能直接混称。"
+  },
+  {
+    "id": "y2024-q8",
+    "year": 2024,
+    "qno": 8,
+    "topic": "电阻链二倍频细分",
+    "stem_md": "图示为电阻链二倍频细分电路。（1）说明滞回比较电路的优点。（2）$N_1,N_2,N_3,N_4$ 为过零比较器，画出端1、2、3、4波形。（3）将A、B接入单稳四细分辨向电路，可实现多少细分？",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "chain"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "chain",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          8,
+          9,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": false,
+    "errata_note": "所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。",
+    "source": {
+      "year": 2024,
+      "question": 8,
+      "topic": "电阻链二倍频细分",
+      "question_pdf": "2.整理好的真题/1.2024-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2024-答案.pdf",
+      "source": "1/806B历年真题.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        28
+      ],
+      "answer_pdf_pages": [
+        6
+      ],
+      "answer_source_pages": [
+        68
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2024/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2024/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2024/参考答案/页图/p06.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "2018–2024整理卷题面",
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2024-q8-1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2024\\真题\\插图\\p04-01.png",
+        "sha256": "17abf99b54044fb1753eca011e22f88b88e93dd36bf1ccff20a2dc3e97d76440",
+        "caption": "原题图/波形（扫描或原页裁图；勘误以本题文字为准）"
+      }
+    ],
+    "related_ids": [
+      "y2018-q6",
+      "y2019-q8",
+      "y2020-q8",
+      "y2021-q6",
+      "y2023-q7",
+      "y2025-q5",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2019-q8",
+      "y2026-q8"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2023年第7题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n所用版本未记录专项勘误；不等于已独立证明参考答案完全正确。"
+  },
+  {
+    "id": "y2025-q1",
+    "year": 2025,
+    "qno": 1,
+    "topic": "同相串联双运放",
+    "stem_md": "$R_1=R_4=40\\,\\mathrm{k}\\Omega$，$R_2=R_3=20\\,\\mathrm{k}\\Omega$。1. 求 $U_o$。2. 求差模增益、共模增益。3. $R_1$ 有电阻失配 $\\delta R$，求此时的 CMRR。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "dual"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "dual",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "同相串联结构首次明确引入单电阻失配CMRR。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p1–3：输出应为3v2−3v1，CMRR须取绝对值。",
+    "source": {
+      "year": 2025,
+      "question": 1,
+      "topic": "双运放差动放大",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        21
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        25
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p01.png"
+      ],
+      "note": "扫描答案代入后的输出极性与其一般式不一致。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        2,
+        3
+      ]
+    },
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2025-q1-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2025\\真题\\插图\\p01-题1.png",
+        "archival_path": "build/images/y2025-q1-1.png",
+        "crop_px": [
+          868,
+          196,
+          1711,
+          1094
+        ],
+        "sha256": "8e89e58c6ec124c59aa43654813a4a85abf9da689976ebff451b6d367c1b6eaf",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2020-q1",
+      "y2021-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2024-q1",
+      "y2026-q1"
+    ],
+    "same_topology_ids": [
+      "y2020-q1",
+      "y2026-q1"
+    ],
+    "trend_comment": "同相串联结构首次明确引入单电阻失配CMRR。\n最近同母题：2024年第1题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p1–3：输出应为3v2−3v1，CMRR须取绝对值。"
+  },
+  {
+    "id": "y2025-q2",
+    "year": 2025,
+    "qno": 2,
+    "topic": "ICL7650斩波稳零",
+    "stem_md": "（1）时钟高电平时电路是什么状态？求 $U_{o2}$。（2）时钟低电平时求主输出代入 $U_{o2}$ 前的表达式 $U_{o1}$，以及代入后的总表达式 $U_{o3}$（两者为同一主运放输出的不同写法）。（3）如何提高增益？（4）如何降低失调漂移并提高共模抑制比？",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "chop"
+    ],
+    "cluster": "稳零放大",
+    "topology": "chop",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第二部分学生.pdf",
+        "pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p1、4–5：Uo1与Uo3是同一主输出代入前后的表达式；保留辅助级残余项。",
+    "source": {
+      "year": 2025,
+      "question": 2,
+      "topic": "斩波稳零放大",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        21
+      ],
+      "answer_pdf_pages": [
+        1,
+        2
+      ],
+      "answer_source_pages": [
+        25,
+        26
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p01.png",
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p02.png"
+      ],
+      "note": "题干提及 Uo3；主运放图只有一个输出标记。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2025-q2-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2025\\真题\\插图\\p01-题2.png",
+        "archival_path": "build/images/y2025-q2-1.png",
+        "crop_px": [
+          868,
+          208,
+          1711,
+          902
+        ],
+        "sha256": "6226a7f7fc1f635f9d1c557e44e14491e08cb44fa998d5ac346666dae00eaf1e",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2021-q2",
+      "y2024-q2"
+    ],
+    "same_topology_ids": [
+      "y2021-q2"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2024年第2题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p1、4–5：Uo1与Uo3是同一主输出代入前后的表达式；保留辅助级残余项。"
+  },
+  {
+    "id": "y2025-q3",
+    "year": 2025,
+    "qno": 3,
+    "topic": "开关式全波相敏检波",
+    "stem_md": "图(a)取 $R_1=R_2=R_3=R_4=R_5=R_6/2$；图(c)取 $R_1=R_2$、$R'_3=2R_3$。（1）求图(a)的 $u_o$，根据图(b)画输出波形。（2）求图(c)的 $u_o$，根据图(d)画输出波形。（3）与图(c)相比图(a)有何缺点？（4）相敏检波相对包络检波有何优点？图(c)底线重复的 $R_3$ 忽略，输出记为 $u_o$。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "switchpsd",
+      "precisionpsd"
+    ],
+    "cluster": "相敏检波",
+    "topology": "switchpsd",
+    "slide_ref": [
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          23,
+          34
+        ]
+      },
+      {
+        "file": "第四章1  信号调制解调电路.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p1、5–6：补齐两组电阻匹配条件；修正裁切输出、重复R3及滤波解释。",
+    "source": {
+      "year": 2025,
+      "question": 3,
+      "topic": "开关式与精密整流型相敏检波",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        22
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        26
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p02.png"
+      ],
+      "note": "原题未列电阻匹配条件；部分图注靠近图边。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2025-q3-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2025\\真题\\插图\\p02-题3.png",
+        "archival_path": "build/images/y2025-q3-1.png",
+        "crop_px": [
+          794,
+          260,
+          1761,
+          1233
+        ],
+        "sha256": "d1146501910864d31657dd0af1298e1976eb2649bbb78777e09db96f9ead5cc9",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      },
+      {
+        "path": "build/images/y2025-q3-crop2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2025\\真题\\插图\\p02-题3.png",
+        "archival_path": "build/images/y2025-q3-1.png",
+        "crop_px": [
+          794,
+          1272,
+          1761,
+          2323
+        ],
+        "sha256": "8a9c47efb9558da36e1cc469fb69fb9a2978fe68b6dab4119c841497dfd5ce85",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q3",
+      "y2020-q3",
+      "y2022-q4",
+      "y2023-q5"
+    ],
+    "same_topology_ids": [
+      "y2018-q3",
+      "y2022-q4"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2023年第5题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p1、5–6：补齐两组电阻匹配条件；修正裁切输出、重复R3及滤波解释。"
+  },
+  {
+    "id": "y2025-q4",
+    "year": 2025,
+    "qno": 4,
+    "topic": "集成f/V",
+    "stem_md": "图示为集成f/V转换电路。输出滤波电容统一记作 $C_L$，定时电容为 $C_t$，定时比较器参考电平为 $2U/3$。（1）无负脉冲输入时电路如何变化？（2）有负脉冲输入时电路如何变化？（3）求恒流源向 $C_L\\parallel R_L$ 输出节点提供的总电荷 $Q_S$。（4）求 $R_L$ 在一个周期内消耗的电量和平均输出电压。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "fvic"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "fvic",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          9
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p1、6–7：统一CL与Ct，阈值为2U/3；QS是恒流源对输出并联节点的供电荷量。",
+    "source": {
+      "year": 2025,
+      "question": 4,
+      "topic": "频率电压转换",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        2,
+        3
+      ],
+      "question_source_pages": [
+        22,
+        23
+      ],
+      "answer_pdf_pages": [
+        2,
+        3
+      ],
+      "answer_source_pages": [
+        26,
+        27
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p02.png",
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p02.png",
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p03.png"
+      ],
+      "note": "扫描图中文字和下标部分重叠，见原页。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        2,
+        6,
+        7
+      ]
+    },
+    "source_region_pages": [
+      2,
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2025-q4-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2025\\真题\\插图\\p03-题4.png",
+        "archival_path": "build/images/y2025-q4-1.png",
+        "crop_px": [
+          843,
+          234,
+          1810,
+          833
+        ],
+        "sha256": "413ec6a271304f13002d233aa94785f0b3c13b3d3a4e2e9ad95409f09e6a964c",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2019-q7",
+      "y2020-q7",
+      "y2021-q5",
+      "y2022-q5",
+      "y2024-q6",
+      "y2026-q6"
+    ],
+    "same_topology_ids": [
+      "y2020-q7"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2024年第6题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p1、6–7：统一CL与Ct，阈值为2U/3；QS是恒流源对输出并联节点的供电荷量。"
+  },
+  {
+    "id": "y2025-q5",
+    "year": 2025,
+    "qno": 5,
+    "topic": "单稳四细分辨向",
+    "stem_md": "1. A 超前 B $90^\\circ$，具体分析 A 发生正负跳变时的电路变化，以及 DG5、DG10 的输出，并说明如何实现四细分并画出正向运动的波形图。2. A 滞后 B $90^\\circ$，画出负向运动的波形图。3. 电路如何实现辨相？",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "mono"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "mono",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          4,
+          5
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p2、7：修正题号及DG3标号，补齐下降沿和反向运动分析。",
+    "source": {
+      "year": 2025,
+      "question": 5,
+      "topic": "单稳四细分辨向",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        23
+      ],
+      "answer_pdf_pages": [
+        3,
+        4
+      ],
+      "answer_source_pages": [
+        27,
+        28
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p03.png",
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p04.png"
+      ],
+      "note": "答案在原册 p27 将本题再次标为 4，第（3）问的辨向说明印作（4），按电路及波形对应。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        7
+      ]
+    },
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2025-q5-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2025\\真题\\插图\\p03-题5.png",
+        "archival_path": "build/images/y2025-q5-1.png",
+        "crop_px": [
+          843,
+          266,
+          1736,
+          1092
+        ],
+        "sha256": "d95d215d1d506262681f989bcc96b7f54ae15e77e1a4c263f4a9c2d9be0849a4",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q6",
+      "y2019-q8",
+      "y2020-q8",
+      "y2021-q6",
+      "y2023-q7",
+      "y2024-q8",
+      "y2026-q8"
+    ],
+    "same_topology_ids": [
+      "y2021-q6"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2024年第8题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p2、7：修正题号及DG3标号，补齐下降沿和反向运动分析。"
+  },
+  {
+    "id": "y2025-q6",
+    "year": 2025,
+    "qno": 6,
+    "topic": "VCVS二阶高通",
+    "stem_md": "设计一个单位增益的压控电压源高通滤波器。1. 写出传递函数。2. 求 $\\omega_0$ 以及相应的元器件大小关系。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "hpf"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "hpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          27
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "单位增益高通拓扑和元件关系设计。",
+    "has_errata": true,
+    "errata_note": "修正版p2、8：单位增益后一次项须重新化简；ω0中电容乘积为C1C2。",
+    "source": {
+      "year": 2025,
+      "question": 6,
+      "topic": "单位增益二阶高通设计",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        23
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        28
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p04.png"
+      ],
+      "note": "原答有电容下标重复。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        8
+      ]
+    },
+    "source_region_pages": [
+      3
+    ],
+    "images": [],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2024-q3",
+      "y2026-q4"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2024年第3题；拓扑和任务差异应分别辨认。\n单位增益高通拓扑和元件关系设计。\n修正版p2、8：单位增益后一次项须重新化简；ω0中电容乘积为C1C2。"
+  },
+  {
+    "id": "y2025-q7",
+    "year": 2025,
+    "qno": 7,
+    "topic": "加减混合运算设计",
+    "stem_md": "采用若干放大器和电阻，设计一个减法电路，满足 $10U_{i3}-0.5U_{i2}-2U_{i1}$，给出相应电阻的比例关系即可。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "sum"
+    ],
+    "cluster": "加减混合运算设计",
+    "topology": "sum",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          3,
+          5,
+          6,
+          19,
+          20
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "加权减法器电阻比设计。",
+    "has_errata": true,
+    "errata_note": "修正版p2、9：辅助系数Z=10−2.5−1=6.5，不是3.5。",
+    "source": {
+      "year": 2025,
+      "question": 7,
+      "topic": "减法器设计",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        3,
+        4
+      ],
+      "question_source_pages": [
+        23,
+        24
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        28
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p03.png",
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p04.png"
+      ],
+      "note": "扫描原答给出 X=10、Y=2.5、Z=X−Y−1=3.5，等式计算不一致。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        9
+      ]
+    },
+    "source_region_pages": [
+      3,
+      4
+    ],
+    "images": [],
+    "related_ids": [
+      "y2020-q5",
+      "y2021-q8",
+      "y2022-q8"
+    ],
+    "same_topology_ids": [
+      "y2020-q5",
+      "y2021-q8",
+      "y2022-q8"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2022年第8题；拓扑和任务差异应分别辨认。\n加权减法器电阻比设计。\n修正版p2、9：辅助系数Z=10−2.5−1=6.5，不是3.5。"
+  },
+  {
+    "id": "y2025-q8",
+    "year": 2025,
+    "qno": 8,
+    "topic": "窗口比较器与LED",
+    "stem_md": "采用 LM339 的三个比较器、一个 LM385 基准二极管（2.5 V，1 mA）、若干需要的电阻，设计一个电路。该电路能对 $15\\,\\mathrm{V}\\pm5\\%$ 的电源进行监控，范围内绿灯（2 mA，1.8 V）发光，范围外红灯（2 mA，1.8 V）发光。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "window"
+    ],
+    "cluster": "比较器应用设计",
+    "topology": "window",
+    "slide_ref": [
+      {
+        "file": "信号转换II 电压比较电路2026学生.pdf",
+        "pages": [
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "窗口检测升级为15V±5%及红绿双灯状态设计。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "电源公差窗口、基准与LED驱动设计。",
+    "has_errata": true,
+    "errata_note": "修正版p2、9–10：精确窗口分压、LED旁路及第三比较器共模范围需同时校核。",
+    "source": {
+      "year": 2025,
+      "question": 8,
+      "topic": "电源窗口监控与 LED",
+      "question_pdf": "2.整理好的真题/1.2025-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2025-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        24
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        29
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2025/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2025/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2025/参考答案/页图/p05.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        9,
+        10
+      ]
+    },
+    "source_region_pages": [
+      4
+    ],
+    "images": [],
+    "related_ids": [
+      "y2023-q8",
+      "y2024-q7",
+      "y2026-q7"
+    ],
+    "same_topology_ids": [
+      "y2024-q7"
+    ],
+    "trend_comment": "窗口检测升级为15V±5%及红绿双灯状态设计。\n最近同母题：2024年第7题；拓扑和任务差异应分别辨认。\n电源公差窗口、基准与LED驱动设计。\n修正版p2、9–10：精确窗口分压、LED旁路及第三比较器共模范围需同时校核。"
+  },
+  {
+    "id": "y2026-q1",
+    "year": 2026,
+    "qno": 1,
+    "topic": "同相串联双运放",
+    "stem_md": "图示为同相串联结构型差动放大电路，输入为 $u_{i1},u_{i2}$。（1）求 $u_o$。（2）求共模放大倍数与差模放大倍数。（3）$R_1=R_2=R_3=R$，$R_4=R(1+\\delta)$，求CMRR，并求使其不低于 $100\\,\\mathrm{dB}$ 的 $\\delta$ 范围。",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "dual"
+    ],
+    "cluster": "差动放大与CMRR",
+    "topology": "dual",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "把既有CMRR正向计算升级为100 dB公差反求。",
+    "is_design": true,
+    "is_design_strict": false,
+    "design_reason": "由CMRR≥100 dB反求电阻公差。",
+    "has_errata": true,
+    "errata_note": "修正版p1–2、11：名称为同相串联；差模式系数1/2；100 dB换算为10^5，公差须双侧求解。",
+    "source": {
+      "year": 2026,
+      "question": 1,
+      "topic": "双运放差动放大",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        1
+      ],
+      "question_source_pages": [
+        3
+      ],
+      "answer_pdf_pages": [
+        1
+      ],
+      "answer_source_pages": [
+        13
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p01.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p01.png"
+      ],
+      "note": "回忆版题头电路名称、原答分子系数和分贝判据有疑点。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        2,
+        11
+      ]
+    },
+    "source_region_pages": [
+      1
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q1-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p01-题1.png",
+        "archival_path": "build/images/y2026-q1-1.png",
+        "crop_px": [
+          595,
+          263,
+          1885,
+          1437
+        ],
+        "sha256": "010ded4ca718d3bbe3540219c65e3cc7276a44f0a988bc2af0ac27d1fbec87fe",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q1",
+      "y2019-q3",
+      "y2020-q1",
+      "y2021-q1",
+      "y2022-q7",
+      "y2023-q1",
+      "y2024-q1",
+      "y2025-q1"
+    ],
+    "same_topology_ids": [
+      "y2020-q1",
+      "y2025-q1"
+    ],
+    "trend_comment": "把既有CMRR正向计算升级为100 dB公差反求。\n最近同母题：2025年第1题；拓扑和任务差异应分别辨认。\n由CMRR≥100 dB反求电阻公差。\n修正版p1–2、11：名称为同相串联；差模式系数1/2；100 dB换算为10^5，公差须双侧求解。"
+  },
+  {
+    "id": "y2026-q2",
+    "year": 2026,
+    "qno": 2,
+    "topic": "交流自举与偏置电阻",
+    "stem_md": "图示为自举式高输入阻抗电路。图1为图3去掉 $R_2,C_2$ 后的电路。（1）求图1的输入阻抗。（2）说明图2、图3提升输入阻抗的原理。（3）为平衡两输入端直流电阻、抵消输入偏置电流造成的附加压降，$R_3$ 应满足什么关系？该措施能否消除运放固有的输入失调电压 $U_{os}$ 与失调电流 $I_{os}$？",
+    "chapter": "第3章 信号放大",
+    "chapter_no": 3,
+    "topic_keys": [
+      "acboot"
+    ],
+    "cluster": "高输入阻抗与自举",
+    "topology": "acboot",
+    "slide_ref": [
+      {
+        "file": "第三章  信号放大电路-第一部分学生.pdf",
+        "pages": [
+          6,
+          21
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": true,
+    "is_design_strict": false,
+    "design_reason": "反求偏置电流补偿电阻R3。",
+    "has_errata": true,
+    "errata_note": "修正版p1、11–12：R3平衡输入偏置电流压降，不能消除固有Uos及Ios；图1为去掉R2、C2。",
+    "source": {
+      "year": 2026,
+      "question": 2,
+      "topic": "自举与输入阻抗",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        2
+      ],
+      "question_source_pages": [
+        4
+      ],
+      "answer_pdf_pages": [
+        2
+      ],
+      "answer_source_pages": [
+        14
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p02.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p02.png"
+      ],
+      "note": "求实题面仅印图2、图3，注明图1为图3去掉 R2、C2。原册答案 p14 有图1。图2、图3的电容反馈接点不同。第（3）问对失调电压的表述有疑点。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        11,
+        12
+      ]
+    },
+    "source_region_pages": [
+      2
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q2-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p02-题2.png",
+        "archival_path": "build/images/y2026-q2-1.png",
+        "crop_px": [
+          273,
+          242,
+          2182,
+          1161
+        ],
+        "sha256": "5694f7013d346e1e1e697daaf018d531495d77fdddb155a3c45ce4f9ebc79a9f",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q2",
+      "y2019-q1",
+      "y2020-q2"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2020年第2题；拓扑和任务差异应分别辨认。\n反求偏置电流补偿电阻R3。\n修正版p1、11–12：R3平衡输入偏置电流压降，不能消除固有Uos及Ios；图1为去掉R2、C2。"
+  },
+  {
+    "id": "y2026-q3",
+    "year": 2026,
+    "qno": 3,
+    "topic": "相加式等幅鉴相",
+    "stem_md": "图示为相加式相敏检波鉴相电路，$u_{s1}=u_{s2}=u_s$。以 $T_2$ **次级**参考电压 $u'_c$ 为准，其幅值为 $U'_{cm}$，$u_s$ 的幅值为 $U_{sm}$；若给定初级幅值，先按匝比折算。\n\n（1）求 $u_{ad},u_{bd}$ 关于 $u_s,u'_c$ 的瞬时表达式及幅值表达式。\n\n（2）按课件等幅鉴相工作方式，$U'_{cm},U_{sm}$ 应满足什么条件？若两整流器的整流系数为 $k$，推导 $u_o$，给出无歧义的单调鉴相范围。",
+    "chapter": "第4章 调制解调",
+    "chapter_no": 4,
+    "topic_keys": [
+      "phaseadd"
+    ],
+    "cluster": "相加式鉴相",
+    "topology": "phaseadd",
+    "slide_ref": [
+      {
+        "file": "第四章2  信号调制解调电路.pdf",
+        "pages": [
+          15,
+          19
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p1–2、12–13：原答误套调幅解调；应写次级参考幅值、整流系数、等幅鉴相及单调范围。",
+    "source": {
+      "year": 2026,
+      "question": 3,
+      "topic": "鉴相器",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        3
+      ],
+      "question_source_pages": [
+        5
+      ],
+      "answer_pdf_pages": [
+        3
+      ],
+      "answer_source_pages": [
+        15
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p03.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p03.png"
+      ],
+      "note": "原答未给所问电压幅值、鉴相条件及相位范围；答页保留其实际提供的解调内容。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        2,
+        12,
+        13
+      ]
+    },
+    "source_region_pages": [
+      3
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q3-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p03-题3.png",
+        "archival_path": "build/images/y2026-q3-1.png",
+        "crop_px": [
+          397,
+          203,
+          2182,
+          1749
+        ],
+        "sha256": "c7595b7e7cca2224a4bce6014407d1acd5f80524b9871ec307e5c68987e8ee09",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n本样本中尚无更早同母题；2018之前未纳入判断。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p1–2、12–13：原答误套调幅解调；应写次级参考幅值、整流系数、等幅鉴相及单调范围。"
+  },
+  {
+    "id": "y2026-q4",
+    "year": 2026,
+    "qno": 4,
+    "topic": "VCVS二阶低通",
+    "stem_md": "图示为压控电压源低通滤波电路。（1）通带幅频特性最平坦应选何种逼近？（2）电路增益有何特点，增益过大会怎样？（3）属于压控电压源型还是无限增益多路反馈型？（4）求特征角频率 $\\omega_0$，并说明何时它等于 $-3\\,\\mathrm{dB}$ 转折角频率。未注明的等电容或巴特沃斯条件须单列，不能默认为已知。",
+    "chapter": "第5章 信号分离",
+    "chapter_no": 5,
+    "topic_keys": [
+      "lpf",
+      "butterworth"
+    ],
+    "cluster": "二阶有源滤波",
+    "topology": "lpf",
+    "slide_ref": [
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          25,
+          26
+        ]
+      },
+      {
+        "file": "第五章 信号分离电路学生2026.pdf",
+        "pages": [
+          18,
+          19
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": false,
+    "new_reason": "沿用既有拓扑；数值变化不单独判新。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p1、13：未给等电容/逼近条件时，先求ω0；不得直接把它等同−3 dB频率。",
+    "source": {
+      "year": 2026,
+      "question": 4,
+      "topic": "压控低通滤波",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        4
+      ],
+      "question_source_pages": [
+        6
+      ],
+      "answer_pdf_pages": [
+        4
+      ],
+      "answer_source_pages": [
+        16
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p04.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p04.png"
+      ],
+      "note": "题干未说明两电容是否相等；转折角频率的解释依赖条件。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        13
+      ]
+    },
+    "source_region_pages": [
+      4
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q4-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p04-题4.png",
+        "archival_path": "build/images/y2026-q4-1.png",
+        "crop_px": [
+          372,
+          240,
+          2182,
+          1718
+        ],
+        "sha256": "942414d2a1789ff51237dfc6b0ef8ac57d7aa667d9a6148b5f2a750e941f22e2",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2023-q3",
+      "y2024-q3",
+      "y2025-q6"
+    ],
+    "same_topology_ids": [
+      "y2018-q5",
+      "y2019-q5",
+      "y2020-q4",
+      "y2021-q4",
+      "y2022-q3",
+      "y2024-q3"
+    ],
+    "trend_comment": "沿用既有拓扑；数值变化不单独判新。\n最近同母题：2025年第6题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p1、13：未给等电容/逼近条件时，先求ω0；不得直接把它等同−3 dB频率。"
+  },
+  {
+    "id": "y2026-q5",
+    "year": 2026,
+    "qno": 5,
+    "topic": "比例积分PI",
+    "stem_md": "1. 积分电路的传递函数和能实现什么运算功能？2. 微分电路的传递函数和能实现什么运算功能？3. 对积分电路要想提高响应速度要加入什么功能？并画出图像和传递函数。",
+    "chapter": "第6章 信号运算",
+    "chapter_no": 6,
+    "topic_keys": [
+      "pi",
+      "integ",
+      "deriv"
+    ],
+    "cluster": "积分微分与PI",
+    "topology": "pi",
+    "slide_ref": [
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          8
+        ]
+      },
+      {
+        "file": "第六章  信号运算电路 -学生.pdf",
+        "pages": [
+          7,
+          10
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "将积分与微分识别合并，并要求改造成PI以改善响应。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "为提高响应速度引入比例环节并画出PI结构。",
+    "has_errata": true,
+    "errata_note": "修正版p1、13–14：原图微分/积分顺序与问序相反；PI波形须计初值及比例跳变。",
+    "source": {
+      "year": 2026,
+      "question": 5,
+      "topic": "积分、微分与比例积分",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        5
+      ],
+      "question_source_pages": [
+        7
+      ],
+      "answer_pdf_pages": [
+        5
+      ],
+      "answer_source_pages": [
+        17
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p05.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p05.png"
+      ],
+      "note": "求实原题从上至下是微分、积分电路，与前两小问的提问顺序相反。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        1,
+        13,
+        14
+      ]
+    },
+    "source_region_pages": [
+      5
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q5-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p05-题5.png",
+        "archival_path": "build/images/y2026-q5-1.png",
+        "crop_px": [
+          546,
+          243,
+          1910,
+          1181
+        ],
+        "sha256": "f1fcf7c81592a8212446e1e5407a12a11ee609c878cd0f081e9a2b3d75bbd3bf",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      },
+      {
+        "path": "build/images/y2026-q5-crop2.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p05-题5.png",
+        "archival_path": "build/images/y2026-q5-1.png",
+        "crop_px": [
+          546,
+          1204,
+          1910,
+          2130
+        ],
+        "sha256": "e5449452a5598ef77b6a7221fb443f904dea4d53f30e16ca709b7b4077787db9",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q8",
+      "y2019-q6",
+      "y2022-q2",
+      "y2023-q4",
+      "y2024-q4"
+    ],
+    "same_topology_ids": [
+      "y2018-q8",
+      "y2022-q2"
+    ],
+    "trend_comment": "将积分与微分识别合并，并要求改造成PI以改善响应。\n最近同母题：2024年第4题；拓扑和任务差异应分别辨认。\n为提高响应速度引入比例环节并画出PI结构。\n修正版p1、13–14：原图微分/积分顺序与问序相反；PI波形须计初值及比例跳变。"
+  },
+  {
+    "id": "y2026-q6",
+    "year": 2026,
+    "qno": 6,
+    "topic": "通用运放单稳f/V",
+    "stem_md": "通用运放 f/v 转换电路。1. 滞回比较器的作用？$N_3,R_{12},C_2$ 构成什么电路？2. VD1、VD2 的作用。3. $N_1$ 输出信号经过 $C_1$、VD3 送到单稳态电路 $N_2$ 后，它的工作原理是怎么样的？4. 输入 $u_i$ 为正弦信号时画出 $u_1,u_2,u_P,u_N$ 的图像以及 $u_0$ 的表达式。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "fvdiscrete"
+    ],
+    "cluster": "V/f与f/V",
+    "topology": "fvdiscrete",
+    "slide_ref": [
+      {
+        "file": "信号转换IV-频率电压转换电路 2026学生.pdf",
+        "pages": [
+          8,
+          9
+        ]
+      }
+    ],
+    "slide_support": "standard_derivation",
+    "is_new": true,
+    "new_reason": "样本内首次出现该拓扑/专项考点。",
+    "is_design": false,
+    "is_design_strict": false,
+    "design_reason": "给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。",
+    "has_errata": true,
+    "errata_note": "修正版p2、14–15：补充滞回抗噪作用，定时式的电阻比须位于对数括号内。",
+    "source": {
+      "year": 2026,
+      "question": 6,
+      "topic": "单稳态频率电压转换",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        6
+      ],
+      "question_source_pages": [
+        8
+      ],
+      "answer_pdf_pages": [
+        5,
+        6
+      ],
+      "answer_source_pages": [
+        17,
+        18
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p06.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p05.png",
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p06.png"
+      ],
+      "note": ""
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        14,
+        15
+      ]
+    },
+    "source_region_pages": [
+      6
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q6-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p06-题6.png",
+        "archival_path": "build/images/y2026-q6-1.png",
+        "crop_px": [
+          186,
+          328,
+          2257,
+          1496
+        ],
+        "sha256": "890ce073ce821ca1bc0d91eeeee8a6ee6f35e151500ecc131752ca49a7a8d336",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q7",
+      "y2019-q7",
+      "y2020-q7",
+      "y2021-q5",
+      "y2022-q5",
+      "y2024-q6",
+      "y2025-q4"
+    ],
+    "same_topology_ids": [],
+    "trend_comment": "样本内首次出现该拓扑/专项考点。\n最近同母题：2025年第4题；拓扑和任务差异应分别辨认。\n给定电路的功能、参数或波形分析，不以求一个输出数值判为设计。\n修正版p2、14–15：补充滞回抗噪作用，定时式的电阻比须位于对数括号内。"
+  },
+  {
+    "id": "y2026-q7",
+    "year": 2026,
+    "qno": 7,
+    "topic": "比较器与JFET切换增益",
+    "stem_md": "采用一个LM339比较器、一个LM385基准二极管（$2.5\\,\\mathrm V$，$I_R\\simeq1\\,\\mathrm{mA}$）、一个2N4391 n沟道JFET、**一个741运放**及若干电阻，设计一个电路。输入为模拟信号 $u_i$ 和控制信号 $u_c$，电源为 $\\pm15\\,\\mathrm V$。要求 $u_c>2.5\\,\\mathrm V$ 时 $u_o=2u_i$，$u_c<2.5\\,\\mathrm V$ 时 $u_o=-u_i$。相等边界原题未规定。",
+    "chapter": "第7章 信号转换",
+    "chapter_no": 7,
+    "topic_keys": [
+      "jfet"
+    ],
+    "cluster": "比较器应用设计",
+    "topology": "jfet",
+    "slide_ref": [
+      {
+        "file": "信号转换II 电压比较电路2026学生.pdf",
+        "pages": [
+          17
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "既有对称±2增益升级为单运放非对称+2/-1设计。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "单741实现非对称+2/-1切换增益。",
+    "has_errata": true,
+    "errata_note": "修正版p2、15：按本年+2ui/−ui和单741要求；旧附图±ui及原答±2ui均不可代替。",
+    "source": {
+      "year": 2026,
+      "question": 7,
+      "topic": "比较器与 JFET 切换增益",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        7
+      ],
+      "question_source_pages": [
+        9
+      ],
+      "answer_pdf_pages": [
+        6,
+        7
+      ],
+      "answer_source_pages": [
+        18,
+        19
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p07.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p06.png",
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p07.png"
+      ],
+      "note": "求实题面原 p9 的本年条件为高于 2.5 时输出 2ui、低于时输出 −ui；所附旧题图为 +ui/−ui。答案原 p18–19 则按 +2ui/−2ui 作答，且图有两级运放；与仅用一个 741 的要求不合，原印公式有残缺字符。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        15
+      ]
+    },
+    "source_region_pages": [
+      7
+    ],
+    "images": [],
+    "related_ids": [
+      "y2023-q8",
+      "y2024-q7",
+      "y2025-q8"
+    ],
+    "same_topology_ids": [
+      "y2023-q8"
+    ],
+    "trend_comment": "既有对称±2增益升级为单运放非对称+2/-1设计。\n最近同母题：2025年第8题；拓扑和任务差异应分别辨认。\n单741实现非对称+2/-1切换增益。\n修正版p2、15：按本年+2ui/−ui和单741要求；旧附图±ui及原答±2ui均不可代替。"
+  },
+  {
+    "id": "y2026-q8",
+    "year": 2026,
+    "qno": 8,
+    "topic": "电阻链二倍频细分",
+    "stem_md": "五倍频细分电路在第一、二象限的移位角是 $0,18,\\ldots,162$。1. 据此画出二倍频电阻链细分电路，并说出第一、二象限各自的移位角，在图上画出移位网络的电阻阻值。2. 三个输入为 $E\\sin\\omega t,E\\cos\\omega t,-E\\sin\\omega t$，画出输出 1、2、3、4 以及 $u_{o1},u_{o2}$ 的波形图。3. 如图为五倍频细分电路，接到单稳态四细分辨相电路能实现多少细分？",
+    "chapter": "第8章 细分辨向",
+    "chapter_no": 8,
+    "topic_keys": [
+      "chain"
+    ],
+    "cluster": "直传细分辨向",
+    "topology": "chain",
+    "slide_ref": [
+      {
+        "file": "第八章第一部分2026学生.pdf",
+        "pages": [
+          8,
+          9,
+          16
+        ]
+      }
+    ],
+    "slide_support": "example_or_hw",
+    "is_new": true,
+    "new_reason": "既有二倍频分析升级为由五倍频图改绘及电阻设计。",
+    "is_design": true,
+    "is_design_strict": true,
+    "design_reason": "由五倍频拓扑改为二倍频，反求移相电阻。",
+    "has_errata": true,
+    "errata_note": "修正版p2、16：二倍频相位0/45/90/135°；18kΩ两电阻中点等效9kΩ，级联五倍频为20细分。",
+    "source": {
+      "year": 2026,
+      "question": 8,
+      "topic": "电阻链倍频细分",
+      "question_pdf": "2.整理好的真题/1.2026-真题.pdf",
+      "answer_pdf": "2.整理好的真题/2.2026-答案.pdf",
+      "source": "1/806B测控电路--天大求实考研2026真题及答案.pdf",
+      "question_pdf_pages": [
+        8
+      ],
+      "question_source_pages": [
+        10
+      ],
+      "answer_pdf_pages": [
+        8
+      ],
+      "answer_source_pages": [
+        20
+      ],
+      "question_markdown": "3.为了方便AI读取而生成的文件/2026/真题/按题读取.md",
+      "answer_markdown": "3.为了方便AI读取而生成的文件/2026/参考答案/按题读取.md",
+      "question_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/真题/页图/p08.png"
+      ],
+      "answer_page_images": [
+        "3.为了方便AI读取而生成的文件/2026/参考答案/页图/p08.png"
+      ],
+      "note": "原答以前两问的图与第（3）问的 20 细分作答，文字说明不全。"
+    },
+    "version_policy": "扫描原图保留；题干条件/概念按独立修正版p1–2及对应题正文校订",
+    "errata_source": {
+      "file": "天津大学806B测控电路2025-2026年真题勘误与完整修正版参考答案.pdf",
+      "pages": [
+        2,
+        16
+      ]
+    },
+    "source_region_pages": [
+      8
+    ],
+    "images": [
+      {
+        "path": "build/images/y2026-q8-crop1.png",
+        "source": "3.为了方便AI读取而生成的文件\\2026\\真题\\插图\\p08-题8.png",
+        "archival_path": "build/images/y2026-q8-1.png",
+        "crop_px": [
+          285,
+          234,
+          2195,
+          1810
+        ],
+        "sha256": "c803d7c20dd71fb9125ce9e5f030898a2d27140b0ad2c9a9168b6b293f41d98d",
+        "caption": "原题电路/波形裁图，保留图内原有标注；题意按修正版文字"
+      }
+    ],
+    "related_ids": [
+      "y2018-q6",
+      "y2019-q8",
+      "y2020-q8",
+      "y2021-q6",
+      "y2023-q7",
+      "y2024-q8",
+      "y2025-q5"
+    ],
+    "same_topology_ids": [
+      "y2019-q8",
+      "y2024-q8"
+    ],
+    "trend_comment": "既有二倍频分析升级为由五倍频图改绘及电阻设计。\n最近同母题：2025年第5题；拓扑和任务差异应分别辨认。\n由五倍频拓扑改为二倍频，反求移相电阻。\n修正版p2、16：二倍频相位0/45/90/135°；18kΩ两电阻中点等效9kΩ，级联五倍频为20细分。"
+  }
+]

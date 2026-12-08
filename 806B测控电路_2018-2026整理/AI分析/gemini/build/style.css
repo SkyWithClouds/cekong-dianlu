@@ -1,0 +1,376 @@
+@page {
+  size: A4 portrait;
+  margin: 15mm 13mm 16mm 13mm;
+  @top-left {
+    content: "天津大学 806B 测控电路（2018–2026）命题趋势与真题合集";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  @top-right {
+    content: "2027 考研深度复盘";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  @bottom-center {
+    content: "第 " counter(page) " 页 / 共 " counter(pages) " 页";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 8pt;
+    color: #475569;
+  }
+}
+
+@page :first {
+  @top-left { content: none; }
+  @top-right { content: none; }
+}
+
+@page landscape-wide {
+  size: A4 landscape;
+  margin: 11mm 11mm 14mm 11mm;
+  @top-left {
+    content: "天津大学 806B 测控电路（2018–2026）交互式双视图总目录与母题追踪";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 7.5pt;
+    color: #64748b;
+  }
+  @top-right {
+    content: "点击任意题号直达原题";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 7.5pt;
+    color: #1d4ed8;
+  }
+  @bottom-center {
+    content: "第 " counter(page) " 页 / 共 " counter(pages) " 页";
+    font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    font-size: 8pt;
+    color: #475569;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Microsoft YaHei", "PingFang SC", "SimSun", "Segoe UI", sans-serif;
+  font-size: 9.6pt;
+  line-height: 1.54;
+  color: #0f172a;
+  background: #ffffff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.doc-shell {
+  width: 100%;
+}
+
+/* Headings */
+h1 {
+  font-size: 16.5pt;
+  line-height: 1.32;
+  color: #0f172a;
+  border-bottom: 2.5px solid #1e3a8a;
+  padding-bottom: 8px;
+  margin: 0 0 10px 0;
+  break-after: avoid;
+}
+
+h2 {
+  font-size: 13.5pt;
+  color: #1e3a8a;
+  border-left: 4px solid #1d4ed8;
+  padding: 3px 0 3px 10px;
+  margin: 16px 0 8px 0;
+  background: #f1f5f9;
+  break-after: avoid;
+}
+
+h3 {
+  font-size: 11.2pt;
+  color: #0f172a;
+  border-bottom: 1px solid #cbd5e1;
+  padding-bottom: 3px;
+  margin: 12px 0 6px 0;
+  break-after: avoid;
+}
+
+h4 {
+  font-size: 10.2pt;
+  color: #1e293b;
+  margin: 9px 0 4px 0;
+  break-after: avoid;
+}
+
+p {
+  margin: 4px 0 6px 0;
+}
+
+ul, ol {
+  margin: 4px 0 7px 0;
+  padding-left: 18px;
+}
+
+li {
+  margin: 2px 0;
+}
+
+hr {
+  border: none;
+  border-top: 1px dashed #cbd5e1;
+  margin: 12px 0;
+}
+
+/* Links */
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Blockquote & Callouts */
+blockquote {
+  margin: 6px 0 10px 0;
+  padding: 7px 11px;
+  background: #f8fafc;
+  border-left: 3.5px solid #3b82f6;
+  border-radius: 0 4px 4px 0;
+  color: #1e293b;
+  font-size: 9.1pt;
+  break-inside: avoid;
+}
+
+blockquote.callout-warning {
+  background: #fffbeb;
+  border-left-color: #d97706;
+  color: #451a03;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 6px 0 11px 0;
+  font-size: 8.3pt;
+  line-height: 1.42;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 4px 5.5px;
+  vertical-align: top;
+  text-align: left;
+}
+
+th {
+  background: #1e3a8a;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* Keep short label columns from awkward single-char wrapping */
+.nowrap {
+  white-space: nowrap;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tr {
+  break-inside: avoid;
+}
+
+/* Landscape wide sections (Table A, Table B, Module 4) */
+.landscape-section {
+  page: landscape-wide;
+  width: 100%;
+}
+
+.landscape-section table {
+  font-size: 7.9pt;
+  line-height: 1.34;
+}
+
+.landscape-section th,
+.landscape-section td {
+  padding: 3.5px 5px;
+}
+
+.landscape-section a {
+  display: inline-block;
+  padding: 0 3px;
+  border-radius: 3px;
+  background: #eff6ff;
+  border: 0.5px solid #bfdbfe;
+  color: #1d4ed8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Question cards */
+.question-card {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 8px 11px;
+  margin: 0 0 10px 0;
+  background: #ffffff;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.q-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 5px;
+  margin-bottom: 6px;
+  border-bottom: 1.5px solid #e2e8f0;
+  break-after: avoid;
+}
+
+.q-title {
+  font-size: 10.2pt;
+  color: #0f172a;
+}
+
+.q-back a {
+  display: inline-block;
+  font-size: 8.2pt;
+  padding: 1px 7px;
+  border-radius: 10px;
+  background: #eff6ff;
+  border: 1px solid #93c5fd;
+  color: #1d4ed8;
+  white-space: nowrap;
+}
+
+.q-figures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0 6px 0;
+  padding: 4px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  break-inside: avoid;
+}
+
+.q-figures img {
+  display: block;
+  max-width: 96%;
+  max-height: 98mm;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.q-figures.multi-fig img {
+  max-width: 48%;
+  max-height: 82mm;
+}
+
+.q-commentary {
+  margin-top: 5px;
+  padding: 5px 9px;
+  background: #f8fafc;
+  border-left: 3px solid #0284c7;
+  border-radius: 0 4px 4px 0;
+  font-size: 8.6pt;
+  line-height: 1.44;
+  color: #1e293b;
+  break-inside: avoid;
+}
+
+.q-commentary ul {
+  margin: 0;
+  padding-left: 15px;
+}
+
+.q-commentary li {
+  margin: 1.5px 0;
+}
+
+/* Badges */
+.badge {
+  display: inline-block;
+  font-size: 7.4pt;
+  font-weight: 700;
+  padding: 0.5px 5px;
+  border-radius: 4px;
+  margin-left: 3px;
+  vertical-align: middle;
+}
+
+.badge-new {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: 0.5px solid #fca5a5;
+}
+
+.badge-var {
+  background: #dbeafe;
+  color: #1d4ed8;
+  border: 0.5px solid #93c5fd;
+}
+
+.badge-des {
+  background: #ccfbf1;
+  color: #0f766e;
+  border: 0.5px solid #5eead4;
+}
+
+.badge-err {
+  background: #fef3c7;
+  color: #b45309;
+  border: 0.5px solid #fcd34d;
+}
+
+.badge-base {
+  background: #f1f5f9;
+  color: #475569;
+  border: 0.5px solid #cbd5e1;
+}
+
+/* KaTeX adjustments */
+.katex {
+  font-size: 1.0em;
+}
+
+.katex-display {
+  margin: 5px 0;
+  overflow-x: visible;
+}
+
+code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 8.5pt;
+  background: #f1f5f9;
+  padding: 0 3px;
+  border-radius: 3px;
+}
+
+sup, sub {
+  font-size: 74%;
+  vertical-align: baseline;
+  position: relative;
+  top: -0.22em;
+  letter-spacing: 0.2px;
+}
+
+sub {
+  top: 0.2em;
+}

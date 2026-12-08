@@ -1,0 +1,4908 @@
+{
+  "images": [
+    {
+      "source": "build/images/design_trend.png",
+      "ok": true,
+      "width": 1620,
+      "height": 594,
+      "renderWidth": 687.8125,
+      "renderHeight": 252.203125
+    },
+    {
+      "source": "build/images/phase-evidence.png",
+      "ok": true,
+      "width": 1191,
+      "height": 1684,
+      "renderWidth": 614.78125,
+      "renderHeight": 869.28125
+    },
+    {
+      "source": "build/images/y2018-q1-1.png",
+      "ok": true,
+      "width": 882,
+      "height": 650,
+      "renderWidth": 338.640625,
+      "renderHeight": 249.5625
+    },
+    {
+      "source": "build/images/y2018-q2-1.png",
+      "ok": true,
+      "width": 936,
+      "height": 839,
+      "renderWidth": 359.421875,
+      "renderHeight": 322.171875
+    },
+    {
+      "source": "build/images/y2018-q3-1.png",
+      "ok": true,
+      "width": 1115,
+      "height": 591,
+      "renderWidth": 309.90625,
+      "renderHeight": 164.25
+    },
+    {
+      "source": "build/images/y2018-q3-2.png",
+      "ok": true,
+      "width": 1180,
+      "height": 532,
+      "renderWidth": 309.90625,
+      "renderHeight": 139.71875
+    },
+    {
+      "source": "build/images/y2018-q4-1.png",
+      "ok": true,
+      "width": 1526,
+      "height": 544,
+      "renderWidth": 585.8125,
+      "renderHeight": 208.828125
+    },
+    {
+      "source": "build/images/y2018-q5-1.png",
+      "ok": true,
+      "width": 954,
+      "height": 710,
+      "renderWidth": 366.234375,
+      "renderHeight": 272.5625
+    },
+    {
+      "source": "build/images/y2018-q7-1.png",
+      "ok": true,
+      "width": 202,
+      "height": 85,
+      "renderWidth": 83.140625,
+      "renderHeight": 34.984375
+    },
+    {
+      "source": "build/images/y2018-q7-2.png",
+      "ok": true,
+      "width": 1426,
+      "height": 757,
+      "renderWidth": 309.90625,
+      "renderHeight": 164.5
+    },
+    {
+      "source": "build/images/y2018-q8-1.png",
+      "ok": true,
+      "width": 948,
+      "height": 617,
+      "renderWidth": 309.90625,
+      "renderHeight": 201.6875
+    },
+    {
+      "source": "build/images/y2018-q8-2.png",
+      "ok": true,
+      "width": 747,
+      "height": 474,
+      "renderWidth": 286.859375,
+      "renderHeight": 182.015625
+    },
+    {
+      "source": "build/images/y2019-q1-1.png",
+      "ok": true,
+      "width": 936,
+      "height": 840,
+      "renderWidth": 359.421875,
+      "renderHeight": 322.546875
+    },
+    {
+      "source": "build/images/y2019-q2-1.png",
+      "ok": true,
+      "width": 1731,
+      "height": 669,
+      "renderWidth": 597.15625,
+      "renderHeight": 230.78125
+    },
+    {
+      "source": "build/images/y2019-q3-1.png",
+      "ok": true,
+      "width": 1378,
+      "height": 709,
+      "renderWidth": 529.125,
+      "renderHeight": 272.234375
+    },
+    {
+      "source": "build/images/y2019-q4-1.png",
+      "ok": true,
+      "width": 1300,
+      "height": 533,
+      "renderWidth": 309.90625,
+      "renderHeight": 127.046875
+    },
+    {
+      "source": "build/images/y2019-q4-2.png",
+      "ok": true,
+      "width": 676,
+      "height": 320,
+      "renderWidth": 259.640625,
+      "renderHeight": 122.90625
+    },
+    {
+      "source": "build/images/y2019-q5-1.png",
+      "ok": true,
+      "width": 796,
+      "height": 592,
+      "renderWidth": 305.75,
+      "renderHeight": 227.390625
+    },
+    {
+      "source": "build/images/y2019-q6-1.png",
+      "ok": true,
+      "width": 1988,
+      "height": 616,
+      "renderWidth": 597.15625,
+      "renderHeight": 185.03125
+    },
+    {
+      "source": "build/images/y2019-q7-1.png",
+      "ok": true,
+      "width": 1114,
+      "height": 1359,
+      "renderWidth": 427.828125,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2019-q8-1.png",
+      "ok": true,
+      "width": 1129,
+      "height": 734,
+      "renderWidth": 433.5,
+      "renderHeight": 281.828125
+    },
+    {
+      "source": "build/images/y2020-q1-1.png",
+      "ok": true,
+      "width": 756,
+      "height": 921,
+      "renderWidth": 290.265625,
+      "renderHeight": 353.609375
+    },
+    {
+      "source": "build/images/y2020-q2-1.png",
+      "ok": true,
+      "width": 831,
+      "height": 591,
+      "renderWidth": 318.984375,
+      "renderHeight": 226.84375
+    },
+    {
+      "source": "build/images/y2020-q3-1.png",
+      "ok": true,
+      "width": 1481,
+      "height": 620,
+      "renderWidth": 309.90625,
+      "renderHeight": 129.734375
+    },
+    {
+      "source": "build/images/y2020-q3-2.png",
+      "ok": true,
+      "width": 1480,
+      "height": 709,
+      "renderWidth": 309.90625,
+      "renderHeight": 148.453125
+    },
+    {
+      "source": "build/images/y2020-q4-1.png",
+      "ok": true,
+      "width": 901,
+      "height": 639,
+      "renderWidth": 309.90625,
+      "renderHeight": 219.78125
+    },
+    {
+      "source": "build/images/y2020-q4-2.png",
+      "ok": true,
+      "width": 726,
+      "height": 308,
+      "renderWidth": 278.921875,
+      "renderHeight": 118.328125
+    },
+    {
+      "source": "build/images/y2020-q5-1.png",
+      "ok": true,
+      "width": 813,
+      "height": 201,
+      "renderWidth": 312.1875,
+      "renderHeight": 77.171875
+    },
+    {
+      "source": "build/images/y2020-q6-1.png",
+      "ok": true,
+      "width": 1169,
+      "height": 769,
+      "renderWidth": 449,
+      "renderHeight": 295.359375
+    },
+    {
+      "source": "build/images/y2020-q7-1.png",
+      "ok": true,
+      "width": 1676,
+      "height": 827,
+      "renderWidth": 597.15625,
+      "renderHeight": 294.65625
+    },
+    {
+      "source": "build/images/y2020-q8-1.png",
+      "ok": true,
+      "width": 1148,
+      "height": 887,
+      "renderWidth": 440.6875,
+      "renderHeight": 340.484375
+    },
+    {
+      "source": "build/images/y2021-q1-1.png",
+      "ok": true,
+      "width": 882,
+      "height": 650,
+      "renderWidth": 338.640625,
+      "renderHeight": 249.5625
+    },
+    {
+      "source": "build/images/y2021-q2-1.png",
+      "ok": true,
+      "width": 1548,
+      "height": 768,
+      "renderWidth": 594.515625,
+      "renderHeight": 294.953125
+    },
+    {
+      "source": "build/images/y2021-q3-1.png",
+      "ok": true,
+      "width": 836,
+      "height": 828,
+      "renderWidth": 320.875,
+      "renderHeight": 317.796875
+    },
+    {
+      "source": "build/images/y2021-q4-1.png",
+      "ok": true,
+      "width": 954,
+      "height": 710,
+      "renderWidth": 366.234375,
+      "renderHeight": 272.5625
+    },
+    {
+      "source": "build/images/y2021-q5-1.png",
+      "ok": true,
+      "width": 1081,
+      "height": 650,
+      "renderWidth": 414.984375,
+      "renderHeight": 249.515625
+    },
+    {
+      "source": "build/images/y2021-q6-1.png",
+      "ok": true,
+      "width": 1207,
+      "height": 1194,
+      "renderWidth": 463.359375,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2021-q7-1.png",
+      "ok": true,
+      "width": 1731,
+      "height": 669,
+      "renderWidth": 597.15625,
+      "renderHeight": 230.78125
+    },
+    {
+      "source": "build/images/y2021-q8-1.png",
+      "ok": true,
+      "width": 1347,
+      "height": 1167,
+      "renderWidth": 517.40625,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2022-q1-1.png",
+      "ok": true,
+      "width": 1062,
+      "height": 615,
+      "renderWidth": 407.796875,
+      "renderHeight": 236.140625
+    },
+    {
+      "source": "build/images/y2022-q2-1.png",
+      "ok": true,
+      "width": 948,
+      "height": 618,
+      "renderWidth": 309.90625,
+      "renderHeight": 202.015625
+    },
+    {
+      "source": "build/images/y2022-q2-2.png",
+      "ok": true,
+      "width": 747,
+      "height": 473,
+      "renderWidth": 286.859375,
+      "renderHeight": 181.625
+    },
+    {
+      "source": "build/images/y2022-q3-1.png",
+      "ok": true,
+      "width": 954,
+      "height": 709,
+      "renderWidth": 366.234375,
+      "renderHeight": 272.171875
+    },
+    {
+      "source": "build/images/y2022-q4-1.png",
+      "ok": true,
+      "width": 1584,
+      "height": 1182,
+      "renderWidth": 597.15625,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2022-q5-1.png",
+      "ok": true,
+      "width": 1440,
+      "height": 768,
+      "renderWidth": 552.9375,
+      "renderHeight": 294.890625
+    },
+    {
+      "source": "build/images/y2022-q6-1.png",
+      "ok": true,
+      "width": 1214,
+      "height": 709,
+      "renderWidth": 466.015625,
+      "renderHeight": 272.15625
+    },
+    {
+      "source": "build/images/y2022-q7-1.png",
+      "ok": true,
+      "width": 1327,
+      "height": 710,
+      "renderWidth": 509.46875,
+      "renderHeight": 272.578125
+    },
+    {
+      "source": "build/images/y2022-q8-1.png",
+      "ok": true,
+      "width": 1538,
+      "height": 610,
+      "renderWidth": 590.734375,
+      "renderHeight": 234.28125
+    },
+    {
+      "source": "build/images/y2023-q1-1.png",
+      "ok": true,
+      "width": 1378,
+      "height": 710,
+      "renderWidth": 529.125,
+      "renderHeight": 272.625
+    },
+    {
+      "source": "build/images/y2023-q2-1.png",
+      "ok": true,
+      "width": 1026,
+      "height": 591,
+      "renderWidth": 393.8125,
+      "renderHeight": 226.84375
+    },
+    {
+      "source": "build/images/y2023-q3-1.png",
+      "ok": true,
+      "width": 975,
+      "height": 650,
+      "renderWidth": 374.546875,
+      "renderHeight": 249.6875
+    },
+    {
+      "source": "build/images/y2023-q4-1.png",
+      "ok": true,
+      "width": 1812,
+      "height": 710,
+      "renderWidth": 597.15625,
+      "renderHeight": 233.984375
+    },
+    {
+      "source": "build/images/y2023-q5-1.png",
+      "ok": true,
+      "width": 1480,
+      "height": 710,
+      "renderWidth": 309.90625,
+      "renderHeight": 148.65625
+    },
+    {
+      "source": "build/images/y2023-q5-2.png",
+      "ok": true,
+      "width": 650,
+      "height": 600,
+      "renderWidth": 249.4375,
+      "renderHeight": 230.25
+    },
+    {
+      "source": "build/images/y2023-q6-1.png",
+      "ok": true,
+      "width": 1182,
+      "height": 698,
+      "renderWidth": 453.90625,
+      "renderHeight": 268.03125
+    },
+    {
+      "source": "build/images/y2024-q1-1.png",
+      "ok": true,
+      "width": 1262,
+      "height": 639,
+      "renderWidth": 484.53125,
+      "renderHeight": 245.328125
+    },
+    {
+      "source": "build/images/y2024-q2-1.png",
+      "ok": true,
+      "width": 1137,
+      "height": 875,
+      "renderWidth": 436.53125,
+      "renderHeight": 335.9375
+    },
+    {
+      "source": "build/images/y2024-q4-1.png",
+      "ok": true,
+      "width": 732,
+      "height": 473,
+      "renderWidth": 281.1875,
+      "renderHeight": 181.6875
+    },
+    {
+      "source": "build/images/y2024-q4-2.png",
+      "ok": true,
+      "width": 705,
+      "height": 473,
+      "renderWidth": 270.609375,
+      "renderHeight": 181.546875
+    },
+    {
+      "source": "build/images/y2024-q5-1.png",
+      "ok": true,
+      "width": 1300,
+      "height": 532,
+      "renderWidth": 499.265625,
+      "renderHeight": 204.3125
+    },
+    {
+      "source": "build/images/y2024-q6-1.png",
+      "ok": true,
+      "width": 1201,
+      "height": 710,
+      "renderWidth": 461.09375,
+      "renderHeight": 272.578125
+    },
+    {
+      "source": "build/images/y2024-q8-1.png",
+      "ok": true,
+      "width": 1129,
+      "height": 733,
+      "renderWidth": 433.5,
+      "renderHeight": 281.4375
+    },
+    {
+      "source": "build/images/y2025-q1-crop1.png",
+      "ok": true,
+      "width": 843,
+      "height": 898,
+      "renderWidth": 323.515625,
+      "renderHeight": 344.609375
+    },
+    {
+      "source": "build/images/y2025-q2-crop1.png",
+      "ok": true,
+      "width": 843,
+      "height": 694,
+      "renderWidth": 323.515625,
+      "renderHeight": 266.328125
+    },
+    {
+      "source": "build/images/y2025-q3-crop1.png",
+      "ok": true,
+      "width": 967,
+      "height": 973,
+      "renderWidth": 309.90625,
+      "renderHeight": 311.828125
+    },
+    {
+      "source": "build/images/y2025-q3-crop2.png",
+      "ok": true,
+      "width": 967,
+      "height": 1051,
+      "renderWidth": 309.90625,
+      "renderHeight": 336.8125
+    },
+    {
+      "source": "build/images/y2025-q4-crop1.png",
+      "ok": true,
+      "width": 967,
+      "height": 599,
+      "renderWidth": 371.140625,
+      "renderHeight": 229.890625
+    },
+    {
+      "source": "build/images/y2025-q5-crop1.png",
+      "ok": true,
+      "width": 893,
+      "height": 826,
+      "renderWidth": 342.796875,
+      "renderHeight": 317.0625
+    },
+    {
+      "source": "build/images/y2026-q1-crop1.png",
+      "ok": true,
+      "width": 1290,
+      "height": 1174,
+      "renderWidth": 495.484375,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2026-q2-crop1.png",
+      "ok": true,
+      "width": 1909,
+      "height": 919,
+      "renderWidth": 597.15625,
+      "renderHeight": 287.46875
+    },
+    {
+      "source": "build/images/y2026-q3-crop1.png",
+      "ok": true,
+      "width": 1785,
+      "height": 1546,
+      "renderWidth": 597.15625,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2026-q4-crop1.png",
+      "ok": true,
+      "width": 1810,
+      "height": 1478,
+      "renderWidth": 597.15625,
+      "renderHeight": 408.1875
+    },
+    {
+      "source": "build/images/y2026-q5-crop1.png",
+      "ok": true,
+      "width": 1364,
+      "height": 938,
+      "renderWidth": 309.90625,
+      "renderHeight": 213.109375
+    },
+    {
+      "source": "build/images/y2026-q5-crop2.png",
+      "ok": true,
+      "width": 1364,
+      "height": 926,
+      "renderWidth": 309.90625,
+      "renderHeight": 210.390625
+    },
+    {
+      "source": "build/images/y2026-q6-crop1.png",
+      "ok": true,
+      "width": 2071,
+      "height": 1168,
+      "renderWidth": 597.15625,
+      "renderHeight": 336.78125
+    },
+    {
+      "source": "build/images/y2026-q8-crop1.png",
+      "ok": true,
+      "width": 1910,
+      "height": 1576,
+      "renderWidth": 597.15625,
+      "renderHeight": 408.1875
+    }
+  ],
+  "mathErrors": [],
+  "mathCount": 354,
+  "questions": [
+    "y2018-q1",
+    "y2018-q2",
+    "y2018-q3",
+    "y2018-q4",
+    "y2018-q5",
+    "y2018-q6",
+    "y2018-q7",
+    "y2018-q8",
+    "y2019-q1",
+    "y2019-q2",
+    "y2019-q3",
+    "y2019-q4",
+    "y2019-q5",
+    "y2019-q6",
+    "y2019-q7",
+    "y2019-q8",
+    "y2020-q1",
+    "y2020-q2",
+    "y2020-q3",
+    "y2020-q4",
+    "y2020-q5",
+    "y2020-q6",
+    "y2020-q7",
+    "y2020-q8",
+    "y2021-q1",
+    "y2021-q2",
+    "y2021-q3",
+    "y2021-q4",
+    "y2021-q5",
+    "y2021-q6",
+    "y2021-q7",
+    "y2021-q8",
+    "y2022-q1",
+    "y2022-q2",
+    "y2022-q3",
+    "y2022-q4",
+    "y2022-q5",
+    "y2022-q6",
+    "y2022-q7",
+    "y2022-q8",
+    "y2023-q1",
+    "y2023-q2",
+    "y2023-q3",
+    "y2023-q4",
+    "y2023-q5",
+    "y2023-q6",
+    "y2023-q7",
+    "y2023-q8",
+    "y2024-q1",
+    "y2024-q2",
+    "y2024-q3",
+    "y2024-q4",
+    "y2024-q5",
+    "y2024-q6",
+    "y2024-q7",
+    "y2024-q8",
+    "y2025-q1",
+    "y2025-q2",
+    "y2025-q3",
+    "y2025-q4",
+    "y2025-q5",
+    "y2025-q6",
+    "y2025-q7",
+    "y2025-q8",
+    "y2026-q1",
+    "y2026-q2",
+    "y2026-q3",
+    "y2026-q4",
+    "y2026-q5",
+    "y2026-q6",
+    "y2026-q7",
+    "y2026-q8"
+  ],
+  "anchors": [
+    "overview",
+    "toc",
+    "questions",
+    "year-2018",
+    "y2018-q1",
+    "y2018-q2",
+    "y2018-q3",
+    "y2018-q4",
+    "y2018-q5",
+    "y2018-q6",
+    "y2018-q7",
+    "y2018-q8",
+    "year-2019",
+    "y2019-q1",
+    "y2019-q2",
+    "y2019-q3",
+    "y2019-q4",
+    "y2019-q5",
+    "y2019-q6",
+    "y2019-q7",
+    "y2019-q8",
+    "year-2020",
+    "y2020-q1",
+    "y2020-q2",
+    "y2020-q3",
+    "y2020-q4",
+    "y2020-q5",
+    "y2020-q6",
+    "y2020-q7",
+    "y2020-q8",
+    "year-2021",
+    "y2021-q1",
+    "y2021-q2",
+    "y2021-q3",
+    "y2021-q4",
+    "y2021-q5",
+    "y2021-q6",
+    "y2021-q7",
+    "y2021-q8",
+    "year-2022",
+    "y2022-q1",
+    "y2022-q2",
+    "y2022-q3",
+    "y2022-q4",
+    "y2022-q5",
+    "y2022-q6",
+    "y2022-q7",
+    "y2022-q8",
+    "year-2023",
+    "y2023-q1",
+    "y2023-q2",
+    "y2023-q3",
+    "y2023-q4",
+    "y2023-q5",
+    "y2023-q6",
+    "y2023-q7",
+    "y2023-q8",
+    "year-2024",
+    "y2024-q1",
+    "y2024-q2",
+    "y2024-q3",
+    "y2024-q4",
+    "y2024-q5",
+    "y2024-q6",
+    "y2024-q7",
+    "y2024-q8",
+    "year-2025",
+    "y2025-q1",
+    "y2025-q2",
+    "y2025-q3",
+    "y2025-q4",
+    "y2025-q5",
+    "y2025-q6",
+    "y2025-q7",
+    "y2025-q8",
+    "year-2026",
+    "y2026-q1",
+    "y2026-q2",
+    "y2026-q3",
+    "y2026-q4",
+    "y2026-q5",
+    "y2026-q6",
+    "y2026-q7",
+    "y2026-q8",
+    "clusters",
+    "cluster-1",
+    "cluster-2",
+    "cluster-3",
+    "cluster-4",
+    "cluster-5",
+    "cluster-6",
+    "cluster-7",
+    "cluster-8",
+    "cluster-9",
+    "cluster-10",
+    "cluster-11",
+    "cluster-12",
+    "cluster-13",
+    "cluster-14",
+    "cluster-15",
+    "blind",
+    "blind-ch1",
+    "blind-ch2",
+    "blind-ch3",
+    "blind-ch4",
+    "blind-ch5",
+    "blind-ch6",
+    "blind-ch7",
+    "blind-ch8"
+  ],
+  "links": [
+    {
+      "target": "y2026-q3",
+      "label": "2026年第3题",
+      "source": null
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": null
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": null
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": null
+    },
+    {
+      "target": "y2026-q7",
+      "label": "2026-7",
+      "source": null
+    },
+    {
+      "target": "y2023-q8",
+      "label": "2023-8",
+      "source": null
+    },
+    {
+      "target": "y2025-q8",
+      "label": "2025-8",
+      "source": null
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": null
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": null
+    },
+    {
+      "target": "y2018-q2",
+      "label": "2018-2",
+      "source": null
+    },
+    {
+      "target": "y2019-q1",
+      "label": "2019-1",
+      "source": null
+    },
+    {
+      "target": "y2018-q4",
+      "label": "2018-4",
+      "source": null
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": null
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": null
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": null
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": null
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": null
+    },
+    {
+      "target": "y2019-q2",
+      "label": "2019-2",
+      "source": null
+    },
+    {
+      "target": "y2021-q7",
+      "label": "2021-7",
+      "source": null
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": null
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": null
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": null
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": null
+    },
+    {
+      "target": "y2020-q2",
+      "label": "2020-2",
+      "source": null
+    },
+    {
+      "target": "y2020-q3",
+      "label": "2020-3",
+      "source": null
+    },
+    {
+      "target": "y2023-q5",
+      "label": "2023-5",
+      "source": null
+    },
+    {
+      "target": "y2020-q6",
+      "label": "2020-6",
+      "source": null
+    },
+    {
+      "target": "y2021-q3",
+      "label": "2021-3",
+      "source": null
+    },
+    {
+      "target": "y2022-q1",
+      "label": "2022-1",
+      "source": null
+    },
+    {
+      "target": "y2022-q6",
+      "label": "2022-6",
+      "source": null
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": null
+    },
+    {
+      "target": "y2023-q2",
+      "label": "2023-2",
+      "source": null
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": null
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": null
+    },
+    {
+      "target": "y2023-q6",
+      "label": "2023-6",
+      "source": null
+    },
+    {
+      "target": "y2018-q1",
+      "label": "Q1 基线",
+      "source": null
+    },
+    {
+      "target": "y2018-q2",
+      "label": "Q2 基线",
+      "source": null
+    },
+    {
+      "target": "y2018-q3",
+      "label": "Q3 基线",
+      "source": null
+    },
+    {
+      "target": "y2018-q4",
+      "label": "Q4 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2018-q5",
+      "label": "Q5 基线",
+      "source": null
+    },
+    {
+      "target": "y2018-q8",
+      "label": "Q8 基线",
+      "source": null
+    },
+    {
+      "target": "y2018-q7",
+      "label": "Q7 基线",
+      "source": null
+    },
+    {
+      "target": "y2018-q6",
+      "label": "Q6 基线",
+      "source": null
+    },
+    {
+      "target": "y2019-q1",
+      "label": "Q1 ↻复 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2019-q3",
+      "label": "Q3 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2019-q4",
+      "label": "Q4 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2019-q5",
+      "label": "Q5 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2019-q6",
+      "label": "Q6 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2019-q2",
+      "label": "Q2 ★新",
+      "source": null
+    },
+    {
+      "target": "y2019-q7",
+      "label": "Q7 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2019-q8",
+      "label": "Q8 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2020-q1",
+      "label": "Q1 ★新 ↻复 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2020-q2",
+      "label": "Q2 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2020-q3",
+      "label": "Q3 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2020-q4",
+      "label": "Q4 ★新 ↻复 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2020-q5",
+      "label": "Q5 ★新 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2020-q6",
+      "label": "Q6 ★新",
+      "source": null
+    },
+    {
+      "target": "y2020-q7",
+      "label": "Q7 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2020-q8",
+      "label": "Q8 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2021-q1",
+      "label": "Q1 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2021-q2",
+      "label": "Q2 ★新",
+      "source": null
+    },
+    {
+      "target": "y2021-q3",
+      "label": "Q3 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2021-q4",
+      "label": "Q4 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2021-q8",
+      "label": "Q8 ★新 ↻复 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2021-q5",
+      "label": "Q5 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2021-q7",
+      "label": "Q7 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2021-q6",
+      "label": "Q6 ★新 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2022-q1",
+      "label": "Q1 ★新",
+      "source": null
+    },
+    {
+      "target": "y2022-q7",
+      "label": "Q7 ★新 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2022-q4",
+      "label": "Q4 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2022-q3",
+      "label": "Q3 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2022-q2",
+      "label": "Q2 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2022-q8",
+      "label": "Q8 ↻复 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2022-q5",
+      "label": "Q5 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2022-q6",
+      "label": "Q6 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2023-q1",
+      "label": "Q1 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2023-q2",
+      "label": "Q2 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2023-q5",
+      "label": "Q5 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2023-q3",
+      "label": "Q3 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2023-q4",
+      "label": "Q4 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2023-q6",
+      "label": "Q6 ★新 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2023-q8",
+      "label": "Q8 ★新 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2023-q7",
+      "label": "Q7 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2024-q1",
+      "label": "Q1 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2024-q2",
+      "label": "Q2 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2024-q5",
+      "label": "Q5 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2024-q3",
+      "label": "Q3 ★新 ↻复 🛠设",
+      "source": null
+    },
+    {
+      "target": "y2024-q4",
+      "label": "Q4 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2024-q6",
+      "label": "Q6 ★新 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2024-q7",
+      "label": "Q7 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2024-q8",
+      "label": "Q8 ↻复",
+      "source": null
+    },
+    {
+      "target": "y2025-q1",
+      "label": "Q1 ★新 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q2",
+      "label": "Q2 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q3",
+      "label": "Q3 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q6",
+      "label": "Q6 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q7",
+      "label": "Q7 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q4",
+      "label": "Q4 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q8",
+      "label": "Q8 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2025-q5",
+      "label": "Q5 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q1",
+      "label": "Q1 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q2",
+      "label": "Q2 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q3",
+      "label": "Q3 ★新 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q4",
+      "label": "Q4 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q5",
+      "label": "Q5 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q6",
+      "label": "Q6 ★新 ↻复 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q7",
+      "label": "Q7 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2026-q8",
+      "label": "Q8 ★新 ↻复 🛠设 ⚠勘",
+      "source": null
+    },
+    {
+      "target": "y2018-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2018-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2018-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2018-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2018-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2018-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2018-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2018-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2019-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2019-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2019-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2019-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2019-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2019-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2019-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2019-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2020-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2020-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2020-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2020-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2020-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2020-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2020-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2020-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2021-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2021-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2021-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2021-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2021-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2021-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2021-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2021-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2022-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2022-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2022-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2022-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2022-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2022-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2022-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2022-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2023-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2023-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2023-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2023-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2023-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2023-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2023-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2023-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2024-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2024-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2024-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2024-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2024-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2024-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2024-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2024-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2025-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2025-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2025-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2025-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2025-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2025-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2025-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2025-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "y2026-q1",
+      "label": "第1题",
+      "source": null
+    },
+    {
+      "target": "y2026-q2",
+      "label": "第2题",
+      "source": null
+    },
+    {
+      "target": "y2026-q3",
+      "label": "第3题",
+      "source": null
+    },
+    {
+      "target": "y2026-q4",
+      "label": "第4题",
+      "source": null
+    },
+    {
+      "target": "y2026-q5",
+      "label": "第5题",
+      "source": null
+    },
+    {
+      "target": "y2026-q6",
+      "label": "第6题",
+      "source": null
+    },
+    {
+      "target": "y2026-q7",
+      "label": "第7题",
+      "source": null
+    },
+    {
+      "target": "y2026-q8",
+      "label": "第8题",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2018-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q2"
+    },
+    {
+      "target": "y2019-q1",
+      "label": "2019-1",
+      "source": "y2018-q2"
+    },
+    {
+      "target": "y2020-q2",
+      "label": "2020-2",
+      "source": "y2018-q2"
+    },
+    {
+      "target": "y2026-q2",
+      "label": "2026-2",
+      "source": "y2018-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q3"
+    },
+    {
+      "target": "y2020-q3",
+      "label": "2020-3",
+      "source": "y2018-q3"
+    },
+    {
+      "target": "y2022-q4",
+      "label": "2022-4",
+      "source": "y2018-q3"
+    },
+    {
+      "target": "y2023-q5",
+      "label": "2023-5",
+      "source": "y2018-q3"
+    },
+    {
+      "target": "y2025-q3",
+      "label": "2025-3",
+      "source": "y2018-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q4"
+    },
+    {
+      "target": "y2019-q4",
+      "label": "2019-4",
+      "source": "y2018-q4"
+    },
+    {
+      "target": "y2021-q3",
+      "label": "2021-3",
+      "source": "y2018-q4"
+    },
+    {
+      "target": "y2024-q5",
+      "label": "2024-5",
+      "source": "y2018-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2018-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2018-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2018-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2018-q8"
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": "y2018-q8"
+    },
+    {
+      "target": "y2022-q2",
+      "label": "2022-2",
+      "source": "y2018-q8"
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": "y2018-q8"
+    },
+    {
+      "target": "y2024-q4",
+      "label": "2024-4",
+      "source": "y2018-q8"
+    },
+    {
+      "target": "y2026-q5",
+      "label": "2026-5",
+      "source": "y2018-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q1"
+    },
+    {
+      "target": "y2018-q2",
+      "label": "2018-2",
+      "source": "y2019-q1"
+    },
+    {
+      "target": "y2020-q2",
+      "label": "2020-2",
+      "source": "y2019-q1"
+    },
+    {
+      "target": "y2026-q2",
+      "label": "2026-2",
+      "source": "y2019-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q2"
+    },
+    {
+      "target": "y2021-q7",
+      "label": "2021-7",
+      "source": "y2019-q2"
+    },
+    {
+      "target": "y2022-q6",
+      "label": "2022-6",
+      "source": "y2019-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2019-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q4"
+    },
+    {
+      "target": "y2018-q4",
+      "label": "2018-4",
+      "source": "y2019-q4"
+    },
+    {
+      "target": "y2021-q3",
+      "label": "2021-3",
+      "source": "y2019-q4"
+    },
+    {
+      "target": "y2024-q5",
+      "label": "2024-5",
+      "source": "y2019-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2019-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q6"
+    },
+    {
+      "target": "y2018-q8",
+      "label": "2018-8",
+      "source": "y2019-q6"
+    },
+    {
+      "target": "y2022-q2",
+      "label": "2022-2",
+      "source": "y2019-q6"
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": "y2019-q6"
+    },
+    {
+      "target": "y2024-q4",
+      "label": "2024-4",
+      "source": "y2019-q6"
+    },
+    {
+      "target": "y2026-q5",
+      "label": "2026-5",
+      "source": "y2019-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2019-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2019-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2020-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q2"
+    },
+    {
+      "target": "y2018-q2",
+      "label": "2018-2",
+      "source": "y2020-q2"
+    },
+    {
+      "target": "y2019-q1",
+      "label": "2019-1",
+      "source": "y2020-q2"
+    },
+    {
+      "target": "y2026-q2",
+      "label": "2026-2",
+      "source": "y2020-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q3"
+    },
+    {
+      "target": "y2018-q3",
+      "label": "2018-3",
+      "source": "y2020-q3"
+    },
+    {
+      "target": "y2022-q4",
+      "label": "2022-4",
+      "source": "y2020-q3"
+    },
+    {
+      "target": "y2023-q5",
+      "label": "2023-5",
+      "source": "y2020-q3"
+    },
+    {
+      "target": "y2025-q3",
+      "label": "2025-3",
+      "source": "y2020-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2020-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q5"
+    },
+    {
+      "target": "y2021-q8",
+      "label": "2021-8",
+      "source": "y2020-q5"
+    },
+    {
+      "target": "y2022-q8",
+      "label": "2022-8",
+      "source": "y2020-q5"
+    },
+    {
+      "target": "y2025-q7",
+      "label": "2025-7",
+      "source": "y2020-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q6"
+    },
+    {
+      "target": "y2023-q6",
+      "label": "2023-6",
+      "source": "y2020-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2020-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2020-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2021-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q2"
+    },
+    {
+      "target": "y2024-q2",
+      "label": "2024-2",
+      "source": "y2021-q2"
+    },
+    {
+      "target": "y2025-q2",
+      "label": "2025-2",
+      "source": "y2021-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q3"
+    },
+    {
+      "target": "y2018-q4",
+      "label": "2018-4",
+      "source": "y2021-q3"
+    },
+    {
+      "target": "y2019-q4",
+      "label": "2019-4",
+      "source": "y2021-q3"
+    },
+    {
+      "target": "y2024-q5",
+      "label": "2024-5",
+      "source": "y2021-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2021-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2021-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2021-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q7"
+    },
+    {
+      "target": "y2019-q2",
+      "label": "2019-2",
+      "source": "y2021-q7"
+    },
+    {
+      "target": "y2022-q6",
+      "label": "2022-6",
+      "source": "y2021-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2021-q8"
+    },
+    {
+      "target": "y2020-q5",
+      "label": "2020-5",
+      "source": "y2021-q8"
+    },
+    {
+      "target": "y2022-q8",
+      "label": "2022-8",
+      "source": "y2021-q8"
+    },
+    {
+      "target": "y2025-q7",
+      "label": "2025-7",
+      "source": "y2021-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q1"
+    },
+    {
+      "target": "y2023-q2",
+      "label": "2023-2",
+      "source": "y2022-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q2"
+    },
+    {
+      "target": "y2018-q8",
+      "label": "2018-8",
+      "source": "y2022-q2"
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": "y2022-q2"
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": "y2022-q2"
+    },
+    {
+      "target": "y2024-q4",
+      "label": "2024-4",
+      "source": "y2022-q2"
+    },
+    {
+      "target": "y2026-q5",
+      "label": "2026-5",
+      "source": "y2022-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2022-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q4"
+    },
+    {
+      "target": "y2018-q3",
+      "label": "2018-3",
+      "source": "y2022-q4"
+    },
+    {
+      "target": "y2020-q3",
+      "label": "2020-3",
+      "source": "y2022-q4"
+    },
+    {
+      "target": "y2023-q5",
+      "label": "2023-5",
+      "source": "y2022-q4"
+    },
+    {
+      "target": "y2025-q3",
+      "label": "2025-3",
+      "source": "y2022-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2022-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q6"
+    },
+    {
+      "target": "y2019-q2",
+      "label": "2019-2",
+      "source": "y2022-q6"
+    },
+    {
+      "target": "y2021-q7",
+      "label": "2021-7",
+      "source": "y2022-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2022-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2022-q8"
+    },
+    {
+      "target": "y2020-q5",
+      "label": "2020-5",
+      "source": "y2022-q8"
+    },
+    {
+      "target": "y2021-q8",
+      "label": "2021-8",
+      "source": "y2022-q8"
+    },
+    {
+      "target": "y2025-q7",
+      "label": "2025-7",
+      "source": "y2022-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2023-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q2"
+    },
+    {
+      "target": "y2022-q1",
+      "label": "2022-1",
+      "source": "y2023-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2023-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q4"
+    },
+    {
+      "target": "y2018-q8",
+      "label": "2018-8",
+      "source": "y2023-q4"
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": "y2023-q4"
+    },
+    {
+      "target": "y2022-q2",
+      "label": "2022-2",
+      "source": "y2023-q4"
+    },
+    {
+      "target": "y2024-q4",
+      "label": "2024-4",
+      "source": "y2023-q4"
+    },
+    {
+      "target": "y2026-q5",
+      "label": "2026-5",
+      "source": "y2023-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q5"
+    },
+    {
+      "target": "y2018-q3",
+      "label": "2018-3",
+      "source": "y2023-q5"
+    },
+    {
+      "target": "y2020-q3",
+      "label": "2020-3",
+      "source": "y2023-q5"
+    },
+    {
+      "target": "y2022-q4",
+      "label": "2022-4",
+      "source": "y2023-q5"
+    },
+    {
+      "target": "y2025-q3",
+      "label": "2025-3",
+      "source": "y2023-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q6"
+    },
+    {
+      "target": "y2020-q6",
+      "label": "2020-6",
+      "source": "y2023-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2023-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2023-q8"
+    },
+    {
+      "target": "y2024-q7",
+      "label": "2024-7",
+      "source": "y2023-q8"
+    },
+    {
+      "target": "y2025-q8",
+      "label": "2025-8",
+      "source": "y2023-q8"
+    },
+    {
+      "target": "y2026-q7",
+      "label": "2026-7",
+      "source": "y2023-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2024-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q2"
+    },
+    {
+      "target": "y2021-q2",
+      "label": "2021-2",
+      "source": "y2024-q2"
+    },
+    {
+      "target": "y2025-q2",
+      "label": "2025-2",
+      "source": "y2024-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2024-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q4"
+    },
+    {
+      "target": "y2018-q8",
+      "label": "2018-8",
+      "source": "y2024-q4"
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": "y2024-q4"
+    },
+    {
+      "target": "y2022-q2",
+      "label": "2022-2",
+      "source": "y2024-q4"
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": "y2024-q4"
+    },
+    {
+      "target": "y2026-q5",
+      "label": "2026-5",
+      "source": "y2024-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q5"
+    },
+    {
+      "target": "y2018-q4",
+      "label": "2018-4",
+      "source": "y2024-q5"
+    },
+    {
+      "target": "y2019-q4",
+      "label": "2019-4",
+      "source": "y2024-q5"
+    },
+    {
+      "target": "y2021-q3",
+      "label": "2021-3",
+      "source": "y2024-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2024-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q7"
+    },
+    {
+      "target": "y2023-q8",
+      "label": "2023-8",
+      "source": "y2024-q7"
+    },
+    {
+      "target": "y2025-q8",
+      "label": "2025-8",
+      "source": "y2024-q7"
+    },
+    {
+      "target": "y2026-q7",
+      "label": "2026-7",
+      "source": "y2024-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2024-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": "y2025-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q2"
+    },
+    {
+      "target": "y2021-q2",
+      "label": "2021-2",
+      "source": "y2025-q2"
+    },
+    {
+      "target": "y2024-q2",
+      "label": "2024-2",
+      "source": "y2025-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q3"
+    },
+    {
+      "target": "y2018-q3",
+      "label": "2018-3",
+      "source": "y2025-q3"
+    },
+    {
+      "target": "y2020-q3",
+      "label": "2020-3",
+      "source": "y2025-q3"
+    },
+    {
+      "target": "y2022-q4",
+      "label": "2022-4",
+      "source": "y2025-q3"
+    },
+    {
+      "target": "y2023-q5",
+      "label": "2023-5",
+      "source": "y2025-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": "y2025-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": "y2025-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": "y2025-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q7"
+    },
+    {
+      "target": "y2020-q5",
+      "label": "2020-5",
+      "source": "y2025-q7"
+    },
+    {
+      "target": "y2021-q8",
+      "label": "2021-8",
+      "source": "y2025-q7"
+    },
+    {
+      "target": "y2022-q8",
+      "label": "2022-8",
+      "source": "y2025-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2025-q8"
+    },
+    {
+      "target": "y2023-q8",
+      "label": "2023-8",
+      "source": "y2025-q8"
+    },
+    {
+      "target": "y2024-q7",
+      "label": "2024-7",
+      "source": "y2025-q8"
+    },
+    {
+      "target": "y2026-q7",
+      "label": "2026-7",
+      "source": "y2025-q8"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": "y2026-q1"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q2"
+    },
+    {
+      "target": "y2018-q2",
+      "label": "2018-2",
+      "source": "y2026-q2"
+    },
+    {
+      "target": "y2019-q1",
+      "label": "2019-1",
+      "source": "y2026-q2"
+    },
+    {
+      "target": "y2020-q2",
+      "label": "2020-2",
+      "source": "y2026-q2"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q3"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": "y2026-q4"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q5"
+    },
+    {
+      "target": "y2018-q8",
+      "label": "2018-8",
+      "source": "y2026-q5"
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": "y2026-q5"
+    },
+    {
+      "target": "y2022-q2",
+      "label": "2022-2",
+      "source": "y2026-q5"
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": "y2026-q5"
+    },
+    {
+      "target": "y2024-q4",
+      "label": "2024-4",
+      "source": "y2026-q5"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": "y2026-q6"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q7"
+    },
+    {
+      "target": "y2023-q8",
+      "label": "2023-8",
+      "source": "y2026-q7"
+    },
+    {
+      "target": "y2024-q7",
+      "label": "2024-7",
+      "source": "y2026-q7"
+    },
+    {
+      "target": "y2025-q8",
+      "label": "2025-8",
+      "source": "y2026-q7"
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": "y2026-q8"
+    },
+    {
+      "target": "y2018-q1",
+      "label": "2018-1",
+      "source": null
+    },
+    {
+      "target": "y2019-q3",
+      "label": "2019-3",
+      "source": null
+    },
+    {
+      "target": "y2020-q1",
+      "label": "2020-1",
+      "source": null
+    },
+    {
+      "target": "y2021-q1",
+      "label": "2021-1",
+      "source": null
+    },
+    {
+      "target": "y2022-q7",
+      "label": "2022-7",
+      "source": null
+    },
+    {
+      "target": "y2023-q1",
+      "label": "2023-1",
+      "source": null
+    },
+    {
+      "target": "y2024-q1",
+      "label": "2024-1",
+      "source": null
+    },
+    {
+      "target": "y2025-q1",
+      "label": "2025-1",
+      "source": null
+    },
+    {
+      "target": "y2026-q1",
+      "label": "2026-1",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q2",
+      "label": "2018-2",
+      "source": null
+    },
+    {
+      "target": "y2019-q1",
+      "label": "2019-1",
+      "source": null
+    },
+    {
+      "target": "y2020-q2",
+      "label": "2020-2",
+      "source": null
+    },
+    {
+      "target": "y2026-q2",
+      "label": "2026-2",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q3",
+      "label": "2018-3",
+      "source": null
+    },
+    {
+      "target": "y2020-q3",
+      "label": "2020-3",
+      "source": null
+    },
+    {
+      "target": "y2022-q4",
+      "label": "2022-4",
+      "source": null
+    },
+    {
+      "target": "y2023-q5",
+      "label": "2023-5",
+      "source": null
+    },
+    {
+      "target": "y2025-q3",
+      "label": "2025-3",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q4",
+      "label": "2018-4",
+      "source": null
+    },
+    {
+      "target": "y2019-q4",
+      "label": "2019-4",
+      "source": null
+    },
+    {
+      "target": "y2021-q3",
+      "label": "2021-3",
+      "source": null
+    },
+    {
+      "target": "y2024-q5",
+      "label": "2024-5",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q5",
+      "label": "2018-5",
+      "source": null
+    },
+    {
+      "target": "y2019-q5",
+      "label": "2019-5",
+      "source": null
+    },
+    {
+      "target": "y2020-q4",
+      "label": "2020-4",
+      "source": null
+    },
+    {
+      "target": "y2021-q4",
+      "label": "2021-4",
+      "source": null
+    },
+    {
+      "target": "y2022-q3",
+      "label": "2022-3",
+      "source": null
+    },
+    {
+      "target": "y2023-q3",
+      "label": "2023-3",
+      "source": null
+    },
+    {
+      "target": "y2024-q3",
+      "label": "2024-3",
+      "source": null
+    },
+    {
+      "target": "y2025-q6",
+      "label": "2025-6",
+      "source": null
+    },
+    {
+      "target": "y2026-q4",
+      "label": "2026-4",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q6",
+      "label": "2018-6",
+      "source": null
+    },
+    {
+      "target": "y2019-q8",
+      "label": "2019-8",
+      "source": null
+    },
+    {
+      "target": "y2020-q8",
+      "label": "2020-8",
+      "source": null
+    },
+    {
+      "target": "y2021-q6",
+      "label": "2021-6",
+      "source": null
+    },
+    {
+      "target": "y2023-q7",
+      "label": "2023-7",
+      "source": null
+    },
+    {
+      "target": "y2024-q8",
+      "label": "2024-8",
+      "source": null
+    },
+    {
+      "target": "y2025-q5",
+      "label": "2025-5",
+      "source": null
+    },
+    {
+      "target": "y2026-q8",
+      "label": "2026-8",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q7",
+      "label": "2018-7",
+      "source": null
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": null
+    },
+    {
+      "target": "y2020-q7",
+      "label": "2020-7",
+      "source": null
+    },
+    {
+      "target": "y2021-q5",
+      "label": "2021-5",
+      "source": null
+    },
+    {
+      "target": "y2022-q5",
+      "label": "2022-5",
+      "source": null
+    },
+    {
+      "target": "y2024-q6",
+      "label": "2024-6",
+      "source": null
+    },
+    {
+      "target": "y2025-q4",
+      "label": "2025-4",
+      "source": null
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2018-q8",
+      "label": "2018-8",
+      "source": null
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": null
+    },
+    {
+      "target": "y2022-q2",
+      "label": "2022-2",
+      "source": null
+    },
+    {
+      "target": "y2023-q4",
+      "label": "2023-4",
+      "source": null
+    },
+    {
+      "target": "y2024-q4",
+      "label": "2024-4",
+      "source": null
+    },
+    {
+      "target": "y2026-q5",
+      "label": "2026-5",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2019-q2",
+      "label": "2019-2",
+      "source": null
+    },
+    {
+      "target": "y2021-q7",
+      "label": "2021-7",
+      "source": null
+    },
+    {
+      "target": "y2022-q6",
+      "label": "2022-6",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2020-q5",
+      "label": "2020-5",
+      "source": null
+    },
+    {
+      "target": "y2021-q8",
+      "label": "2021-8",
+      "source": null
+    },
+    {
+      "target": "y2022-q8",
+      "label": "2022-8",
+      "source": null
+    },
+    {
+      "target": "y2025-q7",
+      "label": "2025-7",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2020-q6",
+      "label": "2020-6",
+      "source": null
+    },
+    {
+      "target": "y2023-q6",
+      "label": "2023-6",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2021-q2",
+      "label": "2021-2",
+      "source": null
+    },
+    {
+      "target": "y2024-q2",
+      "label": "2024-2",
+      "source": null
+    },
+    {
+      "target": "y2025-q2",
+      "label": "2025-2",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2022-q1",
+      "label": "2022-1",
+      "source": null
+    },
+    {
+      "target": "y2023-q2",
+      "label": "2023-2",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2023-q8",
+      "label": "2023-8",
+      "source": null
+    },
+    {
+      "target": "y2024-q7",
+      "label": "2024-7",
+      "source": null
+    },
+    {
+      "target": "y2025-q8",
+      "label": "2025-8",
+      "source": null
+    },
+    {
+      "target": "y2026-q7",
+      "label": "2026-7",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2026-q3",
+      "label": "2026-3",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "y2026-q3",
+      "label": "2026-3",
+      "source": null
+    },
+    {
+      "target": "y2026-q6",
+      "label": "2026-6",
+      "source": null
+    },
+    {
+      "target": "y2021-q2",
+      "label": "2021-2",
+      "source": null
+    },
+    {
+      "target": "y2024-q2",
+      "label": "2024-2",
+      "source": null
+    },
+    {
+      "target": "y2025-q2",
+      "label": "2025-2",
+      "source": null
+    },
+    {
+      "target": "y2023-q8",
+      "label": "2023-8",
+      "source": null
+    },
+    {
+      "target": "y2024-q7",
+      "label": "2024-7",
+      "source": null
+    },
+    {
+      "target": "y2025-q8",
+      "label": "2025-8",
+      "source": null
+    },
+    {
+      "target": "y2026-q7",
+      "label": "2026-7",
+      "source": null
+    },
+    {
+      "target": "y2019-q6",
+      "label": "2019-6",
+      "source": null
+    },
+    {
+      "target": "y2019-q7",
+      "label": "2019-7",
+      "source": null
+    },
+    {
+      "target": "toc",
+      "label": "↑ 返回总目录",
+      "source": null
+    },
+    {
+      "target": "overview",
+      "label": "回到宏观报告",
+      "source": null
+    }
+  ],
+  "headings": [
+    {
+      "tag": "H2",
+      "text": "2018—2026 命题趋势分析与交互式真题合集"
+    },
+    {
+      "tag": "H2",
+      "text": "一、宏观趋势定量报告与 2027 预测"
+    },
+    {
+      "tag": "H3",
+      "text": "1. 数据口径与版本裁决"
+    },
+    {
+      "tag": "H3",
+      "text": "2. 章节考频矩阵"
+    },
+    {
+      "tag": "H3",
+      "text": "3. 设计题占比：长期抬升，并非单调"
+    },
+    {
+      "tag": "H3",
+      "text": "4. 重复题与复现间隔"
+    },
+    {
+      "tag": "H3",
+      "text": "5. 典型新题深度解剖"
+    },
+    {
+      "tag": "H4",
+      "text": "5.1 2026-3：思考题转为综合题，但不能误称“课件没有推导”"
+    },
+    {
+      "tag": "H4",
+      "text": "5.2 2026-1：从CMRR计算到电阻公差"
+    },
+    {
+      "tag": "H4",
+      "text": "5.3 2026-7与2025-8：器件数量、输出状态与边界约束"
+    },
+    {
+      "tag": "H3",
+      "text": "6. 连空至少3年的回补候选与2027优先级"
+    },
+    {
+      "tag": "H2",
+      "text": "二、交互式双视图目录"
+    },
+    {
+      "tag": "H3",
+      "text": "表 A：年份 × 章节分布矩阵"
+    },
+    {
+      "tag": "H3",
+      "text": "表 B：72题明细索引表"
+    },
+    {
+      "tag": "H2",
+      "text": "三、2018—2026 真题主体汇编"
+    },
+    {
+      "tag": "H3",
+      "text": "2018 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 1 题 · 单运放差模/共模增益"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 2 题 · 自举组合电路"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 3 题 · 开关式全波相敏检波"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 4 题 · 二极管包络检波时间常数"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 5 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 6 题 · 微机量化细分"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 7 题 · 积分复原式V/f"
+    },
+    {
+      "tag": "H4",
+      "text": "2018 年第 8 题 · 比例积分PI"
+    },
+    {
+      "tag": "H3",
+      "text": "2019 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 1 题 · 自举组合电路"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 2 题 · R-2R DAC"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 3 题 · 三运放仪表放大器"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 4 题 · 高输入阻抗线性整流"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 5 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 6 题 · 微分—积分级联波形（非压电电荷放大器）"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 7 题 · 电荷平衡式V/f"
+    },
+    {
+      "tag": "H4",
+      "text": "2019 年第 8 题 · 电阻链二倍频细分"
+    },
+    {
+      "tag": "H3",
+      "text": "2020 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 1 题 · 同相串联双运放"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 2 题 · 差动放大输入阻抗与带宽"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 3 题 · 精密整流型相敏检波"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 4 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 5 题 · 加减混合运算设计"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 6 题 · 双积分ADC"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 7 题 · 集成f/V"
+    },
+    {
+      "tag": "H4",
+      "text": "2020 年第 8 题 · 微机量化细分"
+    },
+    {
+      "tag": "H3",
+      "text": "2021 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 1 题 · 单运放差模/共模增益"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 2 题 · ICL7650斩波稳零"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 3 题 · 桥式线性全波整流"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 4 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 5 题 · 电荷平衡式V/f"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 6 题 · 单稳四细分辨向"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 7 题 · R-2R DAC"
+    },
+    {
+      "tag": "H4",
+      "text": "2021 年第 8 题 · 加减混合运算设计"
+    },
+    {
+      "tag": "H3",
+      "text": "2022 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 1 题 · 反相电桥"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 2 题 · 比例积分PI"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 3 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 4 题 · 开关式全波相敏检波"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 5 题 · 积分复原式V/f"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 6 题 · 加权电阻DAC"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 7 题 · 反相串联失配CMRR"
+    },
+    {
+      "tag": "H4",
+      "text": "2022 年第 8 题 · 加减混合运算设计"
+    },
+    {
+      "tag": "H3",
+      "text": "2023 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 1 题 · 三运放级联非理想CMRR"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 2 题 · 同相电桥（输出对δ非线性）"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 3 题 · MFB二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 4 题 · 理想与实用微分"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 5 题 · 精密整流型相敏检波"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 6 题 · 逐次逼近ADC"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 7 题 · 微机量化细分"
+    },
+    {
+      "tag": "H4",
+      "text": "2023 年第 8 题 · 比较器与JFET切换增益"
+    },
+    {
+      "tag": "H3",
+      "text": "2024 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 1 题 · 反相串联失配CMRR"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 2 题 · 通用四运放自动调零"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 3 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 4 题 · 基本积分与比例积分对比"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 5 题 · 高输入阻抗线性整流"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 6 题 · 集成LM131 V/f"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 7 题 · 窗口比较器与LED"
+    },
+    {
+      "tag": "H4",
+      "text": "2024 年第 8 题 · 电阻链二倍频细分"
+    },
+    {
+      "tag": "H3",
+      "text": "2025 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 1 题 · 同相串联双运放"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 2 题 · ICL7650斩波稳零"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 3 题 · 开关式全波相敏检波"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 4 题 · 集成f/V"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 5 题 · 单稳四细分辨向"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 6 题 · VCVS二阶高通"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 7 题 · 加减混合运算设计"
+    },
+    {
+      "tag": "H4",
+      "text": "2025 年第 8 题 · 窗口比较器与LED"
+    },
+    {
+      "tag": "H3",
+      "text": "2026 年真题"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 1 题 · 同相串联双运放"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 2 题 · 交流自举与偏置电阻"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 3 题 · 相加式等幅鉴相"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 4 题 · VCVS二阶低通"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 5 题 · 比例积分PI"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 6 题 · 通用运放单稳f/V"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 7 题 · 比较器与JFET切换增益"
+    },
+    {
+      "tag": "H4",
+      "text": "2026 年第 8 题 · 电阻链二倍频细分"
+    },
+    {
+      "tag": "H2",
+      "text": "四、附录 A：跨年“母题—变式”聚簇跳转表"
+    },
+    {
+      "tag": "H3",
+      "text": "A1. 差动放大与CMRR"
+    },
+    {
+      "tag": "H3",
+      "text": "A2. 高输入阻抗与自举"
+    },
+    {
+      "tag": "H3",
+      "text": "A3. 相敏检波"
+    },
+    {
+      "tag": "H3",
+      "text": "A4. 包络与精密整流"
+    },
+    {
+      "tag": "H3",
+      "text": "A5. 二阶有源滤波"
+    },
+    {
+      "tag": "H3",
+      "text": "A6. 直传细分辨向"
+    },
+    {
+      "tag": "H3",
+      "text": "A7. V/f与f/V"
+    },
+    {
+      "tag": "H3",
+      "text": "A8. 积分微分与PI"
+    },
+    {
+      "tag": "H3",
+      "text": "A9. D/A转换"
+    },
+    {
+      "tag": "H3",
+      "text": "A10. 加减混合运算设计"
+    },
+    {
+      "tag": "H3",
+      "text": "A11. A/D转换"
+    },
+    {
+      "tag": "H3",
+      "text": "A12. 稳零放大"
+    },
+    {
+      "tag": "H3",
+      "text": "A13. 电桥放大"
+    },
+    {
+      "tag": "H3",
+      "text": "A14. 比较器应用设计"
+    },
+    {
+      "tag": "H3",
+      "text": "A15. 相加式鉴相"
+    },
+    {
+      "tag": "H2",
+      "text": "五、附录 B：全套课件盲区扫描表（2027高危防雷清单）"
+    },
+    {
+      "tag": "H3",
+      "text": "B1. 全套扫描覆盖与证据规则"
+    },
+    {
+      "tag": "H3",
+      "text": "B2. 按章逐项防雷清单"
+    },
+    {
+      "tag": "H4",
+      "text": "第1章 绪论"
+    },
+    {
+      "tag": "H4",
+      "text": "第2章 运放基础与限制"
+    },
+    {
+      "tag": "H4",
+      "text": "第3章 信号放大"
+    },
+    {
+      "tag": "H4",
+      "text": "第4章 调制解调"
+    },
+    {
+      "tag": "H4",
+      "text": "第5章 信号分离"
+    },
+    {
+      "tag": "H4",
+      "text": "第6章 信号运算"
+    },
+    {
+      "tag": "H4",
+      "text": "第7章 信号转换"
+    },
+    {
+      "tag": "H4",
+      "text": "第8章 细分辨向"
+    },
+    {
+      "tag": "H3",
+      "text": "B3. 必须排除的伪盲区"
+    },
+    {
+      "tag": "H3",
+      "text": "B4. 构建与复核入口"
+    }
+  ]
+}

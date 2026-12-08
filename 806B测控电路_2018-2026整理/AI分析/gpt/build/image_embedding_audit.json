@@ -1,0 +1,458 @@
+[
+  {
+    "source": "build/images/design_trend.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "6aed5f327ede3474894124592e2d24fd"
+  },
+  {
+    "source": "build/images/phase-evidence.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "64c5e26a18ce74ce7cf4eb3682f059b3"
+  },
+  {
+    "source": "build/images/y2018-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "bed4b633f50aa8b92db7354ac8d63e66"
+  },
+  {
+    "source": "build/images/y2018-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ffd14f1972fecd526f5e14f5eed806eb"
+  },
+  {
+    "source": "build/images/y2018-q3-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "1c89762e8b958971c6ba8b7818c514cf"
+  },
+  {
+    "source": "build/images/y2018-q3-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "e93193f4750d4cf0e6ab9047139bc0c2"
+  },
+  {
+    "source": "build/images/y2018-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "fc8da01a1b7686d1d366c73586ec2307"
+  },
+  {
+    "source": "build/images/y2018-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ecffa5f26663a8840b97834087ad0c88"
+  },
+  {
+    "source": "build/images/y2018-q7-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "f0b57cc8c35d5d73f93716536b88fc11"
+  },
+  {
+    "source": "build/images/y2018-q7-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "15dc06691b5fc5a0490cebb53da4a9b8"
+  },
+  {
+    "source": "build/images/y2018-q8-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "fb45803fad5e3ec46a0397b44a7514e0"
+  },
+  {
+    "source": "build/images/y2018-q8-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "6ed867c2b65779fca4d714dc60ce431b"
+  },
+  {
+    "source": "build/images/y2019-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "97086dd614a0e1f21b4c600f16e91e68"
+  },
+  {
+    "source": "build/images/y2019-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "35c9e44a60a03bdf298ec79ea5d0540a"
+  },
+  {
+    "source": "build/images/y2019-q3-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "2519fe0d4cf29698dac43d1e337f6a3b"
+  },
+  {
+    "source": "build/images/y2019-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "2fff7657541037692e6b2f25f0609fe5"
+  },
+  {
+    "source": "build/images/y2019-q4-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ef0811a876b249848040e4282485ea6d"
+  },
+  {
+    "source": "build/images/y2019-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "b614c896e63bc47ff1544657ec554149"
+  },
+  {
+    "source": "build/images/y2019-q6-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "75af639059a976fbee0f956f375d4272"
+  },
+  {
+    "source": "build/images/y2019-q7-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "926d4ca7ed334ef553d8875c35a75e25"
+  },
+  {
+    "source": "build/images/y2019-q8-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ff34e03523946f7af77736d43fda3c3a"
+  },
+  {
+    "source": "build/images/y2020-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "24cd12c6f5b5ef2b859a56c5d0a33931"
+  },
+  {
+    "source": "build/images/y2020-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "eeeedc093fae2458d8b576f046beac5e"
+  },
+  {
+    "source": "build/images/y2020-q3-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "e7a646479e8c7baf8f9aa4853c891957"
+  },
+  {
+    "source": "build/images/y2020-q3-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "50f696e79958da3f5a0f0fc64f912278"
+  },
+  {
+    "source": "build/images/y2020-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "f8950d2748aaf5aea619e1a882cecb5a"
+  },
+  {
+    "source": "build/images/y2020-q4-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "00e0008c05098d15e7f7313125e89a01"
+  },
+  {
+    "source": "build/images/y2020-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "f0700ab83321bcc25d9d2c0e29410cef"
+  },
+  {
+    "source": "build/images/y2020-q6-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "2fd5427f858f931be96c71046cb95f7d"
+  },
+  {
+    "source": "build/images/y2020-q7-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "05f1acb0a679559d1a4a0a7ada4040c4"
+  },
+  {
+    "source": "build/images/y2020-q8-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "e07ca0690ce1611dde210ae28f13810f"
+  },
+  {
+    "source": "build/images/y2021-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "bed4b633f50aa8b92db7354ac8d63e66"
+  },
+  {
+    "source": "build/images/y2021-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "a4bc2cd9dfde151d626f461927aab7f5"
+  },
+  {
+    "source": "build/images/y2021-q3-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "2bf342e1a5b8f5a8fc9ad7f4dd69a74a"
+  },
+  {
+    "source": "build/images/y2021-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ecffa5f26663a8840b97834087ad0c88"
+  },
+  {
+    "source": "build/images/y2021-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "5070794bbaeeafc0d96e60d1e6ac60f3"
+  },
+  {
+    "source": "build/images/y2021-q6-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "a914b86186afca95a58871e859ada92a"
+  },
+  {
+    "source": "build/images/y2021-q7-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "35c9e44a60a03bdf298ec79ea5d0540a"
+  },
+  {
+    "source": "build/images/y2021-q8-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "9bd99c1c4832d27485a81655d78daf1f"
+  },
+  {
+    "source": "build/images/y2022-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "5b0ca4c3179840aa89ab62f2e04291ea"
+  },
+  {
+    "source": "build/images/y2022-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "bda40bc47799f0232dfccc4b348a4939"
+  },
+  {
+    "source": "build/images/y2022-q2-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "589f6d0ae50a45ba2af40c422aa46eec"
+  },
+  {
+    "source": "build/images/y2022-q3-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "5760b30bd20eba6b9e82342c57d888b5"
+  },
+  {
+    "source": "build/images/y2022-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "e8c1ff120b0e21e6762f8b8c31953c33"
+  },
+  {
+    "source": "build/images/y2022-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "41e7c3b39c4a211ceb911f5dca7fc4ce"
+  },
+  {
+    "source": "build/images/y2022-q6-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "f645c4abdd256c623777e7d4a3061efc"
+  },
+  {
+    "source": "build/images/y2022-q7-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "cc92e37d8c35b13608e69577c9571493"
+  },
+  {
+    "source": "build/images/y2022-q8-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "32325d2813eae698b4b5e696a56e8e65"
+  },
+  {
+    "source": "build/images/y2023-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "035a4505367645b29773a124169ee692"
+  },
+  {
+    "source": "build/images/y2023-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "9592cd1f77b1487665cf8a62936541fc"
+  },
+  {
+    "source": "build/images/y2023-q3-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "39ef2ecfd48f1e73863717fae6f86ebb"
+  },
+  {
+    "source": "build/images/y2023-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "10fa4140f5aafc18b013c52959854e6d"
+  },
+  {
+    "source": "build/images/y2023-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "b10b2c1d733fbfeca669b3683e46cae8"
+  },
+  {
+    "source": "build/images/y2023-q5-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "8616250df0a8b83557f5ef5f81b561ab"
+  },
+  {
+    "source": "build/images/y2023-q6-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "6c8e4ab1895f9b22f5f3d9661625c4d2"
+  },
+  {
+    "source": "build/images/y2024-q1-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "2796545d5abf347f2238c1348b521b2b"
+  },
+  {
+    "source": "build/images/y2024-q2-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "352fbaa72e5f595e7599742f599027f4"
+  },
+  {
+    "source": "build/images/y2024-q4-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "371e75cd11f78e44d82debb2594238fb"
+  },
+  {
+    "source": "build/images/y2024-q4-2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "0a7a38c65e629e2ff6ab283faf13df2e"
+  },
+  {
+    "source": "build/images/y2024-q5-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "adcd94ebeb976be5d4d08ac4dc70ceb5"
+  },
+  {
+    "source": "build/images/y2024-q6-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "6e8a8df789e03814ae0eef73134a8207"
+  },
+  {
+    "source": "build/images/y2024-q8-1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "4c150a71744a1be35dd46a4539208de3"
+  },
+  {
+    "source": "build/images/y2025-q1-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "079cc11899651c8d5f79681a9f0171fa"
+  },
+  {
+    "source": "build/images/y2025-q2-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "39383ba870c7a96d0e088f48d3e442fb"
+  },
+  {
+    "source": "build/images/y2025-q3-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "092dd9ec27a005b15a0b3a547e8aea71"
+  },
+  {
+    "source": "build/images/y2025-q3-crop2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "e5dfcf4a036caa22557cfab779451133"
+  },
+  {
+    "source": "build/images/y2025-q4-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ef67dea4c253421e0b257635b50bb3a4"
+  },
+  {
+    "source": "build/images/y2025-q5-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "539f20470f66201b0a89f15b37f50506"
+  },
+  {
+    "source": "build/images/y2026-q1-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "eeec02a3e6ae51e3f95dcc0991c9e816"
+  },
+  {
+    "source": "build/images/y2026-q2-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "41a61aadad8ee9cb6b1c3d362f20a4fd"
+  },
+  {
+    "source": "build/images/y2026-q3-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "e1783155c22b9b70f2cfbf1031576700"
+  },
+  {
+    "source": "build/images/y2026-q4-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "76509af159957f9063b8a157ef8d6b61"
+  },
+  {
+    "source": "build/images/y2026-q5-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "eb524d42f7bcb3c4b04a3af454065944"
+  },
+  {
+    "source": "build/images/y2026-q5-crop2.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "c7d48574165bfdff7955a0f2d66dc506"
+  },
+  {
+    "source": "build/images/y2026-q6-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "78a3332c3a5d71b798b4a5198cbc4fca"
+  },
+  {
+    "source": "build/images/y2026-q8-crop1.png",
+    "browser_loaded": true,
+    "pdf_pixels_match": true,
+    "pixel_md5": "ebbdc6724873ca9f302ea11a81254ca9"
+  }
+]
