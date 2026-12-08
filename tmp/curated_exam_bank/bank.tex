@@ -1,0 +1,922 @@
+\documentclass[UTF8,a4paper,fontset=fandol,zihao=-4]{ctexart}
+\usepackage{geometry}
+\geometry{top=19mm,bottom=19mm,left=16mm,right=16mm,headheight=14pt,headsep=6mm,footskip=8mm}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\graphicspath{{D:/存储/课程资料/测控电路/806B测控电路_2018-2026整理/精编真题库/images/}}
+\usepackage{booktabs,longtable,array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage[colorlinks=true,linkcolor=NavyBlue,urlcolor=NavyBlue,unicode,pdfencoding=auto]{hyperref}
+\usepackage{bookmark}
+
+\definecolor{NavyBlue}{RGB}{22,66,118}
+\definecolor{SoftBg}{RGB}{245,248,252}
+\definecolor{BorderGray}{RGB}{206,216,228}
+\definecolor{TagBg}{RGB}{232,240,250}
+\definecolor{WarnBg}{RGB}{255,248,236}
+\definecolor{WarnBorder}{RGB}{217,130,43}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray} 天津大学 806B 测控电路（2018–2026）精编真题库}
+\fancyhead[R]{\small\color{gray} 去重融合打印版}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+\setlist[enumerate]{leftmargin=1.8em,itemsep=2pt,topsep=3pt,parsep=1pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+\raggedbottom
+
+\newtcolorbox{QuestionBox}[2]{
+  enhanced,
+  breakable=false,
+  colback=white,
+  colframe=BorderGray,
+  colbacktitle=SoftBg,
+  coltitle=NavyBlue,
+  fonttitle=\bfseries\heiti,
+  boxrule=0.6pt,
+  titlerule=0.5pt,
+  arc=2mm,
+  left=3.2mm,
+  right=3.2mm,
+  top=2.2mm,
+  bottom=2.2mm,
+  toptitle=1.8mm,
+  bottomtitle=1.8mm,
+  before skip=6pt,
+  after skip=8pt,
+  title={\phantomsection\label{#1}#2}
+}
+
+\newcommand{\Tag}[1]{\colorbox{TagBg}{\small\texttt{#1}}}
+\newcommand{\ErrataBox}[1]{%
+  \par\vspace{3pt}%
+  \begin{tcolorbox}[enhanced,breakable=false,colback=WarnBg,colframe=WarnBorder,
+    boxrule=0pt,leftrule=2.5pt,arc=0mm,left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm,
+    before skip=2pt,after skip=0pt]
+    \small\textbf{【勘误与避坑提醒】}#1
+  \end{tcolorbox}
+}
+
+\hypersetup{
+  pdftitle={《806B 测控电路》2018–2026 历年真题精编题库},
+  pdfauthor={806B 测控电路课程资料整理}
+}
+
+\begin{document}
+
+\begin{center}
+  {\heiti\bfseries\fontsize{18pt}{24pt}\selectfont 《806B 测控电路》2018–2026 历年真题精编题库\par}
+  \vspace{2mm}
+  {\small\color{gray} 去重融合 \,·\, 勘误校准 \,·\, 按章编排 \,·\, 直接打印刷题版\par}
+\end{center}
+\vspace{2mm}
+
+\begin{tcolorbox}[enhanced,colback=SoftBg,colframe=NavyBlue,boxrule=0.6pt,arc=1.5mm,left=3.5mm,right=3.5mm,top=2.5mm,bottom=2.5mm]
+\small
+\textbf{编制基准：}2018–2024 年以历年整理卷为准；2025–2026 年严格以《2025–2026 年真题勘误与完整修正版参考答案》为准，剔除原回忆版错字、错标与错误条件。\par
+\textbf{精编统计：}原始 \textbf{72 道}真题经去重（规则 A）、融合（规则 B）与红线拆分（规则 C）后，精简为 \textbf{46 道}精编题（独立真题 \textbf{28} 道、去重精选 \textbf{4} 道、融合母题 \textbf{14} 道），100\% 覆盖全部 72 道原题。
+\end{tcolorbox}
+
+\pdfbookmark[0]{一、72 题去重映射核对表}{sec:mapping}
+\section*{一、72 题去重映射核对表}
+\addvspace{-2mm}
+{\small
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{@{}p{1.4cm} >{\raggedright\arraybackslash}p{6.1cm} c >{\raggedright\arraybackslash}p{3.6cm} >{\raggedright\arraybackslash}p{4.2cm}@{}}
+\toprule
+\textbf{新题号} & \textbf{题目名称} & \textbf{类型} & \textbf{涵盖原真题} & \textbf{对应课件页码} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{新题号} & \textbf{题目名称} & \textbf{类型} & \textbf{涵盖原真题} & \textbf{对应课件页码} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\footnotesize\itshape （续下页）} \\
+\endfoot
+\bottomrule
+\endlastfoot
+
+
+\hyperref[q-3-1]{[3-1]} & 双运放同相串联型差动放大电路 & 融合 & \texttt{2020-1} \texttt{2025-1} \texttt{2026-1} & 《第三章-第一部分》P14 \\
+\hyperref[q-3-2]{[3-2]} & 基本差动放大电路（$K_d$、$K_c$ 与 $\mathrm{CMRR}$） & 去重 & \texttt{2018-1} \texttt{2021-1} & 《第三章-第一部分》P8–9 \\
+\hyperref[q-3-3]{[3-3]} & 双运放反相串联型差动放大电路（电阻失配与 $\mathrm{CMRR}$） & 去重 & \texttt{2022-7} \texttt{2024-1} & 《第三章-第一部分》P13–14 \\
+\hyperref[q-3-4]{[3-4]} & 三运放仪用放大电路（两级增益与非理想 $\mathrm{CMRR}$） & 融合 & \texttt{2019-3} \texttt{2023-1} & 《第三章-第一部分》P15–17, P20 \\
+\hyperref[q-3-5]{[3-5]} & 自举组合高输入阻抗电路 & 融合 & \texttt{2018-2} \texttt{2019-1} & 《第三章-第一部分》P7 \\
+\hyperref[q-3-6]{[3-6]} & ICL7650 斩波稳零集成运放电路 & 融合 & \texttt{2021-2} \texttt{2025-2} & 《第三章-第二部分》P7–8 \\
+\hyperref[q-3-7]{[3-7]} & 交流自举高输入阻抗三图对比与偏置电阻（交叉第 2 章静态限制） & 独立 & \texttt{2026-2} & 《第三章-第一部分》P6, P21 +《第二章2 静态限制》P9–10 \\
+\hyperref[q-3-8]{[3-8]} & 差动放大输入阻抗与闭环带宽 $f_t$（交叉第 2 章动态限制） & 独立 & \texttt{2020-2} & 《第三章-第一部分》P11–12 +《第二章运放动态限制3》P6–8 \\
+\hyperref[q-3-9]{[3-9]} & 通用四运放自动调零放大电路 & 独立 & \texttt{2024-2} & 《第三章-第二部分》P3–5 \\
+\hyperref[q-3-10]{[3-10]} & 反相电桥放大电路（浮置电源单端输入） & 独立 & \texttt{2022-1} & 《第三章-第二部分》P10–11 \\
+\hyperref[q-3-11]{[3-11]} & 同相电桥放大电路（非线性特性分析） & 独立 & \texttt{2023-2} & 《第三章-第二部分》P10–12 \\
+\hyperref[q-4-1]{[4-1]} & 高输入阻抗全波线性整流电路（含二极管反向变式） & 融合 & \texttt{2019-4} \texttt{2024-5} & 《第四章1》P16–17 \\
+\hyperref[q-4-2]{[4-2]} & 开关式全波相敏检波电路（双开关基本型） & 独立 & \texttt{2018-3} & 《第四章1》P22–23, P34 \\
+\hyperref[q-4-3]{[4-3]} & 单开关与双开关全波相敏检波对比 & 独立 & \texttt{2022-4} & 《第四章1》P22–23, P34 \\
+\hyperref[q-4-4]{[4-4]} & 精密整流型相敏检波电路（含电容滤波与二极管替代） & 独立 & \texttt{2023-5} & 《第四章1》P25–27 \\
+\hyperref[q-4-5]{[4-5]} & 精密检波与精密整流型相敏检波双图对比 & 独立 & \texttt{2020-3} & 《第四章1》P14–15, P25–27 \\
+\hyperref[q-4-6]{[4-6]} & 开关式与精密整流型相敏检波综合对比 & 独立 & \texttt{2025-3} & 《第四章1》P22–27, P34 \\
+\hyperref[q-4-7]{[4-7]} & 桥式全波线性精密整流电路 & 独立 & \texttt{2021-3} & 《第四章1》P16 \\
+\hyperref[q-4-8]{[4-8]} & 二极管包络检波电路时间常数设计 & 独立 & \texttt{2018-4} & 《第四章1》P13, P33 \\
+\hyperref[q-4-9]{[4-9]} & 相加式等幅鉴相电路 & 独立 & \texttt{2026-3} & 《第四章2》P15, P19 \\
+\hyperref[q-5-1]{[5-1]} & 压控电压源（VCVS）二阶低通滤波器综合母题 & 融合 & \texttt{2018-5} \texttt{2019-5} \texttt{2021-4} \texttt{2022-3} \texttt{2026-4} & 《第五章》P18–26, P38 \\
+\hyperref[q-5-2]{[5-2]} & 二阶有源滤波器通用五导纳结构选型 & 独立 & \texttt{2020-4} & 《第五章》P25–27 \\
+\hyperref[q-5-3]{[5-3]} & 给定 $Q, f_0$ 指标正向设计二阶低通滤波器 & 独立 & \texttt{2024-3} & 《第五章》P25–29, P35, P38 \\
+\hyperref[q-5-4]{[5-4]} & 压控电压源（VCVS）单位增益二阶高通滤波器设计 & 独立 & \texttt{2025-6} & 《第五章》P27 \\
+\hyperref[q-5-5]{[5-5]} & 无限增益多路反馈（MFB）二阶低通滤波器 & 独立 & \texttt{2023-3} & 《第五章》P31–34, P38 \\
+\hyperref[q-6-1]{[6-1]} & 运放加减法混合运算电路设计（双输入 $\to$ 三输入配平） & 融合 & \texttt{2020-5} \texttt{2021-8} \texttt{2022-8} \texttt{2025-7} & 《第六章》P3–6, P19–20 \\
+\hyperref[q-6-2]{[6-2]} & 比例积分（PI）电路方波响应波形 & 去重 & \texttt{2018-8} \texttt{2022-2} & 《第六章》P8 \\
+\hyperref[q-6-3]{[6-3]} & 基本积分与比例积分（PI）电路双图对比 & 独立 & \texttt{2024-4} & 《第六章》P7–9 \\
+\hyperref[q-6-4]{[6-4]} & 基本微分与积分识别及 PI 响应提速改造 & 独立 & \texttt{2026-5} & 《第六章》P7–10 \\
+\hyperref[q-6-5]{[6-5]} & 理想微分与实用微分电路稳定性对比 & 独立 & \texttt{2023-4} & 《第六章》P10–13 \\
+\hyperref[q-6-6]{[6-6]} & 微分—积分级联电路输出波形分析 & 独立 & \texttt{2019-6} & 《第六章》P10–11, P21（习题 6-4） \\
+\hyperref[q-7-1]{[7-1]} & 积分复原式 $V/f$ 转换电路 & 融合 & \texttt{2018-7} \texttt{2022-5} & 《信号转换IV》P1–3 \\
+\hyperref[q-7-2]{[7-2]} & 电荷平衡式 $V/f$ 转换电路 & 融合 & \texttt{2019-7} \texttt{2021-5} & 《信号转换IV》P3–5 \\
+\hyperref[q-7-3]{[7-3]} & 集成 LM131/LM331 $f/V$ 转换电路 & 融合 & \texttt{2020-7} \texttt{2025-4} & 《信号转换IV》P9（及 P6–7） \\
+\hyperref[q-7-4]{[7-4]} & 集成 LM131 $V/f$ 转换电路 & 独立 & \texttt{2024-6} & 《信号转换IV》P6–7 \\
+\hyperref[q-7-5]{[7-5]} & 通用运放单稳态 $f/V$ 转换电路 & 独立 & \texttt{2026-6} & 《信号转换IV》P8–9 \\
+\hyperref[q-7-6]{[7-6]} & 比较器与 n-JFET 切换增益电路设计（对称 $\to$ 非对称） & 融合 & \texttt{2023-8} \texttt{2026-7} & 《信号转换II》P17 \\
+\hyperref[q-7-7]{[7-7]} & 双门限绝对值窗口比较器驱动单 LED 设计 & 独立 & \texttt{2024-7} & 《信号转换II》P14–16 \\
+\hyperref[q-7-8]{[7-8]} & 电源 $15\,\text{V}\pm 5\%$ 窗口监控双色 LED 设计 & 独立 & \texttt{2025-8} & 《信号转换II》P15–16（课外作业） \\
+\hyperref[q-7-9]{[7-9]} & T 型 $R\text{-}2R$ 电阻网络 D/A 转换器 & 去重 & \texttt{2019-2} \texttt{2021-7} & 《信号转换III》P4, P16（习题 7-16） \\
+\hyperref[q-7-10]{[7-10]} & 加权电阻网络 D/A 转换器 & 独立 & \texttt{2022-6} & 《信号转换III》P3 \\
+\hyperref[q-7-11]{[7-11]} & 双积分式 A/D 转换器 & 独立 & \texttt{2020-6} & 《信号转换III》P7–8 \\
+\hyperref[q-7-12]{[7-12]} & 逐次比较型（SAR）A/D 转换器 & 独立 & \texttt{2023-6} & 《信号转换III》P9–13, P16 \\
+\hyperref[q-8-1]{[8-1]} & 微机量化细分（相位函数、卦限判别与位移读数） & 融合 & \texttt{2018-6} \texttt{2020-8} \texttt{2023-7} & 《第八章第一部分》P11–12, P16–17 \\
+\hyperref[q-8-2]{[8-2]} & 电阻链倍频细分电路（二倍频分析、阻值设计与级联细分） & 融合 & \texttt{2019-8} \texttt{2024-8} \texttt{2026-8} & 《第八章第一部分》P8–9, P16（习题 8-2） \\
+\hyperref[q-8-3]{[8-3]} & 单稳态四细分辨向电路 & 融合 & \texttt{2021-6} \texttt{2025-5} & 《第八章第一部分》P4–5 \\
+
+\end{longtable}
+
+}
+
+\clearpage
+
+\pdfbookmark[0]{第 3 章　信号放大电路}{ch-3}
+\section*{第 3 章　信号放大电路（共 11 题）}
+{\small\color{gray} 含第 2 章运放静态/动态限制交叉考点}
+\vspace{2mm}
+
+
+\pdfbookmark[1]{[3-1] 双运放同相串联型差动放大电路}{q-3-1bm}
+\begin{QuestionBox}{q-3-1}{[3-1] 双运放同相串联型差动放大电路}
+{\small\textbf{出题年份：}\Tag{2020-1} \Tag{2025-1} \Tag{2026-1} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P14}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为双运放同相串联结构型差动放大电路（运放 $N_1$、$N_2$ 为理想运放，输入端分别为 $u_{i1}$、$u_{i2}$，电阻链自下而上依次为 $R_1, R_2, R_3, R_4$，总输出为 $u_o$）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.26\textheight,keepaspectratio]{3-1.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2020-1]} 推导总输出电压 $u_o$（原题图中记作 $u_{o1}$）与输入电压 $u_{i1}$、$u_{i2}$ 之间的关系；设共模输入电压 $u_{ic}=(u_{i1}+u_{i2})/2$，为获得零共模增益，$R_1$、$R_2$、$R_3$、$R_4$ 应满足什么关系？
+  \item \Tag{[2025-1]} 若取 $R_1=R_4=40\,\text{k}\Omega$，$R_2=R_3=20\,\text{k}\Omega$（原题中 $v_1$ 接 $A_1$ 同相端对应 $u_{i1}$，$v_2$ 接 $A_2$ 同相端对应 $u_{i2}$，总输出记作 $v_o$）：（a）求输出电压 $v_o$ 的表达式；（b）求差模增益和共模增益；（c）若 $R_1$ 存在电阻失配量 $\delta R$，求此时的 $\mathrm{CMRR}$。
+  \item \Tag{[2026-1]} 设差模输入 $u_{id}=u_{i2}-u_{i1}$、共模输入 $u_{ic}=(u_{i1}+u_{i2})/2$，求一般表达式下的共模放大倍数和差模放大倍数；若设 $R_1=R_2=R_3=R$，$R_4=R(1+\delta)$（原题中记作 $r_1\sim r_4$），求共模抑制比 $\mathrm{CMRR}$，并求使其不低于 $100\,\text{dB}$ 的 $\delta$ 范围。
+\end{enumerate}
+\ErrataBox{2026 原回忆版误称“同向并联型”且末问漏印“的 $\delta$”（已补正）；2025 原扫描答案将输出极性写反（依图应为 $v_o=3v_2-3v_1$）且 $\mathrm{CMRR}$ 漏绝对值；2026 原答案分子系数误写为 $12$（应为 $1/2$）且未取双侧绝对值界。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-2] 基本差动放大电路（Kd、Kc 与 CMRR）}{q-3-2bm}
+\begin{QuestionBox}{q-3-2}{[3-2] 基本差动放大电路（$K_d$、$K_c$ 与 $\mathrm{CMRR}$）}
+{\small\textbf{出题年份：}\Tag{2018-1} \Tag{2021-1} \enspace｜\enspace \textbf{类型：}\Tag{去重精选} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P8–9}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为基本差动放大电路（假定运放为理想运放）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{3-2.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求图示电路的差模增益 $K_d$、共模增益 $K_c$ 和共模抑制比 $\mathrm{CMRR}$。
+\end{enumerate}
+\ErrataBox{共模抑制比 $\mathrm{CMRR}=|K_d/K_c|$ 需加绝对值以兼容电阻任意方向失配。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-3] 双运放反相串联型差动放大电路（电阻失配与 CMRR）}{q-3-3bm}
+\begin{QuestionBox}{q-3-3}{[3-3] 双运放反相串联型差动放大电路（电阻失配与 $\mathrm{CMRR}$）}
+{\small\textbf{出题年份：}\Tag{2022-7} \Tag{2024-1} \enspace｜\enspace \textbf{类型：}\Tag{去重精选} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P13–14}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为双运放反相串联型高共模抑制比放大电路。两输入端满足
+\[u_{i1}=u_{ic}+0.5u_{id},\qquad u_{i2}=u_{ic}-0.5u_{id}\]
+给定 $R_1=(1-\varepsilon)\,\text{k}\Omega$，$R_2=10(1+\varepsilon)\,\text{k}\Omega$，$R_4=10(1-\varepsilon)\,\text{k}\Omega$，$R_5=(1+\varepsilon)\,\text{k}\Omega$，$R_6=100\,\text{k}\Omega$。假设运放输入失调电流和输入偏置电流均为 $0$，且电路的两个输入端接共模电压 $u_{ic}=1\,\text{V}$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{3-3.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 当 $\varepsilon=0$，且运放自身 $\mathrm{CMRR}=\infty$ 时，求电路的差模增益。
+  \item 当 $\varepsilon=0.01$ 时，求共模输出电压、共模增益与共模抑制比。
+\end{enumerate}
+\ErrataBox{原汇编参考答案直接按截断近似给出 $K_c\approx 0.4$、$\mathrm{CMRR}\approx 250$；将 $\varepsilon=0.01$ 严格代入精确式 $K_c=\frac{400\varepsilon}{(1-\varepsilon)^2(1+\varepsilon)}$ 得 $K_c\approx 0.4040$、$K_d\approx 100.02$、$\mathrm{CMRR}\approx 247.6$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-4] 三运放仪用放大电路（两级增益与非理想 CMRR）}{q-3-4bm}
+\begin{QuestionBox}{q-3-4}{[3-4] 三运放仪用放大电路（两级增益与非理想 $\mathrm{CMRR}$）}
+{\small\textbf{出题年份：}\Tag{2019-3} \Tag{2023-1} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P15–17, P20}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为三运放高共模抑制比仪用放大电路，$N_1$、$N_2$ 构成输入级（第一级），$N_3$ 构成输出级（第二级）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{3-4.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2019-3]} 输入级和输出级各有什么作用？对输入级运放 $N_1$、$N_2$ 有什么要求？
+  \item \Tag{[2019-3]} 在理想条件下（$R_3=R_4$，$R_5=R_6$），求 $u_{o1}$、$u_{o2}$ 与 $u_{i1}$、$u_{i2}$ 的关系，进一步求 $u_o$ 与 $u_{i1}$、$u_{i2}$ 的关系及整个电路的差模增益。
+  \item \Tag{[2023-1]} 电阻 $R_1$、$R_2$ 对第一级共模抑制比有无影响？第一级的共模抑制比由什么决定？
+  \item \Tag{[2023-1]} 求仅由电阻失配造成的第二级共模抑制比，以及电阻不匹配且运放不理想情况下的第二级共模抑制比。
+  \item \Tag{[2023-1]} 求电阻不匹配且运放不理想情况下电路的总共模抑制比，并说明它与第一级共模抑制比、电阻失配是否有关。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-5] 自举组合高输入阻抗电路}{q-3-5bm}
+\begin{QuestionBox}{q-3-5}{[3-5] 自举组合高输入阻抗电路}
+{\small\textbf{出题年份：}\Tag{2018-2} \Tag{2019-1} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P7}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示自举组合电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.26\textheight,keepaspectratio]{3-5.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2019-1]} 写出该电路的名称，并分析电路的高输入阻抗功能是如何实现的（$R_1$、$R_2$ 应满足什么条件）？
+  \item \Tag{[2018-2]} 推导出输入电阻 $R_i$ 的表达式。
+  \item \Tag{[2018-2]} 当 $R_1=R_2$ 时，求输入电阻 $R_i$。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-6] ICL7650 斩波稳零集成运放电路}{q-3-6bm}
+\begin{QuestionBox}{q-3-6}{[3-6] ICL7650 斩波稳零集成运放电路}
+{\small\textbf{出题年份：}\Tag{2021-2} \Tag{2025-2} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第三章-第二部分》P7–8}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为 ICL7650 斩波稳零集成运算放大器原理图。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{3-6.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2021-2][2025-2]} 时钟为高电平时，电路处于什么状态？求出此时的 $U_{o2}$。
+  \item \Tag{[2021-2][2025-2]} 时钟为低电平时，电路处于什么状态？求出此时的 $U_{o1}$、$U_{o2}$ 及总输出 $U_{o3}$（注：\texttt{2025-2} 原题记为 $U_{o1}, U_{o3}$，其中 $U_{o1}$ 指未代入 $U_{o2}$ 前的主运放输出表达，$U_{o3}$ 指代入 $U_{o2}\approx K_2 U_i$ 后的总输出表达）。
+  \item \Tag{[2025-2]} 怎样提高该电路的开环增益？
+  \item \Tag{[2021-2][2025-2]} 分析该电路如何降低放大器输入失调电压造成的漂移，并提高输入共模抑制比？
+\end{enumerate}
+\ErrataBox{2025 原扫描答案在第 1 问未移项解出 $U_{o2}=U_{C2}=\frac{K_2U_{os2}+K_{c2}U_c}{1+K'_2}$，且第 4 问折算共模误差时漏写分母 $K_2$ 并遗漏辅助级残余项。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-7] 交流自举高输入阻抗三图对比与偏置电阻（交叉第 2 章静态限制）}{q-3-7bm}
+\begin{QuestionBox}{q-3-7}{[3-7] 交流自举高输入阻抗三图对比与偏置电阻（交叉第 2 章静态限制）}
+{\small\textbf{出题年份：}\Tag{2026-2} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P6, P21 +《第二章2 静态限制》P9–10}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为三种自举式高输入阻抗交流放大电路（跨章节交叉考查第 2 章运放输入偏置电流静态限制）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{3-7.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求图 1 的输入阻抗。
+  \item 说明图 2、图 3 提高输入阻抗的原理（可结合复频域阻抗表达式说明）。
+  \item 若要消除（抵消）直流失调的影响，对平衡电阻 $R_3$ 有什么要求？
+\end{enumerate}
+\ErrataBox{原回忆版缺失图 1（已依修正版补全）；第 3 问原题问“消除失调电压的影响”存在概念偏差，实质上 $R_3$（图 1 取 $R_1$，图 2/3 取 $R_1+R_2$）仅能平衡两输入端直流电阻以抵消输入偏置电流 $I_B$ 造成的附加压降，不能消除运放固有的输入失调电压 $U_{os}$ 与失调电流 $I_{os}$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-8] 差动放大输入阻抗与闭环带宽 ft（交叉第 2 章动态限制）}{q-3-8bm}
+\begin{QuestionBox}{q-3-8}{[3-8] 差动放大输入阻抗与闭环带宽 $f_t$（交叉第 2 章动态限制）}
+{\small\textbf{出题年份：}\Tag{2020-2} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第三章-第一部分》P11–12 +《第二章运放动态限制3》P6–8}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示电路（图中 $R_2=R(1+\delta)$，跨章节交叉考查第 2 章运放闭环带宽）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{3-8.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求电路的共模输入阻抗和差模输入阻抗。
+  \item 当 $R_1=R_3$、$R_3=R$（按图示 $R_2=R(1+\delta)$）时，求 $U_o$ 和 $U_o/\delta$。
+  \item 放大器的单位增益频率为 $f_t$，在（2）的条件下，求该电路的实际带宽。
+\end{enumerate}
+\ErrataBox{老答案第 3 问按信号增益 $A=|U_o/u|$ 套用 $f_t/A$ 存在概念错误；闭环带宽由噪声增益（反馈系数倒数 $1/\beta$）决定，正确应为 $f_B=\beta f_t=\frac{R_1}{R_1+R_2}f_t=\frac{1}{2+\delta}f_t$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-9] 通用四运放自动调零放大电路}{q-3-9bm}
+\begin{QuestionBox}{q-3-9}{[3-9] 通用四运放自动调零放大电路}
+{\small\textbf{出题年份：}\Tag{2024-2} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第三章-第二部分》P3–5}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为自动调零运算放大器原理电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.26\textheight,keepaspectratio]{3-9.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 说明四个运算放大器（$N_1\sim N_4$）各自的作用。
+  \item 画出当 $N_3$ 输出高电平时的等效电路图，并求电容 $C_1$ 的电压 $U_{c1}$。
+  \item 画出当 $N_3$ 输出低电平时的等效电路图，并求总输出电压 $U_o$。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-10] 反相电桥放大电路（浮置电源单端输入）}{q-3-10bm}
+\begin{QuestionBox}{q-3-10}{[3-10] 反相电桥放大电路（浮置电源单端输入）}
+{\small\textbf{出题年份：}\Tag{2022-1} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第三章-第二部分》P10–11}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为反相电桥放大电路（电源 $u$ 浮置）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{3-10.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求电桥的开路输出电压 $u_{ab}$。
+  \item 当 $Z_1=Z_2=Z_4=R$、$Z_3=R(1+\delta)$ 时，求电路输出电压 $u_o$。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[3-11] 同相电桥放大电路（非线性特性分析）}{q-3-11bm}
+\begin{QuestionBox}{q-3-11}{[3-11] 同相电桥放大电路（非线性特性分析）}
+{\small\textbf{出题年份：}\Tag{2023-2} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第三章-第二部分》P10–12}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为同相输入电桥放大电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{3-11.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求输出电压 $u_o$ 的表达式。
+  \item 分析 $u_o$ 与桥臂电阻是否有关？$R$ 对电路增益是否有影响？
+  \item 若设 $\Delta R=\delta R$，判断 $u_o$ 与 $\delta$ 是否呈线性关系。
+\end{enumerate}
+\end{QuestionBox}
+
+\clearpage
+
+\pdfbookmark[0]{第 4 章　信号调制解调电路}{ch-4}
+\section*{第 4 章　信号调制解调电路（共 9 题）}
+{\small\color{gray} 含相敏检波、精密整流、包络检波与鉴相电路}
+\vspace{2mm}
+
+
+\pdfbookmark[1]{[4-1] 高输入阻抗全波线性整流电路（含二极管反向变式）}{q-4-1bm}
+\begin{QuestionBox}{q-4-1}{[4-1] 高输入阻抗全波线性整流电路（含二极管反向变式）}
+{\small\textbf{出题年份：}\Tag{2019-4} \Tag{2024-5} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P16–17}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为高输入阻抗线性整流电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.22\textheight,keepaspectratio]{4-1-1.png}\par{\footnotesize 电路原理图}\end{center}\vspace{-2pt}
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.14\textheight,keepaspectratio]{4-1-2.png}\par{\footnotesize 输入信号 $u_s$ 波形（供第 3 问）}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2019-4]} 写出电路名称与电路功能，并简要说明电路功能是如何实现的。
+  \item \Tag{[2019-4][2024-5]} 分别在 $u_s>0$ 与 $u_s<0$ 时，判断二极管 $\mathrm{VD}_1$、$\mathrm{VD}_2$ 的导通与截止状态，画出等效电路图，并求输出 $U_o$ 的表达式。
+  \item \Tag{[2019-4]} 输入信号 $u_s$ 的波形如图所示，试画出输出 $U_o$ 的波形。
+  \item \Tag{[2024-5]} 若将电路中两个二极管 $\mathrm{VD}_1$、$\mathrm{VD}_2$ 的方向同时改为相反方向，求此时电路的输出 $U_o$。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-2] 开关式全波相敏检波电路（双开关基本型）}{q-4-2bm}
+\begin{QuestionBox}{q-4-2}{[4-2] 开关式全波相敏检波电路（双开关基本型）}
+{\small\textbf{出题年份：}\Tag{2018-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P22–23, P34}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示电路中，电阻满足 $R_1=R_2=R_3=R_4=R_5=R_6/2$。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{4-2-1.png}\par{\footnotesize 电路图}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{4-2-2.png}\par{\footnotesize 输入与参考波形}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 已知 $u_s$ 和 $U_c$ 波形如图所示，求 $u_o$ 的表达式并画出波形。
+  \item 说出该电路的名称和功能。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-3] 单开关与双开关全波相敏检波对比}{q-4-3bm}
+\begin{QuestionBox}{q-4-3}{[4-3] 单开关与双开关全波相敏检波对比}
+{\small\textbf{出题年份：}\Tag{2022-4} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P22–23, P34}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示两个电路，其中图 b 满足 $R_1=R_2=R_3=R_4=R_5=R_6/2$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.31\textheight,keepaspectratio]{4-3.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 判断图 a 和图 b 分别为包络检波还是相敏检波，半波检波还是全波检波。
+  \item 分别求出两个电路的 $u_o$ 表达式。
+  \item 根据所给波形，分别画出两个电路对应的 $u_o$ 波形。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-4] 精密整流型相敏检波电路（含电容滤波与二极管替代）}{q-4-4bm}
+\begin{QuestionBox}{q-4-4}{[4-4] 精密整流型相敏检波电路（含电容滤波与二极管替代）}
+{\small\textbf{出题年份：}\Tag{2023-5} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P25–27}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示检波电路。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.23\textheight,keepaspectratio]{4-4-1.png}\par{\footnotesize 电路图}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.23\textheight,keepaspectratio]{4-4-2.png}\par{\footnotesize 输入与参考波形}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 写出该电路的名称。
+  \item 不考虑电容 $C$ 时，求输出电压 $u_o$ 的表达式。
+  \item $U_c$ 与 $u_s$ 波形如图所示，画出此时 $u_A$ 的波形，以及不考虑电容 $C$、考虑电容 $C$ 时的 $u_o$ 波形。
+  \item 将 $V_1$、$V_2$ 替换成二极管后是什么电路？分析这种电路相对于原电路的局限性。
+\end{enumerate}
+\ErrataBox{原汇编卷末两小问均印作“（3）”且“相对于”误印为“相当于”，此处已修正编号与措辞。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-5] 精密检波与精密整流型相敏检波双图对比}{q-4-5bm}
+\begin{QuestionBox}{q-4-5}{[4-5] 精密检波与精密整流型相敏检波双图对比}
+{\small\textbf{出题年份：}\Tag{2020-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P14–15, P25–27}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示两个检波电路。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{4-5-1.png}\par{\footnotesize 电路一}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{4-5-2.png}\par{\footnotesize 电路二}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 写出两个电路各自的名称和功能。
+  \item 求两个电路的输出 $u_o$ 表达式。
+  \item 哪个电路的抗干扰能力更强？简要解释原因。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-6] 开关式与精密整流型相敏检波综合对比}{q-4-6bm}
+\begin{QuestionBox}{q-4-6}{[4-6] 开关式与精密整流型相敏检波综合对比}
+{\small\textbf{出题年份：}\Tag{2025-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P22–27, P34}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示两套相敏检波电路及对应波形。标准匹配条件：图（a）取 $R_1=R_2=R_3=R_4=R_5=R_6/2$；图（c）取 $R_1=R_2$、$R'_3=2R_3$。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.28\textheight,keepaspectratio]{4-6-1.png}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.28\textheight,keepaspectratio]{4-6-2.png}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求图（a）的 $u_o$，并根据图（b）画出 $u_o$ 的波形图。
+  \item 求图（c）的 $u_o$，并根据图（d）画出 $u_o$ 的波形图。
+  \item 与图（c）相比，图（a）有什么缺点？
+  \item 相敏检波电路与包络检波电路相比有什么好处？
+\end{enumerate}
+\ErrataBox{原扫描卷漏写两组电阻匹配条件且图（c）底线多印一处 $R_3$、右端 $u_o$ 轻微裁切（已按修正版补全）；作答图（d）时须注意 $u_s$ 与 $u_c$ 相位正交且需计入电容 $C$ 的一阶低通滤波作用，均值为 $0$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-7] 桥式全波线性精密整流电路}{q-4-7bm}
+\begin{QuestionBox}{q-4-7}{[4-7] 桥式全波线性精密整流电路}
+{\small\textbf{出题年份：}\Tag{2021-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P16}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示检波电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.26\textheight,keepaspectratio]{4-7.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 如图所示为相敏检波电路还是包络检波电路？（或写出该电路名称）
+  \item $u_s>0$ 和 $u_s<0$ 时，四个二极管导通和截止情况分别为什么？$u_o$ 是多少？
+  \item $N_1$、$N_2$ 分别构成什么电路？
+  \item 若 $u_s$ 为正弦波，画出 $u_1$、$u_2$、$u_o$ 的波形。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-8] 二极管包络检波电路时间常数设计}{q-4-8bm}
+\begin{QuestionBox}{q-4-8}{[4-8] 二极管包络检波电路时间常数设计}
+{\small\textbf{出题年份：}\Tag{2018-4} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章1》P13, P33}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为二极管包络检波电路，载波频率为 $100\,\text{kHz}$，调制频率为 $1\,\text{kHz}$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.23\textheight,keepaspectratio]{4-8.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求滤波电容 $C_2$ 的大小范围。
+\end{enumerate}
+\ErrataBox{原题“载波”误印作“截波”；时间常数需同时满足滤除载波与防止惰性失真（对角切割失真）：$\frac{1}{\omega_c}\ll R_L C_2\ll\frac{1}{\Omega}$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[4-9] 相加式等幅鉴相电路}{q-4-9bm}
+\begin{QuestionBox}{q-4-9}{[4-9] 相加式等幅鉴相电路}
+{\small\textbf{出题年份：}\Tag{2026-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第四章2》P15, P19}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为鉴相电路，$u_{s1}=u_{s2}=u_s$，$T_2$ 次级参考电压 $u'_c$ 与输入信号 $u_s$ 的幅值分别为 $U'_{cm}$、$U_{sm}$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.27\textheight,keepaspectratio]{4-9.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求 $u_{ad}$、$u_{bd}$ 关于 $u_s$、$u'_c$ 的瞬时表达式，并求各自的幅值表达式。
+  \item 要实现鉴相，$U'_{cm}$、$U_{sm}$ 应满足什么条件？若整流器的整流系数为 $k$，推导 $u_o$ 的表达式，并给出可鉴别的相位范围。
+\end{enumerate}
+\ErrataBox{原回忆版误将“整流器的整流系数”印作“分流器的电流系数”（已修正）；原回忆版参考答案整题错抄成了调幅解调，正确应由相量余弦定理与等幅条件 $U'_{cm}=U_{sm}$ 推导，无歧义单调鉴相范围为 $[0,\pi]$（跨度 $\pi$）。}
+\end{QuestionBox}
+
+\clearpage
+
+\pdfbookmark[0]{第 5 章　信号分离电路}{ch-5}
+\section*{第 5 章　信号分离电路（共 5 题）}
+{\small\color{gray} 含 VCVS / MFB 二阶有源低通与高通滤波器}
+\vspace{2mm}
+
+
+\pdfbookmark[1]{[5-1] 压控电压源（VCVS）二阶低通滤波器综合母题}{q-5-1bm}
+\begin{QuestionBox}{q-5-1}{[5-1] 压控电压源（VCVS）二阶低通滤波器综合母题}
+{\small\textbf{出题年份：}\Tag{2018-5} \Tag{2019-5} \Tag{2021-4} \Tag{2022-3} \Tag{2026-4} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第五章》P18–26, P38}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为二阶有源滤波电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{5-1.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2021-4][2026-4]} 写出图示滤波器的具体名称（是压控电压源型还是无限增益多路反馈型？），并指出其阶数。
+  \item \Tag{[2018-5][2021-4]} 推导一般参数（$R_1, R_2, C_1, C_2, R, R_0$）下的传递函数 $H(s)$、固有频率 $f_0$ 和品质因数 $Q$。
+  \item \Tag{[2019-5]} 若取等阻等容 $R_1=R_2=R$、$C_1=C_2=C$，求传递函数 $H(s)$、固有频率 $f_0$ 和阻尼系数 $\alpha$。
+  \item \Tag{[2022-3]} 若取 $R_1=R_2=15.9\,\text{k}\Omega$，$R=10\,\text{k}\Omega$，$R_0=5.9\,\text{k}\Omega$，$C_1=C_2=1\,\mu\text{F}$，代入计算其传递函数、品质因数 $Q$ 和固有频率 $f_0$。
+  \item \Tag{[2026-4]} （a）要使通带内的幅频特性平坦，应选用什么逼近方法？（b）该电路的增益有什么特点？增益过大会怎样？（c）求转折角频率（说明一般特征角频率 $\omega_0$ 与 $-3\,\text{dB}$ 转折角频率的关系）。
+\end{enumerate}
+\ErrataBox{2019 原题“固定频率”系“固有频率”笔误；2026 原答案传递函数分母存在笔误，稳定条件须满足 $K_f<1+\frac{C_2}{C_1}(1+\frac{R_2}{R_1})$（等阻等容时 $K_f<3$），且仅在巴特沃斯逼近（$Q=\sqrt{2}/2$）时 $-3\,\text{dB}$ 转折角频率才等于 $\omega_0$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[5-2] 二阶有源滤波器通用五导纳结构选型}{q-5-2bm}
+\begin{QuestionBox}{q-5-2}{[5-2] 二阶有源滤波器通用五导纳结构选型}
+{\small\textbf{出题年份：}\Tag{2020-4} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第五章》P25–27}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+根据如图所示的通用二阶有源滤波电路和幅频特性曲线回答下列问题。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{5-2-1.png}\par{\footnotesize 通用五导纳电路}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.20\textheight,keepaspectratio]{5-2-2.png}\par{\footnotesize 幅频特性曲线}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 图示为压控电压源型滤波器还是多路反馈型滤波器？
+  \item 根据幅频特性曲线，判断图示为低通滤波器还是高通滤波器？
+  \item 现给阻值为 $R$ 的电阻 $3$ 个、阻值为 $R_0$ 的电阻 $1$ 个、电容值为 $C$ 的电容 $2$ 个，支路 $Y_1\sim Y_5$（以及内部 $R, R_0$）应如何配置？
+\end{enumerate}
+\ErrataBox{注意审图：图中运放框内已有比例反馈电阻 $R, R_0$，前向五导纳实现低通时 $Y_1, Y_2$ 选 $R$，$Y_3, Y_5$ 选 $C$，$Y_4$ 开路（剩余 1 只 $R$ 与 $R_0$ 即构成虚线框内放大支路）。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[5-3] 给定 Q, f0 指标正向设计二阶低通滤波器}{q-5-3bm}
+\begin{QuestionBox}{q-5-3}{[5-3] 给定 $Q, f_0$ 指标正向设计二阶低通滤波器}
+{\small\textbf{出题年份：}\Tag{2024-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第五章》P25–29, P35, P38}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+设计一个二阶低通滤波器，要求品质因数 $Q=0.707$，固有频率 $f_c=f_0=500\,\text{Hz}$。
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 写出二阶低通滤波器一般形式的传递函数。
+  \item 画出所设计的滤波电路原理图。
+  \item 若电路中所有电阻均取 $50\,\text{k}\Omega$，求电路中各电容的大小。
+\end{enumerate}
+\ErrataBox{当所有电阻均相等（$R_1=R_2=R=R_0=50\,\text{k}\Omega$）时，若选等容（$C_1=C_2$）结构则 $K_p=2$ 对应 $\alpha=1, Q=1\ne 0.707$；必须令电容不等值（如 $C_1/C_2=2Q^2$ 或按 $\alpha=2\sqrt{C_2/C_1}-\sqrt{C_1/C_2}=\sqrt{2}$）反求 $C_1, C_2$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[5-4] 压控电压源（VCVS）单位增益二阶高通滤波器设计}{q-5-4bm}
+\begin{QuestionBox}{q-5-4}{[5-4] 压控电压源（VCVS）单位增益二阶高通滤波器设计}
+{\small\textbf{出题年份：}\Tag{2025-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第五章》P27}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+设计一个单位增益（$K_f=1$）的压控电压源（VCVS）二阶高通滤波器（画出电路原理图并推导）。
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 写出该滤波器的传递函数。
+  \item 求特征角频率 $\omega_0$ 以及相应元器件参数之间的关系。
+\end{enumerate}
+\ErrataBox{2025 原扫描答案代入 $K_f=1$ 后仍错误残留一次项，且将 $\omega_0$ 分母中的 $C_1C_2$ 误写为 $C_1C_1$；正确式为 $\omega_0=1/\sqrt{R_1R_2C_1C_2}$，$Q=\frac{\sqrt{R_2C_1C_2}}{\sqrt{R_1}(C_1+C_2)}$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[5-5] 无限增益多路反馈（MFB）二阶低通滤波器}{q-5-5bm}
+\begin{QuestionBox}{q-5-5}{[5-5] 无限增益多路反馈（MFB）二阶低通滤波器}
+{\small\textbf{出题年份：}\Tag{2023-3} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第五章》P31–34, P38}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示滤波电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{5-5.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 判断该滤波器的具体类型（拓扑与滤波特性）及阶数。
+  \item 求电路的传递函数。
+  \item 求电路的固有频率 $f_0$、品质因数 $Q$ 与通带增益 $K_p$。
+\end{enumerate}
+\ErrataBox{MFB 二阶低通为反相结构，通带增益为负值：$K_p=-R_3/R_1$。}
+\end{QuestionBox}
+
+\clearpage
+
+\pdfbookmark[0]{第 6 章　信号运算电路}{ch-6}
+\section*{第 6 章　信号运算电路（共 6 题）}
+{\small\color{gray} 含加减法设计、积分、微分与比例积分（PI）电路}
+\vspace{2mm}
+
+
+\pdfbookmark[1]{[6-1] 运放加减法混合运算电路设计（双输入 → 三输入配平）}{q-6-1bm}
+\begin{QuestionBox}{q-6-1}{[6-1] 运放加减法混合运算电路设计（双输入 $\to$ 三输入配平）}
+{\small\textbf{出题年份：}\Tag{2020-5} \Tag{2021-8} \Tag{2022-8} \Tag{2025-7} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第六章》P3–6, P19–20}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+利用理想运算放大器和电阻，按以下各年份指标设计加减法混合运算电路（画出电路原理图并给出电阻选值或比例关系）。
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2020-5]} 现有若干理想运算放大器以及 $10\,\text{k}\Omega$、$20\,\text{k}\Omega$ 两种定值电阻，试设计一个减法运算电路，满足 $u_o=u_{i1}-u_{i2}$，画出电路原理图并说明选定电阻大小。
+  \item \Tag{[2022-8]} 用运放和电阻设计一个电路，使输出满足 $u_o=4u_{i3}-0.5u_{i2}-3u_{i1}$。
+  \item \Tag{[2021-8]} 用运放和电阻设计一个电路，使输出满足 $u_o=6u_{i3}-0.5u_{i2}-4u_{i1}$。
+  \item \Tag{[2025-7]} 用若干放大器和电阻设计一个减法电路，使输出满足 $u_o=10u_{i3}-0.5u_{i2}-2u_{i1}$，给出相应的电阻比例关系。
+\end{enumerate}
+\ErrataBox{单运放实现多输入加减法时，须先比较正输入总系数与“$1+$ 负输入系数和”的大小：\texttt{2021-8}（$6 > 1+4+0.5=5.5$）与 \texttt{2025-7}（$10 > 1+2+0.5=3.5$）均须在反相端对地补接平衡电阻 $R_Y$。2025 原扫描答案把 $Z=10-2-0.5-1$ 误算成 $3.5$（正确应为 $Z=R_F/R_Y=6.5$，即 $R_Y=\frac{2}{13}R_F$，直流平衡电阻 $R_1=\frac{1}{10}R_F$）。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[6-2] 比例积分（PI）电路方波响应波形}{q-6-2bm}
+\begin{QuestionBox}{q-6-2}{[6-2] 比例积分（PI）电路方波响应波形}
+{\small\textbf{出题年份：}\Tag{2018-8} \Tag{2022-2} \enspace｜\enspace \textbf{类型：}\Tag{去重精选} \enspace｜\enspace \textbf{课件定位：}《第六章》P8}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示比例积分（PI）电路，$u_i$ 为占空比 $1:1$ 的方波信号，幅值为 $\pm 2\,\text{V}$，周期为 $10\,\text{ms}$。设 $t=0$ 时电容初始电压为 $0$，$R_1=R_2=5\,\text{k}\Omega$，$C=1\,\mu\text{F}$。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.22\textheight,keepaspectratio]{6-2-1.png}\par{\footnotesize 电路图}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.20\textheight,keepaspectratio]{6-2-2.png}\par{\footnotesize 输入方波 $u_i$}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求输出电压 $u_o$ 的波形图（标明各跳变点及峰谷关键电平）。
+\end{enumerate}
+\par\vspace{2pt}\textbf{【历年参数变式】}\texttt{[2018-8]} 方波周期改为 $20\,\text{ms}$，电阻改为 $R_1=R_2=10\,\text{k}\Omega$，其余条件相同（计算得每半周比例跳变及积分斜坡绝对幅值均与 \texttt{2022-2} 相同）。
+\end{QuestionBox}
+
+\pdfbookmark[1]{[6-3] 基本积分与比例积分（PI）电路双图对比}{q-6-3bm}
+\begin{QuestionBox}{q-6-3}{[6-3] 基本积分与比例积分（PI）电路双图对比}
+{\small\textbf{出题年份：}\Tag{2024-4} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第六章》P7–9}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示的两个积分电路（图 1 为基本积分电路，图 2 为比例积分电路）。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.21\textheight,keepaspectratio]{6-3-1.png}\par{\footnotesize 图 1}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.21\textheight,keepaspectratio]{6-3-2.png}\par{\footnotesize 图 2}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求两个电路的传递函数。
+  \item 求两个电路输出电压 $U_o$ 的时域（或复频域）表达式。
+  \item 说明图 2 中电阻 $R_2$ 的作用。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[6-4] 基本微分与积分识别及 PI 响应提速改造}{q-6-4bm}
+\begin{QuestionBox}{q-6-4}{[6-4] 基本微分与积分识别及 PI 响应提速改造}
+{\small\textbf{出题年份：}\Tag{2026-5} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第六章》P7–10}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+分析如图所示两个基本运算电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.20\textheight,keepaspectratio]{6-4.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求积分电路的传递函数，并说明它能实现什么运算。
+  \item 求微分电路的传递函数，并说明它能实现什么运算。
+  \item 若要提高积分电路的响应速度，需要加入什么功能？画出相应电路图（或响应波形）并写出传递函数。
+\end{enumerate}
+\ErrataBox{左图为微分电路（$H(s)=-RCs$）、右图为积分电路（$H(s)=-1/(R_1Cs)$），与第 1、2 问提问顺序相反，读图切勿看反。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[6-5] 理想微分与实用微分电路稳定性对比}{q-6-5bm}
+\begin{QuestionBox}{q-6-5}{[6-5] 理想微分与实用微分电路稳定性对比}
+{\small\textbf{出题年份：}\Tag{2023-4} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第六章》P10–13}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示电路（a）和电路（b）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.23\textheight,keepaspectratio]{6-5.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求两个电路各自的传递函数。
+  \item 分析为什么电路（a）不实用，而电路（b）实用。
+\end{enumerate}
+\ErrataBox{2023 老答案把实用微分的稳定化原理误说成“克服静差构成比例微分”；正确机理是串接 $R_1$ 与并接 $C_1$ 限制高频增益并引入极点改善相位裕度、防止高频自激振荡与噪声放大。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[6-6] 微分—积分级联电路输出波形分析}{q-6-6bm}
+\begin{QuestionBox}{q-6-6}{[6-6] 微分—积分级联电路输出波形分析}
+{\small\textbf{出题年份：}\Tag{2019-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《第六章》P10–11, P21（习题 6-4）}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+理想运放构成如图所示电路，其中 $R_1=R_2=100\,\text{k}\Omega$，$C_1=10\,\mu\text{F}$，$C_2=5\,\mu\text{F}$，输入信号 $u_i$ 的波形如图所示（设电容初始电压为 $0$）。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.21\textheight,keepaspectratio]{6-6.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 分别画出 $u_{o1}$ 和 $u_{o2}$ 的输出波形（标出各关键时间点及幅值）。
+\end{enumerate}
+\ErrataBox{此题为微分器与积分器级联（原教材习题 6-4），切勿与压电电荷放大器混淆；两级反相放大使 $u_{o2}$ 最终与 $u_i$ 同相且幅值缩放倍数为 $\frac{R_1C_1}{R_2C_2}=2$。}
+\end{QuestionBox}
+
+\clearpage
+
+\pdfbookmark[0]{第 7 章　信号转换电路}{ch-7}
+\section*{第 7 章　信号转换电路（共 12 题）}
+{\small\color{gray} 含 V/f 与 f/V 转换、电压比较器硬件设计、DAC 与 ADC}
+\vspace{2mm}
+
+
+\pdfbookmark[1]{[7-1] 积分复原式 V/f 转换电路}{q-7-1bm}
+\begin{QuestionBox}{q-7-1}{[7-1] 积分复原式 $V/f$ 转换电路}
+{\small\textbf{出题年份：}\Tag{2018-7} \Tag{2022-5} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《信号转换IV》P1–3}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为积分复原式 $V/f$ 转换电路，稳压管 $\mathrm{VS}_2$、$\mathrm{VS}_3$ 的稳压值均为 $U_z$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-1.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2022-5]} 求由 $N_2$ 组成的滞回比较器的门限电平 $U_1$ 和 $U_2$。
+  \item \Tag{[2018-7]} 简述该 $V/f$ 转换电路的工作原理。
+  \item \Tag{[2018-7][2022-5]} 若电容放电时的平均电流 $|I|\approx\left|\dfrac{U_1+U_2}{2(R_3+r_{ce})}\right|$（其中 $r_{ce}$ 为三极管集射极等效电阻），且满足 $\dfrac{R_1}{u_i}\gg\left|\dfrac{2(R_3+r_{ce})}{U_1+U_2}\right|$，求输出脉冲频率（注：\texttt{2018-7} 中输入电阻亦作 $R_i$ 记）。
+\end{enumerate}
+\ErrataBox{2018 原扫描件存在公式排版错位；注意必须使比较器两门限满足负电压关系 $U_2<U_1<0$，方可保证 $u_i>0$ 时正向积分触发。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-2] 电荷平衡式 V/f 转换电路}{q-7-2bm}
+\begin{QuestionBox}{q-7-2}{[7-2] 电荷平衡式 $V/f$ 转换电路}
+{\small\textbf{出题年份：}\Tag{2019-7} \Tag{2021-5} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《信号转换IV》P3–5}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为电荷平衡式 $V/f$ 转换电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-2.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2019-7]} 说明该电路的组成及电路特点。
+  \item \Tag{[2019-7][2021-5]} 简述该电路的工作原理（工作过程）。
+  \item \Tag{[2021-5]} 画出积分器输出 $u_c$ 和输出脉冲电压 $u_o$ 的波形。
+  \item \Tag{[2019-7][2021-5]} 根据电荷平衡关系（结合 $u_c$ 与 $u_o$ 的波形），求输出脉冲电压 $u_o$ 的频率表达式。
+  \item \Tag{[2021-5]} 与积分复原式 $V/f$ 转换电路相比，本电路的优点是什么？
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-3] 集成 LM131/LM331 f/V 转换电路}{q-7-3bm}
+\begin{QuestionBox}{q-7-3}{[7-3] 集成 LM131/LM331 $f/V$ 转换电路}
+{\small\textbf{出题年份：}\Tag{2020-7} \Tag{2025-4} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《信号转换IV》P9（及 P6–7）}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为由集成芯片 LM131/LM331 构成的 $f/V$ 转换器原理图。输出滤波电容统一记作 $C_L$，定时电容为 $C_t$，定时比较器反相端基准电压为 $U^-=\frac{2}{3}U$，内部恒流源输出电流受电阻 $R_s$ 控制，$I_s=1.9\,\text{V}/R_s$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-3.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2025-4]} 说明 $u_i$ 端无负脉冲输入时电路所处的状态。
+  \item \Tag{[2025-4]} 说明 $u_i$ 端有负脉冲输入时电路各部分状态的变化过程。
+  \item \Tag{[2020-7][2025-4]} 求单个脉冲周期内恒流源向输出节点（$C_L\parallel R_L$）提供的总电荷量 $Q_s$。
+  \item \Tag{[2020-7][2025-4]} 求负载电阻 $R_L$ 在一个周期内消耗的电量以及输出平均电压 $u_o$。
+\end{enumerate}
+\ErrataBox{2025 原扫描图将输出电容标作 $C_I$（易误读为 $C_1$）且定时比较器基准文字重叠（已依勘误版统一为 $C_L$ 与 $\frac{2}{3}U$）；2025 原答案混写标号并漏常数 $2.09\,\text{V}$ 的电压量纲，正确结果为 $Q_s\approx(2.09\,\text{V})\frac{R_tC_t}{R_s}$、$u_o\approx(2.09\,\text{V})\frac{R_L}{R_s}R_tC_tf_i$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-4] 集成 LM131 V/f 转换电路}{q-7-4bm}
+\begin{QuestionBox}{q-7-4}{[7-4] 集成 LM131 $V/f$ 转换电路}
+{\small\textbf{出题年份：}\Tag{2024-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换IV》P6–7}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为集成 LM131 $V/f$ 转换电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-4.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item $u_i>u_6$ 时，说明输入比较器、单稳态触发器、电容 $C_L$ 和 $C_t$、晶体管 $V$ 的工作状态，并求出 $u_o$。
+  \item $u_{C_t}$ 上升到何值时，单稳态触发器输出翻转？此时说明输入比较器、单稳态触发器、电容 $C_L$ 和 $C_t$、晶体管 $V$ 的工作状态及 $u_o$。
+  \item 设定时充电时间为 $t_0$，求电容 $C_L$ 获得的充电电荷量 $Q_s$；设工作周期为 $T$，求流过 $R_L$ 的电荷总量。
+  \item 求电路的输出频率 $f_0$。
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-5] 通用运放单稳态 f/V 转换电路}{q-7-5bm}
+\begin{QuestionBox}{q-7-5}{[7-5] 通用运放单稳态 $f/V$ 转换电路}
+{\small\textbf{出题年份：}\Tag{2026-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换IV》P8–9}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为通用运放构成的 $f/V$ 转换电路。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-5.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 滞回比较器的作用是什么？$N_3$、$R_{12}$、$C_2$ 构成什么电路？
+  \item 说明二极管 $\mathrm{VD}_1$、$\mathrm{VD}_2$ 的作用。
+  \item $N_1$ 的输出信号经 $C_1$、$\mathrm{VD}_3$ 送入单稳态电路 $N_2$ 后，说明其工作原理。
+  \item 当 $u_i$ 为正弦信号时，画出 $u_1$、$u_2$、$u_P$、$u_N$ 的波形，并写出 $u_o$ 的表达式。
+\end{enumerate}
+\ErrataBox{2026 原答案在定宽脉宽公式中误将 $\frac{R}{R+R_6}$ 移出对数括号外；正确式应为 $T_w=RC\ln\left[\frac{(R_1+R_2)E}{(R_1+R_2)E-(R_1U_m-R_2E)\cdot\frac{R}{R+R_6}}\right]$，输出直流均值 $u_o=T_w U_m f_i$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-6] 比较器与 n-JFET 切换增益电路设计（对称 → 非对称）}{q-7-6bm}
+\begin{QuestionBox}{q-7-6}{[7-6] 比较器与 n-JFET 切换增益电路设计（对称 $\to$ 非对称）}
+{\small\textbf{出题年份：}\Tag{2023-8} \Tag{2026-7} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《信号转换II》P17}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+基于 741 运算放大器、LM339 比较器与 n 沟道 JFET 设计受控切换增益放大电路（按各小问指定器件与指标分别设计）。
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2023-8]} 用 $1$ 个 741 运放、$1$ 个 LM339 比较器、$1$ 个 n 沟道 JFET 和若干电阻设计电路。输入为 $u_i$，输出为 $u_o$，控制电压为 $V_1$、$V_2$，要求 $V_1>V_2$ 时 $u_o=2u_i$，$V_1<V_2$ 时 $u_o=-2u_i$。
+  \item \Tag{[2026-7]} 采用 $1$ 个 LM339 比较器、$1$ 个 LM385 稳压管（$2.5\,\text{V}$，$I_R=1\,\text{mA}$）、$1$ 个 2N4391 n 沟道 JFET 和 $1$ 个 741 运算放大器设计电路。输入为模拟信号 $u_i$ 和控制信号 $u_c$，电源为 $\pm 15\,\text{V}$，要求 $u_c>2.5\,\text{V}$ 时 $u_o=2u_i$，$u_c<2.5\,\text{V}$ 时 $u_o=-u_i$。
+\end{enumerate}
+\ErrataBox{2026 原回忆版附图及参考答案错误使用两片运放并作答 $\pm 2u_i$；严格使用单片 741 时应取反相端 $R_i=R_g=R_f=10\,\text{k}\Omega$（得 $u_o=3v_+-u_i$），且 LM339 开集电极输出必须上拉至地（GND）而非 $+15\,\text{V}$，以防 n-JFET 栅结正向导通损坏。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-7] 双门限绝对值窗口比较器驱动单 LED 设计}{q-7-7bm}
+\begin{QuestionBox}{q-7-7}{[7-7] 双门限绝对值窗口比较器驱动单 LED 设计}
+{\small\textbf{出题年份：}\Tag{2024-7} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换II》P14–16}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+用 $1$ 个 741 运算放大器、$1$ 个 LM339（内置 $4$ 个独立的电压比较器）、$1$ 个晶体管（$I_C=1\,\text{mA}$ 或驱动缓冲）、电阻若干，稳压电源为 $+15\,\text{V}$，输入信号为 $u_i$，固定基准信号为 $u_t$。
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 设计一个电路，使 $-u_t<u_i<u_t$ 时，驱动 $1$ 个 LED（$I=10\,\text{mA}$，$u=1.5\,\text{V}$）发光。
+\end{enumerate}
+\ErrataBox{原汇编参考答案所附电路图误将比较器标成 \texttt{311}，答题时应严格按题面给定器件标注为 LM339 线与输出结构。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-8] 电源 15 V± 5\% 窗口监控双色 LED 设计}{q-7-8bm}
+\begin{QuestionBox}{q-7-8}{[7-8] 电源 $15\,\text{V}\pm 5\%$ 窗口监控双色 LED 设计}
+{\small\textbf{出题年份：}\Tag{2025-8} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换II》P15–16（课外作业）}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+采用 LM339 的三个比较器、一个 LM385 基准二极管（$2.5\,\text{V}$，$1\,\text{mA}$）和若干电阻设计一个电源监控电路。要求对 $15\,\text{V}\pm 5\%$ 的电源进行监控，电压在范围内时绿灯发光，超出范围时红灯发光；两只发光二极管的参数均为 $2\,\text{mA}$、$1.8\,\text{V}$。
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 画出完整电路原理图，并给出各电阻阻值计算与工作状态验证。
+\end{enumerate}
+\ErrataBox{设计时须在红灯两端并联旁路电阻（如 $10\,\text{k}\Omega$）并在公共节点对地分压送入第三比较器，确保红灯在窗口内彻底熄灭且第三比较器工作在有效共模输入范围 $[0, V-1.5\,\text{V}]$ 内。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-9] T 型 R-2R 电阻网络 D/A 转换器}{q-7-9bm}
+\begin{QuestionBox}{q-7-9}{[7-9] T 型 $R\text{-}2R$ 电阻网络 D/A 转换器}
+{\small\textbf{出题年份：}\Tag{2019-2} \Tag{2021-7} \enspace｜\enspace \textbf{类型：}\Tag{去重精选} \enspace｜\enspace \textbf{课件定位：}《信号转换III》P4, P16（习题 7-16）}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+T 型 $R\text{-}2R$ 电阻网络 D/A 转换电路如图所示，已知位数 $n=6$，参考电压 $U_R=10\,\text{V}$，输入数字量 $D_{\mathrm{in}}=110011$，$R_1=2R$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.23\textheight,keepaspectratio]{7-9.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求输出电压 $U_o$（原题图中记作 $U_0$）。
+\end{enumerate}
+\par\vspace{2pt}\textbf{【历年参数变式】}\texttt{[2021-7]} 位数改为 $n=8$，输入数字量改为 $D_{\mathrm{in}}=11010101$，$R_1=2R$（原卷未明示 $U_R$ 数值时，答案可按 $U_R=10\,\text{V}$ 得 $-16.64\,\text{V}$，或保留符号 $-\frac{213}{128}U_R$）。
+\ErrataBox{2021 原汇编答案误将 $D_{\mathrm{in}}=11010101$ 按错误位权算出 $-8.32\,\text{V}$（实为 $(11010101)_2=213$，当 $U_R=10\,\text{V}, R_1=2R$ 时应为 $-20\times\frac{213}{256}=-16.640625\,\text{V}$）。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-10] 加权电阻网络 D/A 转换器}{q-7-10bm}
+\begin{QuestionBox}{q-7-10}{[7-10] 加权电阻网络 D/A 转换器}
+{\small\textbf{出题年份：}\Tag{2022-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换III》P3}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示的加权电阻网络 D/A 转换电路，已知 $n=4$，$U_R=5\,\text{V}$，$R_1=5\,\text{k}\Omega$，$R=10\,\text{k}\Omega$，输入二进制代码 $d_1d_2d_3d_4=1010$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{7-10.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求电路的输出电压 $U_o$。
+\end{enumerate}
+\ErrataBox{注意图中最高位 $d_1$ 支路电阻为 $R$（非 $2R$），因此总电流 $I_o=\frac{U_R}{R}(d_1+\frac{d_2}{2}+\frac{d_3}{4}+\frac{d_4}{8})=\frac{2U_R}{R}\sum_{i=1}^4 d_i 2^{-i}$。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-11] 双积分式 A/D 转换器}{q-7-11bm}
+\begin{QuestionBox}{q-7-11}{[7-11] 双积分式 A/D 转换器}
+{\small\textbf{出题年份：}\Tag{2020-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换III》P7–8}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+双积分式 ADC 电路如图所示，基准时钟频率 $f_{cp}=20\,\text{kHz}$，参考电压 $-U_R=-10\,\text{V}$，十进制计数器的最大计数值 $N=(3000)_{10}$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-11.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 求最大转换时间。
+  \item 计数器数值为 $(750)_{10}$ 时，输入的模拟电压为多少？
+  \item 当输入的模拟电压为 $4.2\,\text{V}$ 时，经转换后的输出数字量为多少？
+\end{enumerate}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[7-12] 逐次比较型（SAR）A/D 转换器}{q-7-12bm}
+\begin{QuestionBox}{q-7-12}{[7-12] 逐次比较型（SAR）A/D 转换器}
+{\small\textbf{出题年份：}\Tag{2023-6} \enspace｜\enspace \textbf{类型：}\Tag{独立真题} \enspace｜\enspace \textbf{课件定位：}《信号转换III》P9–13, P16}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为 6 位逐次比较型（SAR）A/D 转换器，输入模拟电压 $U_i=2.3\,\text{V}$，分辨率为 $0.05\,\text{V}$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.25\textheight,keepaspectratio]{7-12.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item 写出逐次比较的完整过程与最后输出的数字量。
+\end{enumerate}
+\ErrataBox{2023 原汇编参考答案存在比较判据与位权错位错误（把最低位权写错并输出 \texttt{010111}）；正确 6 位权值从 $D_5$ 到 $D_0$ 为 $2^5\sim 2^0$（对应 $1.6, 0.8, 0.4, 0.2, 0.1, 0.05\,\text{V}$），因 $2.3/0.05=46$，最终输出应为 \texttt{101110}。}
+\end{QuestionBox}
+
+\clearpage
+
+\pdfbookmark[0]{第 8 章　细分与辨向电路}{ch-8}
+\section*{第 8 章　细分与辨向电路（共 3 题）}
+{\small\color{gray} 含微机量化细分、电阻链倍频与单稳态四细分辨向}
+\vspace{2mm}
+
+
+\pdfbookmark[1]{[8-1] 微机量化细分（相位函数、卦限判别与位移读数）}{q-8-1bm}
+\begin{QuestionBox}{q-8-1}{[8-1] 微机量化细分（相位函数、卦限判别与位移读数）}
+{\small\textbf{出题年份：}\Tag{2018-6} \Tag{2020-8} \Tag{2023-7} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第八章第一部分》P11–12, P16–17}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为微机量化细分电路原理框图，给定两路原始正余弦信号 $u_1=A\sin x$、$u_2=A\cos x$，按下列各年份工况求解。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.24\textheight,keepaspectratio]{8-1.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2020-8]} 如何利用该电路实现 $400$ 细分？说明八个卦限各自对应的相位函数表达式；当某时刻 $u_{i1}=-1\,\text{V}$，$u_{i2}=0.5\,\text{V}$，可逆计数器的计数值为 $5$ 时，显示电路显示什么？
+  \item \Tag{[2018-6]} 某光栅测量系统的光栅栅距为 $20\,\mu\text{m}$，若某时刻待细分信号为 $u_1=-0.57\,\text{V}$，$u_2=-1\,\text{V}$，采用微机进行 $200$ 细分，可逆计数器的读数为 $10$，求光栅的读数和最终测量值。
+  \item \Tag{[2023-7]} 某光栅测量系统的光栅栅距为 $20\,\mu\text{m}$，若某时刻待细分信号为 $u_1=-2.65\,\text{V}$，$u_2=-1.33\,\text{V}$，采用微机进行 $400$ 细分，判断所属卦限并求出对应的 $\theta$ 和 $k$ 值；若可逆计数器的读数为 $8$，求光栅读数和最终测量值。
+\end{enumerate}
+\ErrataBox{注意各年细分倍数与信号符号：\texttt{2018-6} 为 $200$ 细分（$25/$ 卦限，$u_2<u_1<0$ 属第 5 卦限）；\texttt{2020-8} 与 \texttt{2023-7} 为 $400$ 细分（$50/$ 卦限，\texttt{2023-7} 属第 6 卦限）。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[8-2] 电阻链倍频细分电路（二倍频分析、阻值设计与级联细分）}{q-8-2bm}
+\begin{QuestionBox}{q-8-2}{[8-2] 电阻链倍频细分电路（二倍频分析、阻值设计与级联细分）}
+{\small\textbf{出题年份：}\Tag{2019-8} \Tag{2024-8} \Tag{2026-8} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第八章第一部分》P8–9, P16（习题 8-2）}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示分别为电阻链二倍频细分电路（图 1）与电阻链五倍频细分电路（图 2）。
+\par\vspace{3pt}\noindent\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.24\textheight,keepaspectratio]{8-2-1.png}\par{\footnotesize 图 1：电阻链二倍频细分电路（供第 1–3 问）}\end{minipage}\hfill\begin{minipage}[c]{0.48\linewidth}\centering\includegraphics[width=\linewidth,height=0.28\textheight,keepaspectratio]{8-2-2.png}\par{\footnotesize 图 2：电阻链五倍频细分电路（供第 4 问）}\end{minipage}\par\vspace{2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2019-8][2024-8]} 结合图 1，说明滞回比较电路的优点。
+  \item \Tag{[2019-8][2024-8]} 图 1 中 $N_1$、$N_2$、$N_3$、$N_4$ 为过零比较器，画出节点 1、2、3、4 的输出波形。
+  \item \Tag{[2019-8][2024-8]} 将图 1 的输出 $A$、$B$ 接入单稳四细分辨向电路，共可以实现多少细分？
+  \item \Tag{[2026-8]} 已知图 2 电阻链五倍频细分电路在第一、第二象限的移位角为 $0^\circ, 18^\circ, \dots, 162^\circ$：\\
+  （a）据此画出二倍频电阻链细分电路，说明第一、二象限各自的移位角，并在图上标出移相网络的电阻阻值；\\
+  （b）三个输入为 $E\sin\omega t$、$E\cos\omega t$、$-E\sin\omega t$，画出端 1、2、3、4 及输出 $u_{o1}$、$u_{o2}$ 的波形；\\
+  （c）若将图 2 所示五倍频细分电路接到单稳态四细分辨向电路，可实现多少细分？
+\end{enumerate}
+\ErrataBox{设计二倍频移相网络时，$45^\circ$ 与 $135^\circ$ 支路采用两只 $18\,\text{k}\Omega$ 电阻分压，其戴维南等效源内阻为 $18\,\text{k}\Omega\parallel 18\,\text{k}\Omega=9\,\text{k}\Omega$，因此 $0^\circ$ 和 $90^\circ$ 支路串联的源内阻均衡电阻精确匹配值应为 $9\,\text{k}\Omega$（切勿沿用五倍频的 $12\,\text{k}\Omega$）。}
+\end{QuestionBox}
+
+\pdfbookmark[1]{[8-3] 单稳态四细分辨向电路}{q-8-3bm}
+\begin{QuestionBox}{q-8-3}{[8-3] 单稳态四细分辨向电路}
+{\small\textbf{出题年份：}\Tag{2021-6} \Tag{2025-5} \enspace｜\enspace \textbf{类型：}\Tag{融合母题} \enspace｜\enspace \textbf{课件定位：}《第八章第一部分》P4–5}
+\par\vspace{3pt}
+\textbf{【公共题干】}\par
+如图所示为单稳态四细分辨向电路，正交方波输入信号 $A$ 与 $B$ 的相位差为 $90^\circ$。
+\par\vspace{3pt}\begin{center}\includegraphics[width=0.86\linewidth,height=0.28\textheight,keepaspectratio]{8-3.png}\end{center}\vspace{-2pt}
+\par\vspace{2pt}\textbf{【问题】}
+\begin{enumerate}
+  \item \Tag{[2021-6][2025-5]} 正向运动时（$A$ 超前 $B$ $90^\circ$），具体分析 $A$ 发生正、负跳变时电路状态的变化及 $\mathrm{DG}_5$、$\mathrm{DG}_{10}$ 的输出，说明实现四细分的方法，并画出正向运动时 $A$、$B$、四个单稳态与门（$\mathrm{DG}_3, \mathrm{DG}_4, \mathrm{DG}_8, \mathrm{DG}_9$）及 $u_{o1}$、$u_{o2}$ 的波形。
+  \item \Tag{[2021-6][2025-5]} 负向运动时（$A$ 滞后 $B$ $90^\circ$），画出对应的各节点及 $u_{o1}$、$u_{o2}$ 波形。
+  \item \Tag{[2025-5]} 简要说明该电路如何实现辨相。
+\end{enumerate}
+\ErrataBox{2021 原卷第（3）问错印作“画出正向移动时波形”（实应为负向移动，已修正）；2025 原扫描答案将题号误标为 4 且遗漏 $A$ 下降沿状态分析。}
+\end{QuestionBox}
+
+\end{document}
