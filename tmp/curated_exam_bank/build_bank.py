@@ -190,6 +190,19 @@ def md_to_tex(text: str) -> str:
     return s
 
 
+def compact_tex_height(raw_h: str, paired: bool = False) -> str:
+    """Scale figure max height for compact two-questions-per-page print layout."""
+    m = re.match(r"([0-9.]+)\\textheight", raw_h.strip())
+    if not m:
+        return raw_h
+    val = float(m.group(1))
+    if paired:
+        scaled = min(max(val * 0.72, 0.13), 0.19)
+    else:
+        scaled = min(max(val * 0.65, 0.14), 0.18)
+    return f"{scaled:.2f}\\textheight"
+
+
 def render_tex() -> str:
     counts = {"独立": 0, "去重": 0, "融合": 0}
     for q in qd.QUESTIONS:
@@ -197,14 +210,15 @@ def render_tex() -> str:
 
     img_dir_tex = IMG_DIR.as_posix() + "/"
 
-    preamble = rf"""\documentclass[UTF8,a4paper,fontset=fandol,zihao=-4]{{ctexart}}
+    preamble = rf"""\documentclass[UTF8,a4paper,fontset=fandol,zihao=5]{{ctexart}}
 \usepackage{{geometry}}
-\geometry{{top=19mm,bottom=19mm,left=16mm,right=16mm,headheight=14pt,headsep=6mm,footskip=8mm}}
+\geometry{{top=13mm,bottom=13mm,left=13mm,right=13mm,headheight=12pt,headsep=3.5mm,footskip=6mm}}
 \usepackage{{amsmath,amssymb}}
 \usepackage{{graphicx}}
 \graphicspath{{{{{img_dir_tex}}}}}
 \usepackage{{booktabs,longtable,array}}
 \usepackage{{enumitem}}
+\usepackage{{needspace}}
 \usepackage{{xcolor}}
 \usepackage[most]{{tcolorbox}}
 \usepackage{{fancyhdr}}
@@ -220,17 +234,21 @@ def render_tex() -> str:
 
 \pagestyle{{fancy}}
 \fancyhf{{}}
-\fancyhead[L]{{\small\color{{gray}} 天津大学 806B 测控电路（2018–2026）精编真题库}}
-\fancyhead[R]{{\small\color{{gray}} 去重融合打印版}}
-\fancyfoot[C]{{\small\thepage}}
+\fancyhead[L]{{\footnotesize\color{{gray}} 天津大学 806B 测控电路（2018–2026）精编真题库}}
+\fancyhead[R]{{\footnotesize\color{{gray}} 去重融合双题打印版}}
+\fancyfoot[C]{{\footnotesize\thepage}}
 \renewcommand{{\headrulewidth}}{{0.4pt}}
 
-\setlist[enumerate]{{leftmargin=1.8em,itemsep=2pt,topsep=3pt,parsep=1pt}}
+\setlist[enumerate]{{leftmargin=1.6em,itemsep=1pt,topsep=1pt,parsep=0pt,partopsep=0pt}}
 \setlength{{\parindent}}{{0pt}}
-\setlength{{\parskip}}{{3pt}}
-\setlength{{\abovedisplayskip}}{{4pt}}
-\setlength{{\belowdisplayskip}}{{4pt}}
+\setlength{{\parskip}}{{1.5pt}}
+\setlength{{\abovedisplayskip}}{{2.5pt}}
+\setlength{{\belowdisplayskip}}{{2.5pt}}
+\setlength{{\abovedisplayshortskip}}{{1.5pt}}
+\setlength{{\belowdisplayshortskip}}{{1.5pt}}
 \raggedbottom
+
+\AtBeginDocument{{\fontsize{{9.5pt}}{{13.0pt}}\selectfont}}
 
 \newtcolorbox{{QuestionBox}}[2]{{
   enhanced,
@@ -239,28 +257,36 @@ def render_tex() -> str:
   colframe=BorderGray,
   colbacktitle=SoftBg,
   coltitle=NavyBlue,
-  fonttitle=\bfseries\heiti,
-  boxrule=0.6pt,
-  titlerule=0.5pt,
-  arc=2mm,
-  left=3.2mm,
-  right=3.2mm,
-  top=2.2mm,
-  bottom=2.2mm,
-  toptitle=1.8mm,
-  bottomtitle=1.8mm,
-  before skip=6pt,
-  after skip=8pt,
+  fonttitle=\small\bfseries\heiti,
+  boxrule=0.55pt,
+  titlerule=0.45pt,
+  arc=1.6mm,
+  left=2.5mm,
+  right=2.5mm,
+  top=1.4mm,
+  bottom=1.4mm,
+  toptitle=1.1mm,
+  bottomtitle=1.1mm,
+  before skip=3.5pt,
+  after skip=4.5pt,
   title={{\phantomsection\label{{#1}}#2}}
 }}
 
-\newcommand{{\Tag}}[1]{{\colorbox{{TagBg}}{{\small\texttt{{#1}}}}}}
+\newcommand{{\ChapterBanner}}[2]{{%
+  \Needspace{{0.42\textheight}}%
+  \par\addvspace{{4pt}}%
+  \noindent\colorbox{{SoftBg}}{{\parbox{{\dimexpr\linewidth-2\fboxsep\relax}}{{%
+    \textcolor{{NavyBlue}}{{\rule[-2pt]{{2.5pt}}{{11pt}}\hspace{{5pt}}\textbf{{\heiti\normalsize #1}}}}\hfill{{\footnotesize\color{{gray}} #2}}%
+  }}}}\par\nobreak\vspace{{2pt}}%
+}}
+
+\newcommand{{\Tag}}[1]{{\colorbox{{TagBg}}{{\scriptsize\texttt{{#1}}}}}}
 \newcommand{{\ErrataBox}}[1]{{%
-  \par\vspace{{3pt}}%
+  \par\vspace{{2pt}}%
   \begin{{tcolorbox}}[enhanced,breakable=false,colback=WarnBg,colframe=WarnBorder,
-    boxrule=0pt,leftrule=2.5pt,arc=0mm,left=2.5mm,right=2.5mm,top=1.5mm,bottom=1.5mm,
-    before skip=2pt,after skip=0pt]
-    \small\textbf{{【勘误与避坑提醒】}}#1
+    boxrule=0pt,leftrule=2.2pt,arc=0mm,left=2mm,right=2mm,top=1mm,bottom=1mm,
+    before skip=1pt,after skip=0pt]
+    \footnotesize\textbf{{【勘误与避坑提醒】}}#1
   \end{{tcolorbox}}
 }}
 
@@ -272,24 +298,23 @@ def render_tex() -> str:
 \begin{{document}}
 
 \begin{{center}}
-  {{\heiti\bfseries\fontsize{{18pt}}{{24pt}}\selectfont 《806B 测控电路》2018–2026 历年真题精编题库\par}}
-  \vspace{{2mm}}
-  {{\small\color{{gray}} 去重融合 \,·\, 勘误校准 \,·\, 按章编排 \,·\, 直接打印刷题版\par}}
+  {{\heiti\bfseries\fontsize{{15pt}}{{20pt}}\selectfont 《806B 测控电路》2018–2026 历年真题精编题库\par}}
+  \vspace{{1mm}}
+  {{\footnotesize\color{{gray}} 去重融合 \,·\, 勘误校准 \,·\, 按章编排 \,·\, 紧凑双题打印版\par}}
 \end{{center}}
-\vspace{{2mm}}
+\vspace{{1mm}}
 
-\begin{{tcolorbox}}[enhanced,colback=SoftBg,colframe=NavyBlue,boxrule=0.6pt,arc=1.5mm,left=3.5mm,right=3.5mm,top=2.5mm,bottom=2.5mm]
-\small
+\begin{{tcolorbox}}[enhanced,colback=SoftBg,colframe=NavyBlue,boxrule=0.55pt,arc=1.2mm,left=3mm,right=3mm,top=1.6mm,bottom=1.6mm,before skip=1pt,after skip=3pt]
+\footnotesize
 \textbf{{编制基准：}}2018–2024 年以历年整理卷为准；2025–2026 年严格以《2025–2026 年真题勘误与完整修正版参考答案》为准，剔除原回忆版错字、错标与错误条件。\par
 \textbf{{精编统计：}}原始 \textbf{{72 道}}真题经去重（规则 A）、融合（规则 B）与红线拆分（规则 C）后，精简为 \textbf{{{len(qd.QUESTIONS)} 道}}精编题（独立真题 \textbf{{{counts['独立']}}} 道、去重精选 \textbf{{{counts['去重']}}} 道、融合母题 \textbf{{{counts['融合']}}} 道），100\% 覆盖全部 72 道原题。
 \end{{tcolorbox}}
 
 \pdfbookmark[0]{{一、72 题去重映射核对表}}{{sec:mapping}}
-\section*{{一、72 题去重映射核对表}}
-\addvspace{{-2mm}}
-{{\small
-\renewcommand{{\arraystretch}}{{1.25}}
-\begin{{longtable}}{{@{{}}p{{1.4cm}} >{{\raggedright\arraybackslash}}p{{6.1cm}} c >{{\raggedright\arraybackslash}}p{{3.6cm}} >{{\raggedright\arraybackslash}}p{{4.2cm}}@{{}}}}
+\noindent\textbf{{\heiti\normalsize\color{{NavyBlue}} 一、72 题去重映射核对表}}\par\vspace{{-1mm}}
+{{\footnotesize
+\renewcommand{{\arraystretch}}{{1.10}}
+\begin{{longtable}}{{@{{}}p{{1.25cm}} >{{\raggedright\arraybackslash}}p{{6.0cm}} c >{{\raggedright\arraybackslash}}p{{3.9cm}} >{{\raggedright\arraybackslash}}p{{4.6cm}}@{{}}}}
 \toprule
 \textbf{{新题号}} & \textbf{{题目名称}} & \textbf{{类型}} & \textbf{{涵盖原真题}} & \textbf{{对应课件页码}} \\
 \midrule
@@ -299,7 +324,7 @@ def render_tex() -> str:
 \midrule
 \endhead
 \midrule
-\multicolumn{{5}}{{r}}{{\footnotesize\itshape （续下页）}} \\
+\multicolumn{{5}}{{r}}{{\scriptsize\itshape （续下页）}} \\
 \endfoot
 \bottomrule
 \endlastfoot
@@ -321,9 +346,8 @@ def render_tex() -> str:
         ch_qs = [q for q in qd.QUESTIONS if q["chapter"] == ch_num]
         ch_anchor = f"ch-{ch_num}"
         body_parts.append(
-            f"\\pdfbookmark[0]{{{md_to_tex(ch_title)}}}{{{ch_anchor}}}\n"
-            f"\\section*{{{md_to_tex(ch_title)}（共 {len(ch_qs)} 题）}}\n"
-            f"{{\\small\\color{{gray}} {md_to_tex(ch_desc)}}}\n\\vspace{{2mm}}\n"
+            f"\\pdfbookmark[0]{{{md_to_tex(ch_title)}（共 {len(ch_qs)} 题）}}{{{ch_anchor}}}\n"
+            f"\\ChapterBanner{{{md_to_tex(ch_title)}（共 {len(ch_qs)} 题）}}{{{md_to_tex(ch_desc)}}}\n"
         )
         for q in ch_qs:
             qid = q["id"]
@@ -334,36 +358,40 @@ def render_tex() -> str:
             q_lines = [
                 f"\\pdfbookmark[1]{{[{qid}] {bookmark_plain(q['title'])}}}{{{slug_anchor(qid)}bm}}",
                 f"\\begin{{QuestionBox}}{{{slug_anchor(qid)}}}{{[{qid}] {title_tex}}}",
-                f"{{\\small\\textbf{{出题年份：}}{years_tex} \\enspace｜\\enspace \\textbf{{类型：}}\\Tag{{{q['merge_type']}}} \\enspace｜\\enspace \\textbf{{课件定位：}}{cw_tex}}}",
-                r"\par\vspace{3pt}",
-                r"\textbf{【公共题干】}\par",
-                md_to_tex(q["stem"]),
+                f"{{\\footnotesize\\textbf{{出题年份：}}{years_tex} \\enspace｜\\enspace \\textbf{{类型：}}\\Tag{{{q['merge_type']}}} \\enspace｜\\enspace \\textbf{{课件定位：}}{cw_tex}}}",
+                r"\par\vspace{1.5pt}",
+                r"\textbf{【公共题干】}" + md_to_tex(q["stem"]),
             ]
 
             if q["images"]:
                 if q.get("pair_images") and len(q["images"]) == 2:
                     i1, i2 = q["images"]
-                    c1 = f"\\par{{\\footnotesize {md_to_tex(i1['caption'])}}}" if i1["caption"] else ""
-                    c2 = f"\\par{{\\footnotesize {md_to_tex(i2['caption'])}}}" if i2["caption"] else ""
+                    h1 = i1.get("compact_h_tex") or compact_tex_height(i1["max_h_tex"], paired=True)
+                    h2 = i2.get("compact_h_tex") or compact_tex_height(i2["max_h_tex"], paired=True)
+                    w1 = i1.get("compact_w", "0.485\\linewidth")
+                    w2 = i2.get("compact_w", "0.485\\linewidth")
+                    c1 = f"\\par{{\\scriptsize {md_to_tex(i1['caption'])}}}" if i1["caption"] else ""
+                    c2 = f"\\par{{\\scriptsize {md_to_tex(i2['caption'])}}}" if i2["caption"] else ""
                     q_lines.append(
-                        "\\par\\vspace{3pt}\\noindent"
-                        f"\\begin{{minipage}}[c]{{0.48\\linewidth}}\\centering"
-                        f"\\includegraphics[width=\\linewidth,height={i1['max_h_tex']},keepaspectratio]{{{i1['file']}}}{c1}"
+                        "\\par\\vspace{2pt}\\noindent"
+                        f"\\begin{{minipage}}[c]{{{w1}}}\\centering"
+                        f"\\includegraphics[width=\\linewidth,height={h1},keepaspectratio]{{{i1['file']}}}{c1}"
                         f"\\end{{minipage}}\\hfill"
-                        f"\\begin{{minipage}}[c]{{0.48\\linewidth}}\\centering"
-                        f"\\includegraphics[width=\\linewidth,height={i2['max_h_tex']},keepaspectratio]{{{i2['file']}}}{c2}"
-                        f"\\end{{minipage}}\\par\\vspace{{2pt}}"
+                        f"\\begin{{minipage}}[c]{{{w2}}}\\centering"
+                        f"\\includegraphics[width=\\linewidth,height={h2},keepaspectratio]{{{i2['file']}}}{c2}"
+                        f"\\end{{minipage}}\\par\\vspace{{1pt}}"
                     )
                 else:
                     for im in q["images"]:
-                        cap = f"\\par{{\\footnotesize {md_to_tex(im['caption'])}}}" if im["caption"] else ""
+                        h_single = im.get("compact_h_tex") or compact_tex_height(im["max_h_tex"], paired=False)
+                        cap = f"\\par{{\\scriptsize {md_to_tex(im['caption'])}}}" if im["caption"] else ""
                         q_lines.append(
-                            "\\par\\vspace{3pt}\\begin{center}"
-                            f"\\includegraphics[width=0.86\\linewidth,height={im['max_h_tex']},keepaspectratio]{{{im['file']}}}{cap}"
-                            "\\end{center}\\vspace{-2pt}"
+                            "\\par\\vspace{2pt}{\\centering"
+                            f"\\includegraphics[width=0.78\\linewidth,height={h_single},keepaspectratio]{{{im['file']}}}{cap}"
+                            "\\par}\\vspace{1pt}"
                         )
 
-            q_lines.append(r"\par\vspace{2pt}\textbf{【问题】}")
+            q_lines.append(r"\par\vspace{1pt}\textbf{【问题】}")
             q_lines.append(r"\begin{enumerate}")
             for tag, txt in q["questions"]:
                 prefix = f"\\Tag{{{tag}}} " if tag else ""
@@ -372,7 +400,7 @@ def render_tex() -> str:
             q_lines.append(r"\end{enumerate}")
 
             if q.get("param_variants"):
-                q_lines.append(f"\\par\\vspace{{2pt}}\\textbf{{【历年参数变式】}}{md_to_tex(q['param_variants'])}")
+                q_lines.append(f"\\par\\vspace{{1.5pt}}\\textbf{{【历年参数变式】}}{md_to_tex(q['param_variants'])}")
 
             if q.get("errata"):
                 q_lines.append(f"\\ErrataBox{{{md_to_tex(q['errata'])}}}")
@@ -380,11 +408,6 @@ def render_tex() -> str:
             q_lines.append(r"\end{QuestionBox}")
             body_parts.append("\n".join(q_lines))
 
-        body_parts.append(r"\clearpage")
-
-    # Remove trailing \clearpage before \end{document}
-    if body_parts[-1] == r"\clearpage":
-        body_parts.pop()
     body_parts.append(r"\end{document}")
     return "\n\n".join(body_parts) + "\n"
 

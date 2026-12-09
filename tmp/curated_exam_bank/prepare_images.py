@@ -150,6 +150,7 @@ def main():
             raise FileNotFoundError(f"Missing source image: {src}")
         dst = OUT_IMG_DIR / name
         shutil.copy2(src, dst)
+        enhance_contrast(dst)
 
     for name, pdf_path, pno, rect in VECTOR_CROPS:
         dst = OUT_IMG_DIR / name
@@ -158,9 +159,6 @@ def main():
 
     sz_five = crop_five_divider(OUT_IMG_DIR / "8-2-2.png")
     print(f"Cropped 8-2-2.png: {sz_five}")
-
-    enhance_contrast(OUT_IMG_DIR / "3-1.png")
-    print("Enhanced contrast for 3-1.png")
 
     total = len(list(OUT_IMG_DIR.glob("*.png")))
     print(f"Prepared {total} images in {OUT_IMG_DIR}")

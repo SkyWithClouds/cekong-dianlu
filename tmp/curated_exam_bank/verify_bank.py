@@ -62,17 +62,43 @@ def main():
     print(f"[PDF 结构] 总页数={len(doc)}, 书签数={len(toc)}")
     assert len(toc) >= 53, f"Expected >=53 bookmarks, got {len(toc)}"
 
+    # Per-page question density breakdown
+    body_pages = 0
+    single_pages = []
+    q_total_found = 0
+    for i, page in enumerate(doc):
+        txt = page.get_text()
+        if "出题年份：" not in txt:
+            print(f"  P{i+1:02d}: 映射表/目录页")
+            continue
+        body_pages += 1
+        qids = re.findall(r"\[([3-8]-\d+)\][^\n]*\n出题年份：", txt)
+        if not qids:
+            # Fallback: lines containing [ch-idx] before 出题年份
+            qids = re.findall(r"\[([3-8]-\d+)\]", txt)
+            seen = []
+            for q in qids:
+                if q not in seen:
+                    seen.append(q)
+            qids = seen
+        boxes = sorted({round(d["rect"].height, 1) for d in page.get_drawings() if d["rect"].width > 400 and d["rect"].height > 60})
+        q_total_found += len(qids)
+        if len(qids) == 1:
+            single_pages.append((i + 1, qids[0], boxes))
+        print(f"  P{i+1:02d}: {len(qids)} 题 {qids}  框高={boxes}")
+    print(f"[页均密度] 正文页={body_pages}, 正文识别题数={q_total_found}, 页均={q_total_found/max(1,body_pages):.2f} 题/页, 单题页={single_pages}")
+
     # Locate key questions in PDF pages & export PNGs for visual QA
     QA_DIR.mkdir(parents=True, exist_ok=True)
     for old in QA_DIR.glob("*.png"):
         old.unlink()
 
-    targets = ["[3-1]", "[3-7]", "[4-6]", "[4-9]", "[6-4]", "[7-5]", "[8-2]", "[8-3]"]
+    targets = ["[3-1]", "[3-7]", "[4-6]", "[4-9]", "[5-1]", "[6-4]", "[7-5]", "[8-2]", "[8-3]"]
     pages_to_render = {0, 1}  # Cover+mapping & page 2
     for t in targets:
         for i, page in enumerate(doc):
             txt = page.get_text()
-            if i >= 3 and t in txt and "出题年份" in txt:
+            if "出题年份：" in txt and t in txt:
                 pages_to_render.add(i)
                 print(f"  Target {t} -> PDF page {i+1}")
                 break
